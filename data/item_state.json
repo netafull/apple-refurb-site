@@ -3041,24 +3041,6 @@
   "restocked_at": "2026-11-27",
   "restocked_at_at": "2026-11-27T12:12:28+09:00"
  },
- "FEP94J/A": {
-  "first_seen": "2026-08-21",
-  "first_seen_at": "2026-08-21T15:02:06+09:00",
-  "last_seen": "2026-11-29",
-  "title": "Apple Watch SE 3（GPS + Cellularモデル）- 40mmミッドナイトアルミニウムケースとS/Mミッドナイトスポーツバンド [整備済製品]",
-  "category": "watch",
-  "price": 41800,
-  "price_history": [
-   [
-    "2026-08-21",
-    41800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null,
-  "restocked_at": "2026-11-27",
-  "restocked_at_at": "2026-11-27T12:12:28+09:00"
- },
  "FEPC4J/A": {
   "first_seen": "2026-08-21",
   "first_seen_at": "2026-08-21T15:02:06+09:00",
@@ -3175,6 +3157,28 @@
   "restocked_at": "2026-11-20",
   "restocked_at_at": "2026-11-20T13:12:19+09:00"
  },
+ "FF8F4J/A": {
+  "first_seen": "2026-08-14",
+  "first_seen_at": "2026-08-14T13:59:18+09:00",
+  "last_seen": "2026-11-29",
+  "title": "Apple Watch Series 11（GPS + Cellularモデル）- 42mmローズゴールドアルミニウムケースとM/Lライトブラッシュスポーツバンド [整備済製品]",
+  "category": "watch",
+  "price": 67800,
+  "price_history": [
+   [
+    "2026-08-14",
+    74800
+   ],
+   [
+    "2026-09-10",
+    67800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-11-20",
+  "restocked_at_at": "2026-11-20T13:12:19+09:00"
+ },
  "FF8A4J/A": {
   "first_seen": "2026-08-14",
   "first_seen_at": "2026-08-14T13:59:18+09:00",
@@ -3212,28 +3216,6 @@
   ],
   "sold_out_at": null,
   "baseline": null
- },
- "FF8F4J/A": {
-  "first_seen": "2026-08-14",
-  "first_seen_at": "2026-08-14T13:59:18+09:00",
-  "last_seen": "2026-11-29",
-  "title": "Apple Watch Series 11（GPS + Cellularモデル）- 42mmローズゴールドアルミニウムケースとM/Lライトブラッシュスポーツバンド [整備済製品]",
-  "category": "watch",
-  "price": 67800,
-  "price_history": [
-   [
-    "2026-08-14",
-    74800
-   ],
-   [
-    "2026-09-10",
-    67800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null,
-  "restocked_at": "2026-11-20",
-  "restocked_at_at": "2026-11-20T13:12:19+09:00"
  },
  "FF8H4J/A": {
   "first_seen": "2026-08-14",
@@ -3574,6 +3556,24 @@
   "sold_out_at": null,
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
+ },
+ "FEP94J/A": {
+  "first_seen": "2026-08-21",
+  "first_seen_at": "2026-08-21T15:02:06+09:00",
+  "last_seen": "2026-11-29",
+  "title": "Apple Watch SE 3（GPS + Cellularモデル）- 40mmミッドナイトアルミニウムケースとS/Mミッドナイトスポーツバンド [整備済製品]",
+  "category": "watch",
+  "price": 41800,
+  "price_history": [
+   [
+    "2026-08-21",
+    41800
+   ]
+  ],
+  "sold_out_at": "2026-11-29",
+  "baseline": null,
+  "restocked_at": "2026-11-27",
+  "restocked_at_at": "2026-11-27T12:12:28+09:00"
  },
  "G1MZ0J/A": {
   "first_seen": "2026-07-30",
