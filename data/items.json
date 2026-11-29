@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T10:12:22+09:00",
- "count": 202,
+ "generated_at": "2026-11-29T11:12:29+09:00",
+ "count": 201,
  "items": [
   {
    "part_number": "FDEW4J/A",
@@ -2857,23 +2857,6 @@
    "color": "pink",
    "memory": "16gb",
    "since": "2026-07-30"
-  },
-  {
-   "part_number": "G1E31J/A",
-   "title": "24インチiMac [整備済製品] 8コアCPUと8コアGPUを搭載したApple M4チップ - イエロー",
-   "price": 227800,
-   "url": "https://www.apple.com/jp/shop/product/g1e31j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-imac-yellow-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=OEJnRnZ6T2I2a0loUXhQL09vT1V2dFc2N1VPTDBYakhwVy96ZjVGZkVpS2VEL3lKSDg2bFdqdDJJSFNKbFlRNmppU2w4VFNSVERQaklTcWlPMFlGdTFXU284cjVyWHY2ZFFqalVkTllRK1U&traceId=1",
-   "category": "mac",
-   "category_name": "Mac",
-   "shipping": "24時間以内",
-   "model": "imac",
-   "year": "2024",
-   "capacity": "512gb",
-   "screen": "24inch",
-   "color": "yellow",
-   "memory": "16gb",
-   "since": "2026-11-24"
   },
   {
    "part_number": "FCYT4J/A",
