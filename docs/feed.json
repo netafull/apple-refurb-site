@@ -3,8 +3,19 @@
   "site": "apple",
   "site_name": "林檎ポチ",
   "site_url": "https://apple.netaful.jp/",
-  "generated": "2026-11-30T10:12:27+09:00",
+  "generated": "2026-11-30T11:12:22+09:00",
   "items": [
+    {
+      "id": "apple:FCFY4J/A",
+      "title": "11インチiPad Air（M3）Wi-Fi + Cellular 128GB - パープル",
+      "url": "https://apple.netaful.jp/ipad/",
+      "date": "2026-11-30",
+      "note": "¥124,800",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-ipad-air-7th-gen-cell-purple-202509?wid=800&hei=800&fmt=webp&qlt=90&.v=ejFkbU9MZ3c3VG10WjJvMnd0Uit3bDIxL0thZzg2UVRVUHp5QW5FYnF4S21ram1tOFFoTWZoMHVjTE5qRW1zN3A3Q01DRnpZMXduYWRldHJ4dm1acksyL0ZSTzZrMWlpUU5CQlpuNHNUZy9RcFZxUUp3bERVb0pPZ3NKZWhZTnk&traceId=1",
+      "source": "apple",
+      "source_name": "林檎ポチ",
+      "icon": null
+    },
     {
       "id": "apple:FWT13J/A",
       "title": "13インチiPad Pro（M4）Wi-Fi + Cellular 2TB（Nano-textureガラス搭載）- スペースブラック",
@@ -210,17 +221,6 @@
       "date": "2026-11-28",
       "note": "¥311,800",
       "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-ipad-pro-13inch-8th-gen-wifi-silver-202512?wid=800&hei=800&fmt=webp&qlt=90&.v=NlFPcjRNNHN6R2NSYmRWVHhzR3RnbGJSMWIvZ09YdENsL1ZLamlKSjJXT1JKWE1YUEJNNkxRRERaMDhkakthYkdISFp6MzIza09rK2dlcTFuK1R5MTUyTGQvczVjTzVnd1B6UVQwaE1kY2prTUxYYnZjRWtRaFNaR0Z0SEFMdjE5bS9qU3RDNGJ5OGdhWmU3aTBycll3&traceId=1",
-      "source": "apple",
-      "source_name": "林檎ポチ",
-      "icon": null
-    },
-    {
-      "id": "apple:FNYL3J/A",
-      "title": "11インチiPad Pro Wi-Fi + Cellular 2TB - スペースグレイ（第4世代）",
-      "url": "https://apple.netaful.jp/ipad/",
-      "date": "2026-11-28",
-      "note": "¥301,800",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-ipad-pro-11inch-4th-gen-cell-spacegray-202409?wid=800&hei=800&fmt=webp&qlt=90&.v=NlFPcjRNNHN6R2NSYmRWVHhzR3RnbzYxOUtRekdaeXUzbkxsNHRXV05aa3VnS2I4VXhNcU9FdDFSOGRkWUtRWGxjKzZ6a01yWmdXSWN1OEdwV25GOWlNS0N1dUh5SXR4TktnWkdHa2NuSVFNbUdRdE1uMDRuenRkQUVjOURmMm1yOE1Rek11ODVHL0tJTDlEYTNsTjlB&traceId=1",
       "source": "apple",
       "source_name": "林檎ポチ",
       "icon": null
