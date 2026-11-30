@@ -2785,6 +2785,24 @@
   "restocked_at": "2026-11-18",
   "restocked_at_at": "2026-11-18T04:12:20+09:00"
  },
+ "FTUQ3J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-01",
+  "title": "iPhone 15 Pro 1TB - ブラックチタニウム（SIMフリー）[整備済製品]",
+  "category": "iphone",
+  "price": 193800,
+  "price_history": [
+   [
+    "2026-07-30",
+    193800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-01",
+  "restocked_at_at": "2026-12-01T05:12:21+09:00"
+ },
  "FU6Y3J/A": {
   "first_seen": "2026-09-17",
   "first_seen_at": "2026-09-17T10:42:20+09:00",
@@ -5854,24 +5872,6 @@
   ],
   "sold_out_at": "2026-11-24",
   "baseline": null
- },
- "FTUQ3J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-11-24",
-  "title": "iPhone 15 Pro 1TB - ブラックチタニウム（SIMフリー）[整備済製品]",
-  "category": "iphone",
-  "price": 193800,
-  "price_history": [
-   [
-    "2026-07-30",
-    193800
-   ]
-  ],
-  "sold_out_at": "2026-11-24",
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-11-18",
-  "restocked_at_at": "2026-11-18T04:12:20+09:00"
  },
  "FYJG3J/A": {
   "first_seen": "2026-08-13",

@@ -19615,6 +19615,14 @@
    "kind": "sold_out",
    "date": "2026-12-01",
    "price": 124800
+  },
+  {
+   "part_number": "FTUQ3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 Pro 1TB - ブラックチタニウム（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-01",
+   "price": 193800
   }
  ]
 }
