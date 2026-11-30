@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-30T22:12:24+09:00",
- "count": 191,
+ "generated_at": "2026-11-30T23:12:21+09:00",
+ "count": 190,
  "items": [
   {
    "part_number": "FDEW4J/A",
@@ -1174,23 +1174,6 @@
    "color": "purple",
    "memory": "",
    "since": "2026-11-24"
-  },
-  {
-   "part_number": "FK7V3J/A",
-   "title": "iPad mini 6 Wi-Fi 256GB - スターライト [整備済製品]",
-   "price": 84800,
-   "url": "https://www.apple.com/jp/shop/product/fk7v3j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-ipad-mini-wifi-starlight-gallery-2022?wid=800&hei=800&fmt=webp&qlt=90&.v=dElmSGF2ODJXckVVcy9wNmZBVXE0ZlBpQlQwb3h0VkRmZ2J1a0V4U1RJT016cUFacHpJYjVEdzFPUGZnaGt3QXpuVDY4SmJiQ3NXV0dUU3loNlM2UkUxSlgrVWMrMzU1OXo2c2JyNjJZTGlBNjFoeDZSTGczS2l1Y2dlQWJpK20&traceId=1",
-   "category": "ipad",
-   "category_name": "iPad",
-   "shipping": "24時間以内",
-   "model": "ipadmini6",
-   "year": "2021",
-   "capacity": "256gb",
-   "screen": "8_3inch",
-   "color": "starlight",
-   "memory": "",
-   "since": "2026-10-26"
   },
   {
    "part_number": "FU6Y3J/A",
