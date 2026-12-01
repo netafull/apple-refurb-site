@@ -19729,6 +19729,14 @@
    "price": 236800
   },
   {
+   "part_number": "FDHJ4J/A",
+   "category": "mac",
+   "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スカイブルー",
+   "kind": "sold_out",
+   "date": "2026-12-01",
+   "price": 236800
+  },
+  {
    "part_number": "FDHK4J/A",
    "category": "mac",
    "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スカイブルー",
@@ -20333,6 +20341,14 @@
    "category": "mac",
    "title": "14インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ - スペースブラック",
    "kind": "restock",
+   "date": "2026-12-01",
+   "price": 546800
+  },
+  {
+   "part_number": "G1ML8J/A",
+   "category": "mac",
+   "title": "14インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ - スペースブラック",
+   "kind": "sold_out",
    "date": "2026-12-01",
    "price": 546800
   },
