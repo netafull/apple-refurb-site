@@ -181,24 +181,6 @@
   "sold_out_at": null,
   "baseline": null
  },
- "G1E81J/A": {
-  "first_seen": "2026-11-24",
-  "first_seen_at": "2026-11-24T13:12:21+09:00",
-  "last_seen": "2026-12-01",
-  "title": "24インチiMac [整備済製品] 8コアCPUと8コアGPUを搭載したApple M4チップ - オレンジ",
-  "category": "mac",
-  "price": 227800,
-  "price_history": [
-   [
-    "2026-11-24",
-    227800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null,
-  "restocked_at": "2026-12-01",
-  "restocked_at_at": "2026-12-01T15:12:22+09:00"
- },
  "FWUU3J/A": {
   "first_seen": "2026-08-19",
   "first_seen_at": "2026-08-19T12:58:37+09:00",
@@ -701,24 +683,6 @@
   "restocked_at": "2026-12-01",
   "restocked_at_at": "2026-12-01T11:12:20+09:00"
  },
- "FDVF4J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-01",
-  "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト",
-  "category": "mac",
-  "price": 301800,
-  "price_history": [
-   [
-    "2026-07-30",
-    301800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-12-01",
-  "restocked_at_at": "2026-12-01T11:12:20+09:00"
- },
  "FDVU4J/A": {
   "first_seen": "2026-07-30",
   "last_seen": "2026-12-01",
@@ -885,24 +849,6 @@
   "sold_out_at": null,
   "baseline": null
  },
- "G1K30J/A": {
-  "first_seen": "2026-10-28",
-  "first_seen_at": "2026-10-28T14:12:21+09:00",
-  "last_seen": "2026-12-01",
-  "title": "24インチiMac [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet - グリーン",
-  "category": "mac",
-  "price": 337800,
-  "price_history": [
-   [
-    "2026-10-28",
-    337800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null,
-  "restocked_at": "2026-12-01",
-  "restocked_at_at": "2026-12-01T15:12:22+09:00"
- },
  "G1K50J/A": {
   "first_seen": "2026-08-19",
   "first_seen_at": "2026-08-19T12:58:37+09:00",
@@ -947,10 +893,10 @@
   "restocked_at": "2026-12-01",
   "restocked_at_at": "2026-12-01T15:12:22+09:00"
  },
- "FGDN4J/A": {
+ "FGDR4J/A": {
   "first_seen": "2026-07-30",
   "last_seen": "2026-12-01",
-  "title": "14インチMacBook Pro [整備済製品] 15コアCPUと16コアGPUを搭載したApple M5 Proチップ - シルバー",
+  "title": "14インチMacBook Pro [整備済製品] 15コアCPUと16コアGPUを搭載したApple M5 Proチップ - スペースブラック",
   "category": "mac",
   "price": 363800,
   "price_history": [
@@ -965,10 +911,10 @@
   "restocked_at": "2026-12-01",
   "restocked_at_at": "2026-12-01T11:12:20+09:00"
  },
- "FGDR4J/A": {
+ "FGDN4J/A": {
   "first_seen": "2026-07-30",
   "last_seen": "2026-12-01",
-  "title": "14インチMacBook Pro [整備済製品] 15コアCPUと16コアGPUを搭載したApple M5 Proチップ - スペースブラック",
+  "title": "14インチMacBook Pro [整備済製品] 15コアCPUと16コアGPUを搭載したApple M5 Proチップ - シルバー",
   "category": "mac",
   "price": 363800,
   "price_history": [
@@ -4446,6 +4392,60 @@
   "sold_out_at": null,
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
+ },
+ "G1E81J/A": {
+  "first_seen": "2026-11-24",
+  "first_seen_at": "2026-11-24T13:12:21+09:00",
+  "last_seen": "2026-12-01",
+  "title": "24インチiMac [整備済製品] 8コアCPUと8コアGPUを搭載したApple M4チップ - オレンジ",
+  "category": "mac",
+  "price": 227800,
+  "price_history": [
+   [
+    "2026-11-24",
+    227800
+   ]
+  ],
+  "sold_out_at": "2026-12-01",
+  "baseline": null,
+  "restocked_at": "2026-12-01",
+  "restocked_at_at": "2026-12-01T15:12:22+09:00"
+ },
+ "FDVF4J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-01",
+  "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト",
+  "category": "mac",
+  "price": 301800,
+  "price_history": [
+   [
+    "2026-07-30",
+    301800
+   ]
+  ],
+  "sold_out_at": "2026-12-01",
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-01",
+  "restocked_at_at": "2026-12-01T11:12:20+09:00"
+ },
+ "G1K30J/A": {
+  "first_seen": "2026-10-28",
+  "first_seen_at": "2026-10-28T14:12:21+09:00",
+  "last_seen": "2026-12-01",
+  "title": "24インチiMac [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet - グリーン",
+  "category": "mac",
+  "price": 337800,
+  "price_history": [
+   [
+    "2026-10-28",
+    337800
+   ]
+  ],
+  "sold_out_at": "2026-12-01",
+  "baseline": null,
+  "restocked_at": "2026-12-01",
+  "restocked_at_at": "2026-12-01T15:12:22+09:00"
  },
  "G1MHEJ/A": {
   "first_seen": "2026-07-30",
