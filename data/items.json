@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-01T09:12:32+09:00",
- "count": 190,
+ "generated_at": "2026-12-01T10:12:33+09:00",
+ "count": 189,
  "items": [
   {
    "part_number": "FDEW4J/A",
@@ -970,23 +970,6 @@
    "color": "silver",
    "memory": "",
    "since": "2026-08-25"
-  },
-  {
-   "part_number": "FVV93J/A",
-   "title": "11インチiPad Pro（M4）Wi-Fi 256GB（標準ガラス搭載）- シルバー [整備済製品]",
-   "price": 159800,
-   "url": "https://www.apple.com/jp/shop/product/fvv93j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-ipad-pro-11inch-8th-gen-wifi-silver-202512?wid=800&hei=800&fmt=webp&qlt=90&.v=NlFPcjRNNHN6R2NSYmRWVHhzR3RncWozWHZrUkVsYVVyS0hVRGlPYStneVJKWE1YUEJNNkxRRERaMDhkakthYkdISFp6MzIza09rK2dlcTFuK1R5MTUyTGQvczVjTzVnd1B6UVQwaE1kY2lmdGJqcjU0TEpZZzNUdFFUcDJEZDBoVkhhSUNhRnFBVEZ3WnNsWTR3M3R3&traceId=1",
-   "category": "ipad",
-   "category_name": "iPad",
-   "shipping": "24時間以内",
-   "model": "ipadpro_11",
-   "year": "2024",
-   "capacity": "256gb",
-   "screen": "11inch",
-   "color": "silver",
-   "memory": "",
-   "since": "2026-07-30"
   },
   {
    "part_number": "FNYC3J/A",

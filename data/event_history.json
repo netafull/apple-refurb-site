@@ -19623,6 +19623,14 @@
    "kind": "restock",
    "date": "2026-12-01",
    "price": 193800
+  },
+  {
+   "part_number": "FVV93J/A",
+   "category": "ipad",
+   "title": "11インチiPad Pro（M4）Wi-Fi 256GB（標準ガラス搭載）- シルバー [整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-01",
+   "price": 159800
   }
  ]
 }
