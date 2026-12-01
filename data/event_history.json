@@ -19833,6 +19833,14 @@
    "price": 593800
   },
   {
+   "part_number": "FNXE3J/A",
+   "category": "ipad",
+   "title": "11インチiPad Pro Wi-Fi 128GB - シルバー（第4世代）[整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-01",
+   "price": 124800
+  },
+  {
    "part_number": "FTUQ3J/A",
    "category": "iphone",
    "title": "iPhone 15 Pro 1TB - ブラックチタニウム（SIMフリー）[整備済製品]",
@@ -19993,6 +20001,14 @@
    "price": 619800
   },
   {
+   "part_number": "G1MJ6J/A",
+   "category": "mac",
+   "title": "14インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ - シルバー",
+   "kind": "sold_out",
+   "date": "2026-12-01",
+   "price": 619800
+  },
+  {
    "part_number": "G1MK4J/A",
    "category": "mac",
    "title": "14インチMacBook Pro [整備済製品] 18コアCPUと40コアGPUを搭載したApple M5 Maxチップ - シルバー",
@@ -20021,6 +20037,14 @@
    "category": "mac",
    "title": "14インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ - スペースブラック",
    "kind": "restock",
+   "date": "2026-12-01",
+   "price": 393800
+  },
+  {
+   "part_number": "G1ML4J/A",
+   "category": "mac",
+   "title": "14インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ - スペースブラック",
+   "kind": "sold_out",
    "date": "2026-12-01",
    "price": 393800
   },
@@ -20125,6 +20149,14 @@
    "category": "mac",
    "title": "14インチMacBook Pro [整備済製品] 18コアCPUと40コアGPUを搭載したApple M5 Maxチップ - スペースブラック",
    "kind": "restock",
+   "date": "2026-12-01",
+   "price": 746800
+  },
+  {
+   "part_number": "G1MN1J/A",
+   "category": "mac",
+   "title": "14インチMacBook Pro [整備済製品] 18コアCPUと40コアGPUを搭載したApple M5 Maxチップ - スペースブラック",
+   "kind": "sold_out",
    "date": "2026-12-01",
    "price": 746800
   },
