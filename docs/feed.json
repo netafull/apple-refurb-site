@@ -3,8 +3,19 @@
   "site": "apple",
   "site_name": "林檎ポチ",
   "site_url": "https://apple.netaful.jp/",
-  "generated": "2026-12-03T05:12:28+09:00",
+  "generated": "2026-12-03T06:12:28+09:00",
   "items": [
+    {
+      "id": "apple:FGDR4J/A",
+      "title": "14インチMacBook Pro 15コアCPUと16コアGPUを搭載したApple M5 Proチップ - スペースブラック",
+      "url": "https://apple.netaful.jp/mac/",
+      "date": "2026-12-03",
+      "note": "¥363,800",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp14-m5-spaceblack-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=dXdxeU1SM0NxV0Nlb3NIeVRObG01THNSbmd1eG5SQ2hJT2p2dGxDNGJlNXc3cktFeUtxVnN6Nmh5SDVyeU96Nm5ZdDMremx3N21EQS9OQlBTRXgxeUdTck5IOExYUkZTTTR4dU5FanJ0dnp4SHlwUEZPWnJlYlE2SWFhTWJwTHU&traceId=1",
+      "source": "apple",
+      "source_name": "林檎ポチ",
+      "icon": null
+    },
     {
       "id": "apple:G1K52J/A",
       "title": "24インチiMac 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet、Nano-textureガラス - ブルー",
@@ -210,17 +221,6 @@
       "date": "2026-12-01",
       "note": "¥273,800",
       "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-imac-yellow-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=OEJnRnZ6T2I2a0loUXhQL09vT1V2dFc2N1VPTDBYakhwVy96ZjVGZkVpS2VEL3lKSDg2bFdqdDJJSFNKbFlRNmppU2w4VFNSVERQaklTcWlPMFlGdTFXU284cjVyWHY2ZFFqalVkTllRK1U&traceId=1",
-      "source": "apple",
-      "source_name": "林檎ポチ",
-      "icon": null
-    },
-    {
-      "id": "apple:FWV33J/A",
-      "title": "24インチiMac 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet - ブルー",
-      "url": "https://apple.netaful.jp/mac/",
-      "date": "2026-12-01",
-      "note": "¥275,800→¥261,800（5%OFF）",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-imac-touch-id-blue-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=bkJMZndVZ3FmczBxSlhwVSsrTHZnUTZ2RnZyaU1NM3ZjaUVWSGxDVVVIeGVFR3BNVCtOSS9iaVo4aVVFYkF3VnlPWjFvdU5EZVdwUnRCZ2RHSDBFS25vOGl1NldzcEgrS3dCQmtSQ25yRVFXZEdHNUFPR0hYUU12cjI0VlFzM1A&traceId=1",
       "source": "apple",
       "source_name": "林檎ポチ",
       "icon": null
