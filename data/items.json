@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-02T13:12:33+09:00",
- "count": 236,
+ "generated_at": "2026-12-02T14:12:27+09:00",
+ "count": 235,
  "items": [
   {
    "part_number": "FDEW4J/A",
@@ -2415,23 +2415,6 @@
    "color": "spaceblack",
    "memory": "48gb",
    "since": "2026-07-30"
-  },
-  {
-   "part_number": "G1FC2J/A",
-   "title": "14インチMacBook Pro [整備済製品] 14コアCPUと20コアGPUを搭載したApple M4 Proチップ - シルバー",
-   "price": 471800,
-   "url": "https://www.apple.com/jp/shop/product/g1fc2j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp14-m4-silver-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=WjJGMFJHUEgwNFoydzVmZ0IxN1AvTXExTVkrVjUvZnVYc2Z5Vld3SUljU09wQXdCN3lGYWkxbXNwOVQ5K1pwWUR5ZVpDdUpVU08vSGU1ZXgwbmQ5Rm85SU5KZXphdjAxT1VvTHRKRzlhcWM&traceId=1",
-   "category": "mac",
-   "category_name": "Mac",
-   "shipping": "24時間以内",
-   "model": "macbookpro",
-   "year": "2024",
-   "capacity": "1tb",
-   "screen": "14inch",
-   "color": "silver",
-   "memory": "48gb",
-   "since": "2026-08-24"
   },
   {
    "part_number": "FGDP4J/A",
