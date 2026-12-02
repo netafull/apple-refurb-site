@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-02T21:12:22+09:00",
- "count": 230,
+ "generated_at": "2026-12-02T22:12:22+09:00",
+ "count": 231,
  "items": [
   {
    "part_number": "FDEY4J/A",
@@ -2619,6 +2619,23 @@
    "color": "purple",
    "memory": "24gb",
    "since": "2026-08-19"
+  },
+  {
+   "part_number": "G1JV7J/A",
+   "title": "Mac mini [整備済製品] 14コアCPUと20コアGPUを搭載したApple M4 Proチップ、ギガビットEthernet",
+   "price": 405800,
+   "url": "https://www.apple.com/jp/shop/product/g1jv7j/a",
+   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mac-mini-pro-202501?wid=800&hei=800&fmt=webp&qlt=90&.v=MUZqZ3JUM0g1Wk9tcDV3bml3ODVUYU1ZTzY4RFpJSTBEWE10WnU3Y0lFS25zSXdJWE5qWENkcDE2MnZHK1ptc3JiOFZFN3FUV0tKQTBFRm1maXhPRDlwdnRJditNRFBWdkM0dkhYaTY4MUU&traceId=1",
+   "category": "mac",
+   "category_name": "Mac",
+   "shipping": "24時間以内",
+   "model": "macmini",
+   "year": "2024",
+   "capacity": "1tb",
+   "screen": "",
+   "color": "silver",
+   "memory": "48gb",
+   "since": "2026-09-28"
   },
   {
    "part_number": "G1K51J/A",

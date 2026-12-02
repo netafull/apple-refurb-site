@@ -955,6 +955,24 @@
   "restocked_at": "2026-12-01",
   "restocked_at_at": "2026-12-01T15:12:22+09:00"
  },
+ "G1JV7J/A": {
+  "first_seen": "2026-09-28",
+  "first_seen_at": "2026-09-28T14:42:21+09:00",
+  "last_seen": "2026-12-02",
+  "title": "Mac mini [整備済製品] 14コアCPUと20コアGPUを搭載したApple M4 Proチップ、ギガビットEthernet",
+  "category": "mac",
+  "price": 405800,
+  "price_history": [
+   [
+    "2026-09-28",
+    405800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-02",
+  "restocked_at_at": "2026-12-02T22:12:22+09:00"
+ },
  "G1K13J/A": {
   "first_seen": "2026-09-08",
   "first_seen_at": "2026-09-08T14:12:20+09:00",
@@ -5908,24 +5926,6 @@
    [
     "2026-08-04",
     144800
-   ]
-  ],
-  "sold_out_at": "2026-11-26",
-  "baseline": null,
-  "restocked_at": "2026-11-25",
-  "restocked_at_at": "2026-11-25T15:12:20+09:00"
- },
- "G1JV7J/A": {
-  "first_seen": "2026-09-28",
-  "first_seen_at": "2026-09-28T14:42:21+09:00",
-  "last_seen": "2026-11-26",
-  "title": "Mac mini [整備済製品] 14コアCPUと20コアGPUを搭載したApple M4 Proチップ、ギガビットEthernet",
-  "category": "mac",
-  "price": 405800,
-  "price_history": [
-   [
-    "2026-09-28",
-    405800
    ]
   ],
   "sold_out_at": "2026-11-26",
