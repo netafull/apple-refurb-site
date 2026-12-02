@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-02T11:12:21+09:00",
- "count": 238,
+ "generated_at": "2026-12-02T12:12:22+09:00",
+ "count": 237,
  "items": [
   {
    "part_number": "FDEW4J/A",
@@ -1293,23 +1293,6 @@
    "color": "whitetitanium",
    "memory": "",
    "since": "2026-07-30"
-  },
-  {
-   "part_number": "FU6R3J/A",
-   "title": "iPhone 15 Pro Max 256GB - ナチュラルチタニウム（SIMフリー）[整備済製品]",
-   "price": 151800,
-   "url": "https://www.apple.com/jp/shop/product/fu6r3j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-iphone-15-pro-max-naturaltitanium-202412?wid=800&hei=800&fmt=webp&qlt=90&.v=dkRYUzNIZktUUlpiYVJibmhmNTFOVUpNZ1R1L2lwTjc3NlN5K2tqbmltS2wzZ2l0Q2Y3RXpnREt1U2lXUUgvWXpUajVKU01WM09OMTRRWmJmVkVXaWhWb1BiTjRORlc1Y1lKU3JWempySkppWDFmWWZxbEJxaThCbHhMT0JIcnJmbW94YnYxc1YvNXZ4emJGL0IxNFp3&traceId=1",
-   "category": "iphone",
-   "category_name": "iPhone",
-   "shipping": "24時間以内",
-   "model": "iphone15promax",
-   "year": "",
-   "capacity": "256gb",
-   "screen": "",
-   "color": "naturaltitanium",
-   "memory": "",
-   "since": "2026-07-31"
   },
   {
    "part_number": "FU6T3J/A",
