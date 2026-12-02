@@ -1331,10 +1331,10 @@
   "categories": {
    "homepod": 1,
    "ipad": 64,
-   "iphone": 12,
-   "mac": 130,
+   "iphone": 11,
+   "mac": 129,
    "watch": 26
   },
-  "total": 233
+  "total": 231
  }
 }
