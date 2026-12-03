@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T16:12:29+09:00",
- "count": 216,
+ "generated_at": "2026-12-03T17:12:27+09:00",
+ "count": 214,
  "items": [
   {
    "part_number": "FDEY4J/A",
@@ -3179,40 +3179,6 @@
    "screen": "24inch",
    "color": "purple",
    "memory": "24gb",
-   "since": "2026-12-01"
-  },
-  {
-   "part_number": "FDV94J/A",
-   "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
-   "price": 223800,
-   "url": "https://www.apple.com/jp/shop/product/fdv94j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba15-m5-silver-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=RzRDeEhDSzJOVmhSUDI1ZktlVUQ3VWttVlFCOEUrN0xiSDJ5REt1Z3lzK09wQXdCN3lGYWkxbXNwOVQ5K1pwWUR5ZVpDdUpVU08vSGU1ZXgwbmQ5Rms3Y0czSVNtZnZuMFAvNHZmM1RYd1k&traceId=1",
-   "category": "mac",
-   "category_name": "Mac",
-   "shipping": "24時間以内",
-   "model": "macbookair",
-   "year": "2026",
-   "capacity": "512gb",
-   "screen": "15inch",
-   "color": "silver",
-   "memory": "16gb",
-   "since": "2026-07-30"
-  },
-  {
-   "part_number": "G1E80J/A",
-   "title": "24インチiMac [整備済製品] 8コアCPUと8コアGPUを搭載したApple M4チップ、ギガビットEthernet - オレンジ",
-   "price": 201800,
-   "url": "https://www.apple.com/jp/shop/product/g1e80j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-imac-orange-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=SitTeGk4U1hDeGhzOXZkYjBGektRZ3RoOVdDZXp0UWNGQWpzNzRpNEoxdWVEL3lKSDg2bFdqdDJJSFNKbFlRNmppU2w4VFNSVERQaklTcWlPMFlGdTAwY3F6Z0JpWEp4NVhLQmdaUTkvUjA&traceId=1",
-   "category": "mac",
-   "category_name": "Mac",
-   "shipping": "24時間以内",
-   "model": "imac",
-   "year": "2024",
-   "capacity": "256gb",
-   "screen": "24inch",
-   "color": "orange",
-   "memory": "16gb",
    "since": "2026-12-01"
   },
   {
