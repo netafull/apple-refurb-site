@@ -3541,24 +3541,6 @@
   "restocked_at": "2026-11-06",
   "restocked_at_at": "2026-11-06T15:12:19+09:00"
  },
- "FEPE4J/A": {
-  "first_seen": "2026-08-21",
-  "first_seen_at": "2026-08-21T15:02:06+09:00",
-  "last_seen": "2026-12-03",
-  "title": "Apple Watch SE 3（GPS + Cellularモデル）- 44mmスターライトアルミニウムケースとS/Mスターライトスポーツバンド [整備済製品]",
-  "category": "watch",
-  "price": 46800,
-  "price_history": [
-   [
-    "2026-08-21",
-    46800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null,
-  "restocked_at": "2026-11-27",
-  "restocked_at_at": "2026-11-27T12:12:28+09:00"
- },
  "FEPF4J/A": {
   "first_seen": "2026-08-21",
   "first_seen_at": "2026-08-21T15:02:06+09:00",
@@ -3958,6 +3940,24 @@
   "sold_out_at": null,
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
+ },
+ "FEPE4J/A": {
+  "first_seen": "2026-08-21",
+  "first_seen_at": "2026-08-21T15:02:06+09:00",
+  "last_seen": "2026-12-03",
+  "title": "Apple Watch SE 3（GPS + Cellularモデル）- 44mmスターライトアルミニウムケースとS/Mスターライトスポーツバンド [整備済製品]",
+  "category": "watch",
+  "price": 46800,
+  "price_history": [
+   [
+    "2026-08-21",
+    46800
+   ]
+  ],
+  "sold_out_at": "2026-12-03",
+  "baseline": null,
+  "restocked_at": "2026-11-27",
+  "restocked_at_at": "2026-11-27T12:12:28+09:00"
  },
  "G1E85J/A": {
   "first_seen": "2026-12-01",
