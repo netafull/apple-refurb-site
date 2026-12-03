@@ -20761,6 +20761,14 @@
    "price": 405800
   },
   {
+   "part_number": "G1K51J/A",
+   "category": "mac",
+   "title": "24インチiMac [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet、Nano-textureガラス - ブルー",
+   "kind": "sold_out",
+   "date": "2026-12-03",
+   "price": 399800
+  },
+  {
    "part_number": "G1MH0J/A",
    "category": "mac",
    "title": "14インチMacBook Pro [整備済製品] 15コアCPUと16コアGPUを搭載したApple M5 Proチップ、Nano-textureディスプレイ - シルバー",
@@ -20783,6 +20791,14 @@
    "kind": "sold_out",
    "date": "2026-12-03",
    "price": 1167800
+  },
+  {
+   "part_number": "G1MN9J/A",
+   "category": "mac",
+   "title": "14インチMacBook Pro [整備済製品] 18コアCPUと40コアGPUを搭載したApple M5 Maxチップ、Nano-textureディスプレイ - スペースブラック",
+   "kind": "sold_out",
+   "date": "2026-12-03",
+   "price": 1473800
   }
  ]
 }

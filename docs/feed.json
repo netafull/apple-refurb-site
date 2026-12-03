@@ -3,7 +3,7 @@
   "site": "apple",
   "site_name": "林檎ポチ",
   "site_url": "https://apple.netaful.jp/",
-  "generated": "2026-12-03T20:12:20+09:00",
+  "generated": "2026-12-03T21:12:31+09:00",
   "items": [
     {
       "id": "apple:G1K52J/A",
@@ -67,17 +67,6 @@
       "date": "2026-12-01",
       "note": "¥414,800",
       "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-imac-touch-id-green-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=bkJMZndVZ3FmczBxSlhwVSsrTHZnWGpOQXY5THVCZGFxajdwQzdUR3BLY1ljZG5QZmJlUTZUNkI2cldmNVBMWG5ZdDMremx3N21EQS9OQlBTRXgxeURMdzVkWTNJSnp4L2R4VkJJRnJOTlQ0TjVYSTlBSTJEWFRmd2Q1ejdzcUw&traceId=1",
-      "source": "apple",
-      "source_name": "林檎ポチ",
-      "icon": null
-    },
-    {
-      "id": "apple:G1K51J/A",
-      "title": "24インチiMac 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet、Nano-textureガラス - ブルー",
-      "url": "https://apple.netaful.jp/mac/",
-      "date": "2026-12-01",
-      "note": "¥413,800→¥399,800（3%OFF）",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-imac-touch-id-blue-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=bkJMZndVZ3FmczBxSlhwVSsrTHZnUTZ2RnZyaU1NM3ZjaUVWSGxDVVVIeGVFR3BNVCtOSS9iaVo4aVVFYkF3VnlPWjFvdU5EZVdwUnRCZ2RHSDBFS25vOGl1NldzcEgrS3dCQmtSQ25yRVFXZEdHNUFPR0hYUU12cjI0VlFzM1A&traceId=1",
       "source": "apple",
       "source_name": "林檎ポチ",
       "icon": null
@@ -221,6 +210,17 @@
       "date": "2026-12-01",
       "note": "¥244,800→¥231,800（5%OFF）",
       "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-imac-touch-id-blue-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=bkJMZndVZ3FmczBxSlhwVSsrTHZnUTZ2RnZyaU1NM3ZjaUVWSGxDVVVIeGVFR3BNVCtOSS9iaVo4aVVFYkF3VnlPWjFvdU5EZVdwUnRCZ2RHSDBFS25vOGl1NldzcEgrS3dCQmtSQ25yRVFXZEdHNUFPR0hYUU12cjI0VlFzM1A&traceId=1",
+      "source": "apple",
+      "source_name": "林檎ポチ",
+      "icon": null
+    },
+    {
+      "id": "apple:FWV63J/A",
+      "title": "24インチiMac 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet - パープル",
+      "url": "https://apple.netaful.jp/mac/",
+      "date": "2026-12-01",
+      "note": "¥231,800",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-imac-touch-id-purple-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=bkJMZndVZ3FmczBxSlhwVSsrTHZnVVM3cUlJTGRQM2xLN25jS244d3ZIcUlnUEg4RFNibTl1dHowYmhhdWtZTnZjRDZ3U3RCY3ZWM1JDUm5wVzZQNXF2b2FmbHpNQ3ZWcVhjNkV0OS9nWVhuTzk0Tk5vMEsrVjRKdHJ0bU5oVno&traceId=1",
       "source": "apple",
       "source_name": "林檎ポチ",
       "icon": null
