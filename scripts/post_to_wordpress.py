@@ -137,7 +137,7 @@ def ipad_families(titles: list[str]) -> list[str]:
 # \d+e? だけだと「16e」の"e"が数字の外に取り残されて「iPhone 16」に
 # 化ける(末尾のeはグループ外なので握りつぶされる)。eも含めて1つの
 # 型番として捉える。Airは数字を持たないため別扱いにする
-_IPHONE_RE = re.compile(r"iPhone\s+(Air|\d+e?)(?:\s+(Plus|Pro Max|Pro))?")
+_IPHONE_RE = re.compile(r"iPhone\s+(Air|\d+e?)(?:\s+(Plus|Pro\s+Max|Pro))?")
 _IPHONE_SUFFIX_ORDER = {"": 0, "Plus": 1, "Pro": 2, "Pro Max": 3}
 
 
@@ -147,7 +147,7 @@ def iphone_families(titles: list[str]) -> list[str]:
         m = _IPHONE_RE.search(t)
         if not m:
             continue
-        base, suf = m.group(1), m.group(2) or ""
+        base, suf = m.group(1), re.sub(r"\s+", " ", m.group(2) or "")
         label = f"iPhone {base}" + (f" {suf}" if suf else "")
         if base == "Air":
             key = (1, 0, 0, _IPHONE_SUFFIX_ORDER.get(suf, 9))
