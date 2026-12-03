@@ -3,7 +3,7 @@
   "site": "apple",
   "site_name": "林檎ポチ",
   "site_url": "https://apple.netaful.jp/",
-  "generated": "2026-12-03T12:12:27+09:00",
+  "generated": "2026-12-03T13:12:29+09:00",
   "items": [
     {
       "id": "apple:G1K52J/A",
@@ -160,17 +160,6 @@
       "icon": null
     },
     {
-      "id": "apple:G1E85J/A",
-      "title": "24インチiMac 8コアCPUと8コアGPUを搭載したApple M4チップ - オレンジ",
-      "url": "https://apple.netaful.jp/mac/",
-      "date": "2026-12-01",
-      "note": "¥304,800",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-imac-orange-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=SitTeGk4U1hDeGhzOXZkYjBGektRZ3RoOVdDZXp0UWNGQWpzNzRpNEoxdWVEL3lKSDg2bFdqdDJJSFNKbFlRNmppU2w4VFNSVERQaklTcWlPMFlGdTAwY3F6Z0JpWEp4NVhLQmdaUTkvUjA&traceId=1",
-      "source": "apple",
-      "source_name": "林檎ポチ",
-      "icon": null
-    },
-    {
       "id": "apple:FD2P4J/A",
       "title": "24インチiMac 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet - イエロー",
       "url": "https://apple.netaful.jp/mac/",
@@ -220,6 +209,17 @@
       "url": "https://apple.netaful.jp/mac/",
       "date": "2026-12-01",
       "note": "¥275,800→¥261,800（5%OFF）",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-imac-touch-id-blue-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=bkJMZndVZ3FmczBxSlhwVSsrTHZnUTZ2RnZyaU1NM3ZjaUVWSGxDVVVIeGVFR3BNVCtOSS9iaVo4aVVFYkF3VnlPWjFvdU5EZVdwUnRCZ2RHSDBFS25vOGl1NldzcEgrS3dCQmtSQ25yRVFXZEdHNUFPR0hYUU12cjI0VlFzM1A&traceId=1",
+      "source": "apple",
+      "source_name": "林檎ポチ",
+      "icon": null
+    },
+    {
+      "id": "apple:FWV13J/A",
+      "title": "24インチiMac 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet - ブルー",
+      "url": "https://apple.netaful.jp/mac/",
+      "date": "2026-12-01",
+      "note": "¥244,800→¥231,800（5%OFF）",
       "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-imac-touch-id-blue-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=bkJMZndVZ3FmczBxSlhwVSsrTHZnUTZ2RnZyaU1NM3ZjaUVWSGxDVVVIeGVFR3BNVCtOSS9iaVo4aVVFYkF3VnlPWjFvdU5EZVdwUnRCZ2RHSDBFS25vOGl1NldzcEgrS3dCQmtSQ25yRVFXZEdHNUFPR0hYUU12cjI0VlFzM1A&traceId=1",
       "source": "apple",
       "source_name": "林檎ポチ",
