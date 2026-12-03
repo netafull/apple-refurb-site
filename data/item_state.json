@@ -377,24 +377,6 @@
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
  },
- "FDVE4J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-03",
-  "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト",
-  "category": "mac",
-  "price": 270800,
-  "price_history": [
-   [
-    "2026-07-30",
-    270800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-12-01",
-  "restocked_at_at": "2026-12-01T11:12:20+09:00"
- },
  "FDVT4J/A": {
   "first_seen": "2026-07-30",
   "last_seen": "2026-12-03",
@@ -1962,24 +1944,6 @@
   "first_seen_at": "2026-07-30T12:00:00+09:00",
   "restocked_at": "2026-12-01",
   "restocked_at_at": "2026-12-01T11:12:20+09:00"
- },
- "G1MN7J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-03",
-  "title": "14インチMacBook Pro [整備済製品] 18コアCPUと40コアGPUを搭載したApple M5 Maxチップ、Nano-textureディスプレイ - スペースブラック",
-  "category": "mac",
-  "price": 1167800,
-  "price_history": [
-   [
-    "2026-07-30",
-    1167800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-12-01",
-  "restocked_at_at": "2026-12-01T12:12:26+09:00"
  },
  "G1FW2J/A": {
   "first_seen": "2026-07-30",
@@ -4028,6 +3992,42 @@
   "sold_out_at": null,
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
+ },
+ "FDVE4J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-03",
+  "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト",
+  "category": "mac",
+  "price": 270800,
+  "price_history": [
+   [
+    "2026-07-30",
+    270800
+   ]
+  ],
+  "sold_out_at": "2026-12-03",
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-01",
+  "restocked_at_at": "2026-12-01T11:12:20+09:00"
+ },
+ "G1MN7J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-03",
+  "title": "14インチMacBook Pro [整備済製品] 18コアCPUと40コアGPUを搭載したApple M5 Maxチップ、Nano-textureディスプレイ - スペースブラック",
+  "category": "mac",
+  "price": 1167800,
+  "price_history": [
+   [
+    "2026-07-30",
+    1167800
+   ]
+  ],
+  "sold_out_at": "2026-12-03",
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-01",
+  "restocked_at_at": "2026-12-01T12:12:26+09:00"
  },
  "G1MH0J/A": {
   "first_seen": "2026-07-30",
