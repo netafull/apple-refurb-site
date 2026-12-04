@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T04:12:22+09:00",
- "count": 215,
+ "generated_at": "2026-12-05T05:12:27+09:00",
+ "count": 213,
  "items": [
   {
    "part_number": "FDEY4J/A",
@@ -1038,23 +1038,6 @@
    "color": "space_gray",
    "memory": "",
    "since": "2026-11-24"
-  },
-  {
-   "part_number": "FX2D3ZA/A",
-   "title": "Apple Pencil Pro [整備済製品]",
-   "price": 19800,
-   "url": "https://www.apple.com/jp/shop/product/fx2d3za/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-apple-pencil-pro?wid=800&hei=800&fmt=webp&qlt=90&.v=YjVWTjEyaWRNZ3BxOFBLOGNNLzlqR0UrUUN5NURobTNVYnZlMXBJTTV6NFh1bEh3ZW9GdTdOcG0yazZNaDdaK2VBcUJqNzBSNmF5RUlzRnhMTW41aHZGb1lhSDQweVg0c1BQSUt0WEI3Z1U&traceId=1",
-   "category": "ipad",
-   "category_name": "iPad",
-   "shipping": "24時間以内",
-   "model": "ipadaccessories",
-   "year": "",
-   "capacity": "",
-   "screen": "",
-   "color": "",
-   "memory": "",
-   "since": "2026-08-07"
   },
   {
    "part_number": "FUWA3ZA/A",
@@ -3161,23 +3144,6 @@
    "capacity": "512gb",
    "screen": "15inch",
    "color": "starlight",
-   "memory": "16gb",
-   "since": "2026-07-30"
-  },
-  {
-   "part_number": "FDVH4J/A",
-   "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト",
-   "price": 223800,
-   "url": "https://www.apple.com/jp/shop/product/fdvh4j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba15-m5-midnight-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=RzRDeEhDSzJOVmhSUDI1ZktlVUQ3VzRmWUN2dytQNlNRK0RPVlA1N2Y3N05PUGtsSXhYYzQzWGhCbHQ5VVJhS0ZXZzlzM2cwVmJseGdsS3RYT09za3N2bUhydGh0ZkR5VStUeFJQakFuU1IrYWpGdS9XeFgvbS9ITnNYOEhYaG4&traceId=1",
-   "category": "mac",
-   "category_name": "Mac",
-   "shipping": "24時間以内",
-   "model": "macbookair",
-   "year": "2026",
-   "capacity": "512gb",
-   "screen": "15inch",
-   "color": "midnight",
    "memory": "16gb",
    "since": "2026-07-30"
   },

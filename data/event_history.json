@@ -20929,12 +20929,28 @@
    "price": 223800
   },
   {
+   "part_number": "FDVH4J/A",
+   "category": "mac",
+   "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト",
+   "kind": "sold_out",
+   "date": "2026-12-05",
+   "price": 223800
+  },
+  {
    "part_number": "FDVQ4J/A",
    "category": "mac",
    "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スカイブルー",
    "kind": "restock",
    "date": "2026-12-05",
    "price": 223800
+  },
+  {
+   "part_number": "FX2D3ZA/A",
+   "category": "ipad",
+   "title": "Apple Pencil Pro [整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-05",
+   "price": 19800
   }
  ]
 }
