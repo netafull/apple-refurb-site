@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T18:12:20+09:00",
- "count": 215,
+ "generated_at": "2026-12-04T19:12:31+09:00",
+ "count": 214,
  "items": [
   {
    "part_number": "FDEY4J/A",
@@ -3162,23 +3162,6 @@
    "screen": "24inch",
    "color": "purple",
    "memory": "16gb",
-   "since": "2026-12-01"
-  },
-  {
-   "part_number": "G1E73J/A",
-   "title": "24インチiMac [整備済製品] 8コアCPUと8コアGPUを搭載したApple M4チップ - パープル",
-   "price": 227800,
-   "url": "https://www.apple.com/jp/shop/product/g1e73j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-imac-purple-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=cXRlVkRHRFhPaVFiU2ZZV0Yvbk5ucVJBV2d0VHhUNU54Kzh2SFVkOXhkV2VEL3lKSDg2bFdqdDJJSFNKbFlRNmppU2w4VFNSVERQaklTcWlPMFlGdXlEUE5zRFBjUit0Vnp3bjQ2VUtGSE0&traceId=1",
-   "category": "mac",
-   "category_name": "Mac",
-   "shipping": "24時間以内",
-   "model": "imac",
-   "year": "2024",
-   "capacity": "256gb",
-   "screen": "24inch",
-   "color": "purple",
-   "memory": "24gb",
    "since": "2026-12-01"
   },
   {
