@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T21:12:20+09:00",
- "count": 211,
+ "generated_at": "2026-12-04T22:12:20+09:00",
+ "count": 213,
  "items": [
   {
    "part_number": "FDEY4J/A",
@@ -1242,6 +1242,23 @@
    "color": "whitetitanium",
    "memory": "",
    "since": "2026-07-30"
+  },
+  {
+   "part_number": "FU6R3J/A",
+   "title": "iPhone 15 Pro Max 256GB - ナチュラルチタニウム（SIMフリー）[整備済製品]",
+   "price": 151800,
+   "url": "https://www.apple.com/jp/shop/product/fu6r3j/a",
+   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-iphone-15-pro-max-naturaltitanium-202412?wid=800&hei=800&fmt=webp&qlt=90&.v=dkRYUzNIZktUUlpiYVJibmhmNTFOVUpNZ1R1L2lwTjc3NlN5K2tqbmltS2wzZ2l0Q2Y3RXpnREt1U2lXUUgvWXpUajVKU01WM09OMTRRWmJmVkVXaWhWb1BiTjRORlc1Y1lKU3JWempySkppWDFmWWZxbEJxaThCbHhMT0JIcnJmbW94YnYxc1YvNXZ4emJGL0IxNFp3&traceId=1",
+   "category": "iphone",
+   "category_name": "iPhone",
+   "shipping": "24時間以内",
+   "model": "iphone15promax",
+   "year": "",
+   "capacity": "256gb",
+   "screen": "",
+   "color": "naturaltitanium",
+   "memory": "",
+   "since": "2026-07-31"
   },
   {
    "part_number": "FU6T3J/A",
@@ -3044,6 +3061,23 @@
    "color": "skyblue",
    "memory": "16gb",
    "since": "2026-07-30"
+  },
+  {
+   "part_number": "FCX44J/A",
+   "title": "Mac mini [整備済製品] 12コアCPUと16コアGPUを搭載したApple M4 Proチップ、ギガビットEthernet",
+   "price": 237800,
+   "url": "https://www.apple.com/jp/shop/product/fcx44j/a",
+   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mac-mini-pro-202501?wid=800&hei=800&fmt=webp&qlt=90&.v=MUZqZ3JUM0g1Wk9tcDV3bml3ODVUYU1ZTzY4RFpJSTBEWE10WnU3Y0lFS25zSXdJWE5qWENkcDE2MnZHK1ptc3JiOFZFN3FUV0tKQTBFRm1maXhPRDlwdnRJditNRFBWdkM0dkhYaTY4MUU&traceId=1",
+   "category": "mac",
+   "category_name": "Mac",
+   "shipping": "24時間以内",
+   "model": "macmini",
+   "year": "2024",
+   "capacity": "512gb",
+   "screen": "",
+   "color": "silver",
+   "memory": "24gb",
+   "since": "2026-08-26"
   },
   {
    "part_number": "FWUU3J/A",
