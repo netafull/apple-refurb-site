@@ -977,6 +977,24 @@
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
  },
+ "G1MZ0J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-04",
+  "title": "16インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ、Nano-textureディスプレイ - スペースブラック",
+  "category": "mac",
+  "price": 464800,
+  "price_history": [
+   [
+    "2026-07-30",
+    464800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-04",
+  "restocked_at_at": "2026-12-04T12:12:19+09:00"
+ },
  "FFEL4J/A": {
   "first_seen": "2026-07-30",
   "last_seen": "2026-12-04",
@@ -1342,6 +1360,24 @@
   "first_seen_at": "2026-07-30T12:00:00+09:00",
   "restocked_at": "2026-12-01",
   "restocked_at_at": "2026-12-01T12:12:26+09:00"
+ },
+ "G1N05J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-04",
+  "title": "16インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ、Nano-textureディスプレイ - スペースブラック",
+  "category": "mac",
+  "price": 632800,
+  "price_history": [
+   [
+    "2026-07-30",
+    632800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-04",
+  "restocked_at_at": "2026-12-04T12:12:19+09:00"
  },
  "FX2W3J/A": {
   "first_seen": "2026-07-30",
@@ -1990,6 +2026,42 @@
   "sold_out_at": null,
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
+ },
+ "FUWA3ZA/A": {
+  "first_seen": "2026-07-31",
+  "last_seen": "2026-12-04",
+  "title": "Apple Pencil（USB-C）[整備済製品]",
+  "category": "ipad",
+  "price": 12800,
+  "price_history": [
+   [
+    "2026-07-31",
+    12800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "first_seen_at": "2026-07-31T12:00:00+09:00",
+  "restocked_at": "2026-12-04",
+  "restocked_at_at": "2026-12-04T12:12:19+09:00"
+ },
+ "FX2D3ZA/A": {
+  "first_seen": "2026-08-07",
+  "first_seen_at": "2026-08-07T14:20:27+09:00",
+  "last_seen": "2026-12-04",
+  "title": "Apple Pencil Pro [整備済製品]",
+  "category": "ipad",
+  "price": 19800,
+  "price_history": [
+   [
+    "2026-08-07",
+    19800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-04",
+  "restocked_at_at": "2026-12-04T12:12:19+09:00"
  },
  "FNXD3J/A": {
   "first_seen": "2026-11-24",
@@ -5181,24 +5253,6 @@
   "restocked_at": "2026-11-27",
   "restocked_at_at": "2026-11-27T12:12:28+09:00"
  },
- "G1MZ0J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-11-29",
-  "title": "16インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ、Nano-textureディスプレイ - スペースブラック",
-  "category": "mac",
-  "price": 464800,
-  "price_history": [
-   [
-    "2026-07-30",
-    464800
-   ]
-  ],
-  "sold_out_at": "2026-11-29",
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-11-25",
-  "restocked_at_at": "2026-11-25T15:12:20+09:00"
- },
  "FHFD4J/A": {
   "first_seen": "2026-07-30",
   "last_seen": "2026-11-29",
@@ -5652,24 +5706,6 @@
   "baseline": null,
   "restocked_at": "2026-11-24",
   "restocked_at_at": "2026-11-24T17:12:27+09:00"
- },
- "FX2D3ZA/A": {
-  "first_seen": "2026-08-07",
-  "first_seen_at": "2026-08-07T14:20:27+09:00",
-  "last_seen": "2026-11-27",
-  "title": "Apple Pencil Pro [整備済製品]",
-  "category": "ipad",
-  "price": 19800,
-  "price_history": [
-   [
-    "2026-08-07",
-    19800
-   ]
-  ],
-  "sold_out_at": "2026-11-27",
-  "baseline": null,
-  "restocked_at": "2026-11-27",
-  "restocked_at_at": "2026-11-27T12:12:28+09:00"
  },
  "G1LY3J/A": {
   "first_seen": "2026-07-30",
@@ -7270,24 +7306,6 @@
   "sold_out_at": "2026-11-20",
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
- },
- "FUWA3ZA/A": {
-  "first_seen": "2026-07-31",
-  "last_seen": "2026-11-20",
-  "title": "Apple Pencil（USB-C）[整備済製品]",
-  "category": "ipad",
-  "price": 12800,
-  "price_history": [
-   [
-    "2026-07-31",
-    12800
-   ]
-  ],
-  "sold_out_at": "2026-11-20",
-  "baseline": null,
-  "first_seen_at": "2026-07-31T12:00:00+09:00",
-  "restocked_at": "2026-11-20",
-  "restocked_at_at": "2026-11-20T12:12:29+09:00"
  },
  "FU093J/A": {
   "first_seen": "2026-07-31",
@@ -12230,24 +12248,6 @@
   "baseline": null,
   "restocked_at": "2026-10-04",
   "restocked_at_at": "2026-10-04T04:42:21+09:00"
- },
- "G1N05J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-10-05",
-  "title": "16インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ、Nano-textureディスプレイ - スペースブラック",
-  "category": "mac",
-  "price": 632800,
-  "price_history": [
-   [
-    "2026-07-30",
-    632800
-   ]
-  ],
-  "sold_out_at": "2026-10-05",
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-08-08",
-  "restocked_at_at": "2026-08-08T14:23:02+09:00"
  },
  "FCJD4J/A": {
   "first_seen": "2026-09-25",

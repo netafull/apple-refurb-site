@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T11:12:30+09:00",
- "count": 210,
+ "generated_at": "2026-12-04T12:12:19+09:00",
+ "count": 214,
  "items": [
   {
    "part_number": "FDEY4J/A",
@@ -1057,6 +1057,40 @@
    "since": "2026-11-24"
   },
   {
+   "part_number": "FX2D3ZA/A",
+   "title": "Apple Pencil Pro [整備済製品]",
+   "price": 19800,
+   "url": "https://www.apple.com/jp/shop/product/fx2d3za/a",
+   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-apple-pencil-pro?wid=800&hei=800&fmt=webp&qlt=90&.v=YjVWTjEyaWRNZ3BxOFBLOGNNLzlqR0UrUUN5NURobTNVYnZlMXBJTTV6NFh1bEh3ZW9GdTdOcG0yazZNaDdaK2VBcUJqNzBSNmF5RUlzRnhMTW41aHZGb1lhSDQweVg0c1BQSUt0WEI3Z1U&traceId=1",
+   "category": "ipad",
+   "category_name": "iPad",
+   "shipping": "24時間以内",
+   "model": "ipadaccessories",
+   "year": "",
+   "capacity": "",
+   "screen": "",
+   "color": "",
+   "memory": "",
+   "since": "2026-08-07"
+  },
+  {
+   "part_number": "FUWA3ZA/A",
+   "title": "Apple Pencil（USB-C）[整備済製品]",
+   "price": 12800,
+   "url": "https://www.apple.com/jp/shop/product/fuwa3za/a",
+   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-apple-pencil-usb-c?wid=800&hei=800&fmt=webp&qlt=90&.v=YjVWTjEyaWRNZ3BxOFBLOGNNLzlqUHJRZTFuZTRxb0dzOWZHZDhLVmpOMmVEL3lKSDg2bFdqdDJJSFNKbFlRNldGNWdLSCtaOGlPbUxiVHlFWlFtaGhySFg1MlprSWF0STdiLzVlYWNPVGs&traceId=1",
+   "category": "ipad",
+   "category_name": "iPad",
+   "shipping": "24時間以内",
+   "model": "ipadaccessories",
+   "year": "",
+   "capacity": "",
+   "screen": "",
+   "color": "",
+   "memory": "",
+   "since": "2026-07-31"
+  },
+  {
    "part_number": "FU6Y3J/A",
    "title": "iPhone 15 Pro Max 1TB - ブラックチタニウム（SIMフリー）[整備済製品]",
    "price": 211800,
@@ -1924,6 +1958,23 @@
    "since": "2026-07-30"
   },
   {
+   "part_number": "G1N05J/A",
+   "title": "16インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ、Nano-textureディスプレイ - スペースブラック",
+   "price": 632800,
+   "url": "https://www.apple.com/jp/shop/product/g1n05j/a",
+   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp16-m5-spaceblack-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=TGFvMzVxTG1qaGZ0MGErRmlGQ3ZpYnNSbmd1eG5SQ2hJT2p2dGxDNGJlNXc3cktFeUtxVnN6Nmh5SDVyeU96Nm5ZdDMremx3N21EQS9OQlBTRXgxeUFKSGpwS2IzbW9GRnhuTmJPeUJKa0xXcXVqdkEwa1dyZWtYOGQzeVl6SUs&traceId=1",
+   "category": "mac",
+   "category_name": "Mac",
+   "shipping": "24時間以内",
+   "model": "macbookpro",
+   "year": "2026",
+   "capacity": "2tb",
+   "screen": "16inch",
+   "color": "spaceblack",
+   "memory": "48gb",
+   "since": "2026-07-30"
+  },
+  {
    "part_number": "FGDQ4J/A",
    "title": "14インチMacBook Pro [整備済製品] 18コアCPUと32コアGPUを搭載したApple M5 Maxチップ - シルバー",
    "price": 593800,
@@ -2294,6 +2345,23 @@
    "capacity": "1tb",
    "screen": "16inch",
    "color": "silver",
+   "memory": "24gb",
+   "since": "2026-07-30"
+  },
+  {
+   "part_number": "G1MZ0J/A",
+   "title": "16インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ、Nano-textureディスプレイ - スペースブラック",
+   "price": 464800,
+   "url": "https://www.apple.com/jp/shop/product/g1mz0j/a",
+   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp16-m5-spaceblack-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=TGFvMzVxTG1qaGZ0MGErRmlGQ3ZpYnNSbmd1eG5SQ2hJT2p2dGxDNGJlNXc3cktFeUtxVnN6Nmh5SDVyeU96Nm5ZdDMremx3N21EQS9OQlBTRXgxeUFKSGpwS2IzbW9GRnhuTmJPeUJKa0xXcXVqdkEwa1dyZWtYOGQzeVl6SUs&traceId=1",
+   "category": "mac",
+   "category_name": "Mac",
+   "shipping": "24時間以内",
+   "model": "macbookpro",
+   "year": "2026",
+   "capacity": "1tb",
+   "screen": "16inch",
+   "color": "spaceblack",
    "memory": "24gb",
    "since": "2026-07-30"
   },

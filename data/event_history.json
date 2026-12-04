@@ -20801,6 +20801,22 @@
    "price": 1473800
   },
   {
+   "part_number": "FUWA3ZA/A",
+   "category": "ipad",
+   "title": "Apple Pencil（USB-C）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-04",
+   "price": 12800
+  },
+  {
+   "part_number": "FX2D3ZA/A",
+   "category": "ipad",
+   "title": "Apple Pencil Pro [整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-04",
+   "price": 19800
+  },
+  {
    "part_number": "G1ML5J/A",
    "category": "mac",
    "title": "14インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ、Nano-textureディスプレイ - スペースブラック",
@@ -20815,6 +20831,22 @@
    "kind": "sold_out",
    "date": "2026-12-04",
    "price": 581800
+  },
+  {
+   "part_number": "G1MZ0J/A",
+   "category": "mac",
+   "title": "16インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ、Nano-textureディスプレイ - スペースブラック",
+   "kind": "restock",
+   "date": "2026-12-04",
+   "price": 464800
+  },
+  {
+   "part_number": "G1N05J/A",
+   "category": "mac",
+   "title": "16インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ、Nano-textureディスプレイ - スペースブラック",
+   "kind": "restock",
+   "date": "2026-12-04",
+   "price": 632800
   }
  ]
 }
