@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T20:12:20+09:00",
- "count": 212,
+ "generated_at": "2026-12-04T21:12:20+09:00",
+ "count": 211,
  "items": [
   {
    "part_number": "FDEY4J/A",
@@ -1021,23 +1021,6 @@
    "color": "silver",
    "memory": "",
    "since": "2026-10-26"
-  },
-  {
-   "part_number": "FYGY3J/A",
-   "title": "iPad mini（A17 Pro）Wi‑Fi 512GB - スペースグレイ [整備済製品]",
-   "price": 128800,
-   "url": "https://www.apple.com/jp/shop/product/fygy3j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-ipad-mini-7th-gen-wifi-spacegray-202603?wid=800&hei=800&fmt=webp&qlt=90&.v=dElmSGF2ODJXckVVcy9wNmZBVXE0WVdGWCtuTUlmNzZWcFdRTVczdVFIYncrZEFJa2sxZ29pNWhNNVROSXZlSWJEZlBJQ2ZHV1F3ZXMxVnZTTG94Yi9jVTIwcEJjL3Axby9SNE1La0phb1cwVzd6RkRUK01tYk45VCtHYk1UMDY&traceId=1",
-   "category": "ipad",
-   "category_name": "iPad",
-   "shipping": "24時間以内",
-   "model": "ipadmini6",
-   "year": "2024",
-   "capacity": "512gb",
-   "screen": "8_3inch",
-   "color": "space_gray",
-   "memory": "",
-   "since": "2026-08-28"
   },
   {
    "part_number": "FNXD3J/A",
