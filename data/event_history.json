@@ -20911,6 +20911,30 @@
    "kind": "restock",
    "date": "2026-12-04",
    "price": 632800
+  },
+  {
+   "part_number": "FDVD4J/A",
+   "category": "mac",
+   "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト",
+   "kind": "restock",
+   "date": "2026-12-05",
+   "price": 223800
+  },
+  {
+   "part_number": "FDVH4J/A",
+   "category": "mac",
+   "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト",
+   "kind": "restock",
+   "date": "2026-12-05",
+   "price": 223800
+  },
+  {
+   "part_number": "FDVQ4J/A",
+   "category": "mac",
+   "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スカイブルー",
+   "kind": "restock",
+   "date": "2026-12-05",
+   "price": 223800
   }
  ]
 }
