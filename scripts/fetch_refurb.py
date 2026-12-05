@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import datetime
 import json
+import os
 import re
 import sys
 import time
@@ -37,6 +38,13 @@ USER_AGENT = (
 )
 # 1カテゴリ1リクエストなので全体でも7リクエスト。それでも間隔は空ける
 REQUEST_INTERVAL = 1.0
+
+# 取得自体は成功したのに中身が空・激減している回(tilesのキー名変更、normalizeが
+# 全件Noneなど)を検知する歯止め。前回在庫がこの件数以上のカテゴリで、今回が
+# 前回の STOCK_DROP_RATIO 未満なら取得不良とみなして中止する。
+# homepod のように在庫が数件しかないカテゴリは本当に売り切れで0になり得るので対象外
+STOCK_DROP_MIN_PREV = 4
+STOCK_DROP_RATIO = 0.5
 
 
 def fetch_html(slug: str, base_url: str) -> str:
@@ -158,6 +166,33 @@ def normalize(tile: dict, category: dict, base_url: str) -> dict | None:
     }
 
 
+def find_stock_drops(
+    categories: list[dict],
+    state: dict,
+    counts: dict[str, int],
+    ok_slugs: set[str],
+) -> list[tuple[str, int, int]]:
+    """取得に成功したのに在庫が激減したカテゴリを (名前, 前回件数, 今回件数) で返す。
+
+    前回件数は state 上で売り切れていない商品の数、今回件数は normalize できた件数。
+    """
+    prev_counts: dict[str, int] = {}
+    for e in state.values():
+        if not e.get("sold_out_at"):
+            cat = e.get("category")
+            prev_counts[cat] = prev_counts.get(cat, 0) + 1
+    drops = []
+    for cat in categories:
+        slug = cat["slug"]
+        if slug not in ok_slugs:
+            continue
+        prev = prev_counts.get(slug, 0)
+        now = counts.get(slug, 0)
+        if prev >= STOCK_DROP_MIN_PREV and now < prev * STOCK_DROP_RATIO:
+            drops.append((cat["name"], prev, now))
+    return drops
+
+
 def load_state() -> dict:
     try:
         raw = STATE_PATH.read_text(encoding="utf-8")
@@ -191,6 +226,7 @@ def main() -> int:
 
     items: dict[str, dict] = {}
     ok_slugs: set[str] = set()
+    fetched_counts: dict[str, int] = {}
     per_category: list[tuple[str, int]] = []
 
     for i, cat in enumerate(categories):
@@ -208,13 +244,22 @@ def main() -> int:
 
         ok_slugs.add(cat["slug"])
         count = 0
+        rejected = 0
         for tile in data.get("tiles") or []:
             item = normalize(tile, cat, base_url)
             if item is None:
+                rejected += 1
                 continue
             count += 1
             # accessories は homepod 等と品揃えが重複する。先に出た方を採用する
             items.setdefault(item["part_number"], item)
+        fetched_counts[cat["slug"]] = count
+        if rejected:
+            print(
+                f"[warn] {cat['slug']}: {rejected}件のタイルを商品として読み取れませんでした"
+                f"(読み取れた件数 {count})",
+                file=sys.stderr,
+            )
         per_category.append((cat["name"], count))
 
     # 「1件も取れなかった」だけを見ていると、一部のカテゴリだけ失敗した場合に
@@ -232,6 +277,22 @@ def main() -> int:
             print(
                 f"[error] 在庫のあるカテゴリの取得に失敗しました: {' / '.join(lost)}。"
                 "欠けたサイトで前回の公開内容を上書きしないよう中止します",
+                file=sys.stderr,
+            )
+            return 1
+
+    # 取得は成功したが中身が空・激減しているカテゴリ。bootstrap はあるのに
+    # tiles が空、キー名変更、normalize が全件 None などで起きる。素通りすると
+    # そのカテゴリの在庫が全部「売り切れ」になり、次の回に全部「再入荷」として
+    # RSS・feed.json・ネタフル下書き・ntfy に流れてしまう
+    if os.environ.get("ALLOW_STOCK_DROP") != "1":
+        drops = find_stock_drops(categories, state, fetched_counts, ok_slugs)
+        if drops:
+            detail = " / ".join(f"{n} 前回在庫{p}件→今回{c}件" for n, p, c in drops)
+            print(
+                f"[error] 在庫が異常に減ったカテゴリがあります(取得は成功): {detail}。"
+                "取得不良の疑いがあるため中止します。本当に大量に売り切れた場合は"
+                "ALLOW_STOCK_DROP=1 を付けて実行してください",
                 file=sys.stderr,
             )
             return 1
