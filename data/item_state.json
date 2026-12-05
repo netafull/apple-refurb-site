@@ -33,24 +33,6 @@
   "restocked_at": "2026-10-12",
   "restocked_at_at": "2026-10-12T15:12:21+09:00"
  },
- "FDVD4J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-05",
-  "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト",
-  "category": "mac",
-  "price": 223800,
-  "price_history": [
-   [
-    "2026-07-30",
-    223800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-12-05",
-  "restocked_at_at": "2026-12-05T03:12:22+09:00"
- },
  "FWUU3J/A": {
   "first_seen": "2026-08-19",
   "first_seen_at": "2026-08-19T12:58:37+09:00",
@@ -1346,24 +1328,6 @@
   "first_seen_at": "2026-07-30T12:00:00+09:00",
   "restocked_at": "2026-12-01",
   "restocked_at_at": "2026-12-01T12:12:26+09:00"
- },
- "G1N05J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-05",
-  "title": "16インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ、Nano-textureディスプレイ - スペースブラック",
-  "category": "mac",
-  "price": 632800,
-  "price_history": [
-   [
-    "2026-07-30",
-    632800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-12-04",
-  "restocked_at_at": "2026-12-04T12:12:19+09:00"
  },
  "FX2W3J/A": {
   "first_seen": "2026-07-30",
@@ -3417,24 +3381,6 @@
   "restocked_at": "2026-11-27",
   "restocked_at_at": "2026-11-27T12:12:28+09:00"
  },
- "FEPC4J/A": {
-  "first_seen": "2026-08-21",
-  "first_seen_at": "2026-08-21T15:02:06+09:00",
-  "last_seen": "2026-12-05",
-  "title": "Apple Watch SE 3（GPS + Cellularモデル）- 40mmミッドナイトアルミニウムケースとM/Lミッドナイトスポーツバンド [整備済製品]",
-  "category": "watch",
-  "price": 41800,
-  "price_history": [
-   [
-    "2026-08-21",
-    41800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null,
-  "restocked_at": "2026-11-06",
-  "restocked_at_at": "2026-11-06T15:12:19+09:00"
- },
  "FEPF4J/A": {
   "first_seen": "2026-08-21",
   "first_seen_at": "2026-08-21T15:02:06+09:00",
@@ -3794,6 +3740,60 @@
   "sold_out_at": null,
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
+ },
+ "FDVD4J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-05",
+  "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト",
+  "category": "mac",
+  "price": 223800,
+  "price_history": [
+   [
+    "2026-07-30",
+    223800
+   ]
+  ],
+  "sold_out_at": "2026-12-05",
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-05",
+  "restocked_at_at": "2026-12-05T03:12:22+09:00"
+ },
+ "G1N05J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-05",
+  "title": "16インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ、Nano-textureディスプレイ - スペースブラック",
+  "category": "mac",
+  "price": 632800,
+  "price_history": [
+   [
+    "2026-07-30",
+    632800
+   ]
+  ],
+  "sold_out_at": "2026-12-05",
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-04",
+  "restocked_at_at": "2026-12-04T12:12:19+09:00"
+ },
+ "FEPC4J/A": {
+  "first_seen": "2026-08-21",
+  "first_seen_at": "2026-08-21T15:02:06+09:00",
+  "last_seen": "2026-12-05",
+  "title": "Apple Watch SE 3（GPS + Cellularモデル）- 40mmミッドナイトアルミニウムケースとM/Lミッドナイトスポーツバンド [整備済製品]",
+  "category": "watch",
+  "price": 41800,
+  "price_history": [
+   [
+    "2026-08-21",
+    41800
+   ]
+  ],
+  "sold_out_at": "2026-12-05",
+  "baseline": null,
+  "restocked_at": "2026-11-06",
+  "restocked_at_at": "2026-11-06T15:12:19+09:00"
  },
  "FEPJ4J/A": {
   "first_seen": "2026-08-21",
