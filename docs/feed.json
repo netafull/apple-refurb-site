@@ -3,19 +3,8 @@
   "site": "apple",
   "site_name": "林檎ポチ",
   "site_url": "https://apple.netaful.jp/",
-  "generated": "2026-12-05T20:12:19+09:00",
+  "generated": "2026-12-05T21:12:20+09:00",
   "items": [
-    {
-      "id": "apple:FUWA3ZA/A",
-      "title": "Apple Pencil（USB-C）",
-      "url": "https://apple.netaful.jp/",
-      "date": "2026-12-05",
-      "note": "¥12,800",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-apple-pencil-usb-c?wid=800&hei=800&fmt=webp&qlt=90&.v=YjVWTjEyaWRNZ3BxOFBLOGNNLzlqUHJRZTFuZTRxb0dzOWZHZDhLVmpOMmVEL3lKSDg2bFdqdDJJSFNKbFlRNldGNWdLSCtaOGlPbUxiVHlFWlFtaGhySFg1MlprSWF0STdiLzVlYWNPVGs&traceId=1",
-      "source": "apple",
-      "source_name": "林檎ポチ",
-      "icon": null
-    },
     {
       "id": "apple:FCX44J/A",
       "title": "Mac mini 12コアCPUと16コアGPUを搭載したApple M4 Proチップ、ギガビットEthernet",

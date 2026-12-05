@@ -1359,13 +1359,12 @@
  },
  "2026-12-05": {
   "categories": {
-   "accessories": 1,
    "homepod": 1,
    "ipad": 59,
    "iphone": 12,
    "mac": 111,
    "watch": 22
   },
-  "total": 206
+  "total": 205
  }
 }
