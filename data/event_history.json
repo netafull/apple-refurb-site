@@ -21023,6 +21023,14 @@
    "kind": "sold_out",
    "date": "2026-12-05",
    "price": 632800
+  },
+  {
+   "part_number": "FCX44J/A",
+   "category": "mac",
+   "title": "Mac mini [整備済製品] 12コアCPUと16コアGPUを搭載したApple M4 Proチップ、ギガビットEthernet",
+   "kind": "sold_out",
+   "date": "2026-12-06",
+   "price": 237800
   }
  ]
 }
