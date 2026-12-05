@@ -17,6 +17,17 @@ Authorizationヘッダーを剥ぎ取るため通らず(rest_not_logged_in)、�
 やサイト生成そのものは止めたくないため、失敗時も終了コード0で抜ける
 (ワークフロー側でこのステップより前のコミット・pushはすでに終わっている
 想定)。
+
+重複防止と再試行(2026-12-05):
+同じ日(JST)・同じカテゴリの下書きは1本だけ作る。作成済みの記録は
+data/wp_drafts.json に持ち、workflowが状態としてコミットする。
+  {"YYYY-MM-DD": {"mac": {"post_id": 123},
+                  "ipad": {"failed": true, "attempts": 2, "failure_notified": true}}}
+- 記録に post_id があるカテゴリは、オーナーが編集中かもしれないので
+  上書き・更新はせず、新しい下書きも作らない
+- 失敗したカテゴリは、同じ日の次の実行で(新規入荷が無くても)その時点の
+  在庫で本文を作り直して再試行する。試行は1日 MAX_ATTEMPTS_PER_DAY 回まで
+- 失敗通知(ntfy)は同じ日・同じカテゴリで1回だけ
 """
 
 from __future__ import annotations
@@ -36,6 +47,12 @@ ROOT = Path(__file__).resolve().parent.parent
 CONFIG_PATH = ROOT / "config.json"
 ITEMS_PATH = ROOT / "data" / "items.json"
 NEW_ARRIVALS_PATH = ROOT / "data" / "new_arrivals.json"
+DRAFTS_PATH = ROOT / "data" / "wp_drafts.json"
+
+# 1日・1カテゴリあたりの下書き作成の試行上限(成功・失敗を問わず失敗側だけ数える)
+MAX_ATTEMPTS_PER_DAY = 3
+# 記録に残す日数(今日を含む)。古い日付は保存時に削る
+DRAFT_RECORD_KEEP_DAYS = 3
 
 JST = datetime.timezone(datetime.timedelta(hours=9))
 
@@ -225,7 +242,7 @@ def make_transport(url: str) -> xmlrpc.client.Transport:
     サーバーがTCPは受け付けるのに応答を返さない状態になると wp.newPost が
     永久に返らず、ワークフローがジョブ上限(360分)まで走り続けてしまう。
     ステップの continue-on-error はハングには効かない(失敗ではないため)。
-    林檎ポチは30分間隔・cancel-in-progress: false なので、その間ずっと
+    林檎ポチは1時間間隔・cancel-in-progress: false なので、その間ずっと
     後続の実行がキューに詰まってサイトが更新されなくなる
     """
     base = (
@@ -288,6 +305,32 @@ def notify_ntfy(topic: str, title: str, message: str, click_url: str = "") -> No
         print(f"[warn] ntfy通知に失敗しました: {e}", file=sys.stderr)
 
 
+def _today() -> datetime.date:
+    return datetime.datetime.now(JST).date()
+
+
+def load_drafts(path: Path) -> dict:
+    """下書きの記録を読む。無い・壊れている場合は空として扱う(再作成を優先)。"""
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return {}
+    except json.JSONDecodeError as e:
+        print(f"[warn] {path.name} が壊れているため空として扱います ({e})", file=sys.stderr)
+        return {}
+    return data if isinstance(data, dict) else {}
+
+
+def save_drafts(path: Path, drafts: dict, today: datetime.date) -> None:
+    """今日を含む直近 DRAFT_RECORD_KEEP_DAYS 日分だけ残して保存する。"""
+    oldest = (today - datetime.timedelta(days=DRAFT_RECORD_KEEP_DAYS - 1)).isoformat()
+    kept = {d: v for d, v in drafts.items() if d >= oldest}
+    path.write_text(
+        json.dumps(kept, ensure_ascii=False, indent=1, sort_keys=True) + "\n",
+        encoding="utf-8",
+    )
+
+
 def main() -> int:
     dry_run = "--dry-run" in sys.argv
 
@@ -318,12 +361,24 @@ def main() -> int:
         print(f"[warn] {NEW_ARRIVALS_PATH.name} が壊れています ({e})", file=sys.stderr)
         return 0
 
+    today = _today()
+    today_key = today.isoformat()
+    drafts = load_drafts(DRAFTS_PATH)
+    today_rec = drafts.setdefault(today_key, {})
+
     arrived = {it["category"] for it in new_arrivals} & set(TARGET_CATEGORIES)
     if force_category in TARGET_CATEGORIES:
         arrived.add(force_category)
         print(f"[info] {force_category}を強制的に対象にします(FORCE_CATEGORY)")
-    if not arrived:
-        print("対象カテゴリ(mac/ipad/iphone/watch)の新規入荷は無いため投稿はスキップします")
+    # 今日すでに失敗しているカテゴリは、新規入荷が無くても再試行の対象にする
+    retry = {
+        slug
+        for slug in TARGET_CATEGORIES
+        if (today_rec.get(slug) or {}).get("failed")
+    }
+    targets = arrived | retry
+    if not targets:
+        print("対象カテゴリ(mac/ipad/iphone/watch)の新規入荷・再試行対象は無いため投稿はスキップします")
         return 0
 
     all_items = json.loads(ITEMS_PATH.read_text(encoding="utf-8"))["items"]
@@ -331,13 +386,20 @@ def main() -> int:
     for it in all_items:
         by_cat.setdefault(it["category"], []).append(it)
 
-    today = datetime.datetime.now(JST).date()
     site_url = config.get("site_url", "")
     wp_site_url = wp_cfg.get("site_url", "").rstrip("/")
     ntfy_topic = os.environ.get("NTFY_TOPIC", "")
 
     for slug in TARGET_CATEGORIES:
-        if slug not in arrived:
+        if slug not in targets:
+            continue
+        rec = today_rec.get(slug) or {}
+        if rec.get("post_id"):
+            print(f"[info] {slug}: 今日({today_key})の下書きは作成済み(post id {rec['post_id']})のためスキップします")
+            continue
+        attempts = int(rec.get("attempts", 0))
+        if rec.get("failed") and attempts >= MAX_ATTEMPTS_PER_DAY:
+            print(f"[info] {slug}: 今日の試行上限({MAX_ATTEMPTS_PER_DAY}回)に達したためスキップします")
             continue
         cat_cfg = wp_cfg["categories"].get(slug)
         items = by_cat.get(slug) or []
@@ -354,28 +416,38 @@ def main() -> int:
             print()
             continue
 
+        failure = None
         try:
             post_id = create_draft(wp_cfg, app_password, title, content, cat_cfg["tag_id"])
         except xmlrpc.client.Fault as e:
-            print(
-                f"[error] {slug}: WordPress投稿に失敗しました "
-                f"(fault {e.faultCode}: {e.faultString})",
-                file=sys.stderr,
-            )
-            continue
+            failure = f"fault {e.faultCode}: {e.faultString}"
         except (xmlrpc.client.ProtocolError, OSError) as e:
-            print(f"[error] {slug}: WordPress投稿に失敗しました: {e}", file=sys.stderr)
-            continue
+            failure = str(e)
         except xml.parsers.expat.ExpatError as e:
             # WordPress側がXMLとして壊れた応答を返すことがある(サーバー側の
             # 一時的な不調やPHPの警告混入とみられる)。他カテゴリの投稿を
             # 道連れにしないよう、ここで打ち切らず次のカテゴリへ進む
-            print(
-                f"[error] {slug}: WordPressの応答が不正なXMLでした: {e}",
-                file=sys.stderr,
-            )
+            failure = f"応答が不正なXMLでした: {e}"
+
+        if failure is not None:
+            print(f"[error] {slug}: WordPress投稿に失敗しました ({failure})", file=sys.stderr)
+            new_rec = {"failed": True, "attempts": attempts + 1}
+            if rec.get("failure_notified"):
+                new_rec["failure_notified"] = True
+            else:
+                # 同じ日・同じカテゴリで1回だけ。詳細(エラー文)は通知に載せない
+                notify_ntfy(
+                    ntfy_topic,
+                    "林檎ポチ: 下書き作成に失敗",
+                    f"{cat_cfg['label']}の下書きを作れませんでした。同じ日のうちに次の実行で再試行します",
+                )
+                new_rec["failure_notified"] = True
+            today_rec[slug] = new_rec
+            save_drafts(DRAFTS_PATH, drafts, today)
             continue
 
+        today_rec[slug] = {"post_id": post_id}
+        save_drafts(DRAFTS_PATH, drafts, today)
         print(f"下書き作成: 「{title}」(post id {post_id})")
         edit_url = f"{wp_site_url}/wp-admin/post.php?post={post_id}&action=edit"
         notify_ntfy(ntfy_topic, "林檎ポチ: 新着下書き", title, click_url=edit_url)

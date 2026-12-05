@@ -11,7 +11,7 @@ python3 scripts/generate_site.py  # docs/ 一式(index.html, rss.xml等)を生�
 ```
 
 初回はベースラインを記録するだけ。2回目以降が差分になる。
-GitHub Actionsで毎時12分・42分に自動実行する（`.github/workflows/update.yml`）。
+Google Cloud Schedulerが毎時12分（UTC cron `12 * * * *`）にGitHub Actionsの `update` ワークフローを起動する（`.github/workflows/update.yml`）。
 
 ## サイトの構成
 
