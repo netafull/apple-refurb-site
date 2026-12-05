@@ -94,6 +94,31 @@ jobs:
           FORCE_CATEGORY: ${{ inputs.force_category }}
         run: python3 scripts/post_to_wordpress.py
 
+      # 下書きの作成済み・失敗の記録(data/wp_drafts.json)は投稿ステップの
+      # 後で書かれるため、上のコミットには乗らない。ここで別にコミットする。
+      # 記録が残らないと同じ日に同じ下書きを重複して作ってしまうので、
+      # 投稿ステップが失敗しても実行する。この記録だけの更新で在庫サイトの
+      # 再生成・Pagesの更新は起きない(pushトリガーは無い)
+      - name: 下書きの記録をコミット
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        run: |
+          set -euo pipefail
+          if [ ! -f data/wp_drafts.json ]; then
+            echo "下書きの記録なし"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/wp_drafts.json
+          if git diff --cached --quiet; then
+            echo "下書きの記録に変更なし"
+            exit 0
+          fi
+          git commit -m "下書きの記録を更新 ($(TZ=Asia/Tokyo date '+%Y-%m-%d %H:%M'))"
+          git pull --rebase --autostash origin main
+          git push origin HEAD:main
+
       # 障害が長引くと失敗のたびに通知が連打されるのを防ぐため、成功した
       # ときは直前が失敗だった場合にだけ「復旧しました」を1通送る。
       # 実例: 2026-09-09〜12にApple公式サイトの負荷で林檎ポチだけで28通
