@@ -3,8 +3,19 @@
   "site": "apple",
   "site_name": "林檎ポチ",
   "site_url": "https://apple.netaful.jp/",
-  "generated": "2026-12-06T09:12:21+09:00",
+  "generated": "2026-12-06T10:12:20+09:00",
   "items": [
+    {
+      "id": "apple:FFF04J/A",
+      "title": "Studio Display - Nano-textureガラス - 傾きと高さを調整できるスタンド",
+      "url": "https://apple.netaful.jp/",
+      "date": "2026-12-06",
+      "note": "¥329,800",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mac-studio-display-tilt-height-202206?wid=800&hei=800&fmt=webp&qlt=90&.v=SHNkQVBCNFdPWW5Id3MyYjJjL2FJak1JbUpGajlzb1ZKR29lMnp5bXgxVlhOTXoxalNTSnNHQUdNQUdnQmpmUHpuVDY4SmJiQ3NXV0dUU3loNlM2UkUxSlgrVWMrMzU1OXo2c2JyNjJZTGdBbmdvVmp1aENTSG13NHJ3TkcvSGk&traceId=1",
+      "source": "apple",
+      "source_name": "林檎ポチ",
+      "icon": null
+    },
     {
       "id": "apple:FU6R3J/A",
       "title": "iPhone 15 Pro Max 256GB - ナチュラルチタニウム（SIMフリー）",
