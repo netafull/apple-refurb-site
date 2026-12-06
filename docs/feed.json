@@ -3,40 +3,6 @@
   "site": "apple",
   "site_name": "林檎ポチ",
   "site_url": "https://apple.netaful.jp/",
-  "generated": "2026-12-06T23:12:20+09:00",
-  "items": [
-    {
-      "id": "apple:FU6R3J/A",
-      "title": "iPhone 15 Pro Max 256GB - ナチュラルチタニウム（SIMフリー）",
-      "url": "https://apple.netaful.jp/iphone/",
-      "date": "2026-12-04",
-      "note": "¥151,800",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-iphone-15-pro-max-naturaltitanium-202412?wid=800&hei=800&fmt=webp&qlt=90&.v=dkRYUzNIZktUUlpiYVJibmhmNTFOVUpNZ1R1L2lwTjc3NlN5K2tqbmltS2wzZ2l0Q2Y3RXpnREt1U2lXUUgvWXpUajVKU01WM09OMTRRWmJmVkVXaWhWb1BiTjRORlc1Y1lKU3JWempySkppWDFmWWZxbEJxaThCbHhMT0JIcnJmbW94YnYxc1YvNXZ4emJGL0IxNFp3&traceId=1",
-      "source": "apple",
-      "source_name": "林檎ポチ",
-      "icon": null
-    },
-    {
-      "id": "apple:FEHC4J/A",
-      "title": "Apple Watch SE 3（GPSモデル）- 40mmミッドナイトアルミニウムケースとM/Lミッドナイトスポーツバンド",
-      "url": "https://apple.netaful.jp/watch/",
-      "date": "2026-12-04",
-      "note": "¥35,800",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-40-se-3-nc-alum-midnight-sport-band-midnight?wid=800&hei=800&fmt=webp&qlt=90&.v=QlR1TWJ1bWFJSXhxdGpVYU0yZEN5YzByV1g1VDFyNEp2dU1uWG9jZGtvbzR4eWFFVndzR1Eza0w1TndBdEI1cXJMTW84dGwxRmNCMjhKR0d2OHM3a0c4NktHSjB2TEo4eldxNG9zUFVSR2h2UTNMUUpORkpoeEhiWUlRWWd4bW5VZjRoaHZVbyt3SUhlZHBYckExQlVn&traceId=1",
-      "source": "apple",
-      "source_name": "林檎ポチ",
-      "icon": null
-    },
-    {
-      "id": "apple:G1MZ0J/A",
-      "title": "16インチMacBook Pro 18コアCPUと20コアGPUを搭載したApple M5 Proチップ、Nano-textureディスプレイ - スペースブラック",
-      "url": "https://apple.netaful.jp/mac/",
-      "date": "2026-12-04",
-      "note": "¥464,800",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp16-m5-spaceblack-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=TGFvMzVxTG1qaGZ0MGErRmlGQ3ZpYnNSbmd1eG5SQ2hJT2p2dGxDNGJlNXc3cktFeUtxVnN6Nmh5SDVyeU96Nm5ZdDMremx3N21EQS9OQlBTRXgxeUFKSGpwS2IzbW9GRnhuTmJPeUJKa0xXcXVqdkEwa1dyZWtYOGQzeVl6SUs&traceId=1",
-      "source": "apple",
-      "source_name": "林檎ポチ",
-      "icon": null
-    }
-  ]
+  "generated": "2026-12-07T00:12:21+09:00",
+  "items": []
 }
