@@ -21249,6 +21249,14 @@
    "price": 62800
   },
   {
+   "part_number": "FD3Y4J/A",
+   "category": "ipad",
+   "title": "iPad（A16）Wi-Fi 128GB - シルバー [整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-08",
+   "price": 62800
+  },
+  {
    "part_number": "FFEP4J/A",
    "category": "mac",
    "title": "Studio Display XDR [整備済製品] - Nano-textureガラス - 傾きと高さを調整できるスタンド",
@@ -21545,10 +21553,26 @@
    "price": 144800
   },
   {
+   "part_number": "FU9E3J/A",
+   "category": "mac",
+   "title": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet",
+   "kind": "sold_out",
+   "date": "2026-12-08",
+   "price": 144800
+  },
+  {
    "part_number": "FYDQ3J/A",
    "category": "iphone",
    "title": "iPhone 16 128GB - ブラック（SIMフリー）[整備済製品]",
    "kind": "restock",
+   "date": "2026-12-08",
+   "price": 114800
+  },
+  {
+   "part_number": "FYDQ3J/A",
+   "category": "iphone",
+   "title": "iPhone 16 128GB - ブラック（SIMフリー）[整備済製品]",
+   "kind": "sold_out",
    "date": "2026-12-08",
    "price": 114800
   },
@@ -21757,6 +21781,14 @@
    "category": "mac",
    "title": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、10Gb Ethernet",
    "kind": "restock",
+   "date": "2026-12-08",
+   "price": 190800
+  },
+  {
+   "part_number": "G1CF1J/A",
+   "category": "mac",
+   "title": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、10Gb Ethernet",
+   "kind": "sold_out",
    "date": "2026-12-08",
    "price": 190800
   },
