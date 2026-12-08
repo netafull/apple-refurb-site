@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T16:12:20+09:00",
- "count": 249,
+ "generated_at": "2026-12-08T17:12:29+09:00",
+ "count": 246,
  "items": [
   {
    "part_number": "FDEY4J/A",
@@ -1210,23 +1210,6 @@
    "since": "2026-07-30"
   },
   {
-   "part_number": "FU6R3J/A",
-   "title": "iPhone 15 Pro Max 256GB - ナチュラルチタニウム（SIMフリー）[整備済製品]",
-   "price": 151800,
-   "url": "https://www.apple.com/jp/shop/product/fu6r3j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-iphone-15-pro-max-naturaltitanium-202412?wid=800&hei=800&fmt=webp&qlt=90&.v=dkRYUzNIZktUUlpiYVJibmhmNTFOVUpNZ1R1L2lwTjc3NlN5K2tqbmltS2wzZ2l0Q2Y3RXpnREt1U2lXUUgvWXpUajVKU01WM09OMTRRWmJmVkVXaWhWb1BiTjRORlc1Y1lKU3JWempySkppWDFmWWZxbEJxaThCbHhMT0JIcnJmbW94YnYxc1YvNXZ4emJGL0IxNFp3&traceId=1",
-   "category": "iphone",
-   "category_name": "iPhone",
-   "shipping": "24時間以内",
-   "model": "iphone15promax",
-   "year": "",
-   "capacity": "256gb",
-   "screen": "",
-   "color": "naturaltitanium",
-   "memory": "",
-   "since": "2026-07-31"
-  },
-  {
    "part_number": "FU6T3J/A",
    "title": "iPhone 15 Pro Max 256GB - ブルーチタニウム（SIMフリー）[整備済製品]",
    "price": 151800,
@@ -1446,23 +1429,6 @@
    "color": "yellow",
    "memory": "",
    "since": "2026-08-21"
-  },
-  {
-   "part_number": "FTMR3J/A",
-   "title": "iPhone 15 256GB - ブルー（SIMフリー）[整備済製品]",
-   "price": 112800,
-   "url": "https://www.apple.com/jp/shop/product/ftmr3j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-iphone-15-blue-202412?wid=800&hei=800&fmt=webp&qlt=90&.v=dkRYUzNIZktUUlpiYVJibmhmNTFOWFUvOGZ5dVBscEk2MVRKK2FWT0VVek9kUHJ3bHRzS3haWVpOTEtIcExwRVRVbGY1Uno3Zm5uM1BxeHV2clpndU1pTGNmSFhkZ0FyRGFHcnMzOTRDSFE&traceId=1",
-   "category": "iphone",
-   "category_name": "iPhone",
-   "shipping": "24時間以内",
-   "model": "iphone15",
-   "year": "",
-   "capacity": "256gb",
-   "screen": "",
-   "color": "blue",
-   "memory": "",
-   "since": "2026-07-31"
   },
   {
    "part_number": "FTMT3J/A",
@@ -3722,23 +3688,6 @@
    "capacity": "256gb",
    "screen": "13inch",
    "color": "space_gray",
-   "memory": "16gb",
-   "since": "2026-12-08"
-  },
-  {
-   "part_number": "G15W3J/A",
-   "title": "13インチMacBook Air [整備済製品] 8コアCPUと8コアGPUを搭載したApple M2チップ - シルバー",
-   "price": 148800,
-   "url": "https://www.apple.com/jp/shop/product/g15w3j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-macbook-air-m2-silver-202208?wid=800&hei=800&fmt=webp&qlt=90&.v=QkJpMElmU3Z2QTUxaWlZMkpyNUtsdlQxOXR0R2JEZG1NVlRjY2dYRjYzYkFENEdGUFE4N3l6Z3B4UmoyT0Y1V2J6b29ZblM4c256TmFyaWl3OVJFYUp2Z2FlcENLVWZIdUZNazg5UkU4di8wME1iV0hPUHZaR1RydTFYUUttbks&traceId=1",
-   "category": "mac",
-   "category_name": "Mac",
-   "shipping": "24時間以内",
-   "model": "macbookair",
-   "year": "2022",
-   "capacity": "256gb",
-   "screen": "13inch",
-   "color": "silver",
    "memory": "16gb",
    "since": "2026-12-08"
   },

@@ -21377,6 +21377,14 @@
    "price": 112800
   },
   {
+   "part_number": "FTMR3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 256GB - ブルー（SIMフリー）[整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-08",
+   "price": 112800
+  },
+  {
    "part_number": "FTMT3J/A",
    "category": "iphone",
    "title": "iPhone 15 256GB - グリーン（SIMフリー）[整備済製品]",
@@ -21455,6 +21463,14 @@
    "kind": "restock",
    "date": "2026-12-08",
    "price": 156800
+  },
+  {
+   "part_number": "FU6R3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 Pro Max 256GB - ナチュラルチタニウム（SIMフリー）[整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-08",
+   "price": 151800
   },
   {
    "part_number": "FU9D3J/A",
@@ -21565,6 +21581,14 @@
    "category": "mac",
    "title": "13インチMacBook Air [整備済製品] 8コアCPUと8コアGPUを搭載したApple M2チップ - シルバー",
    "kind": "arrival",
+   "date": "2026-12-08",
+   "price": 148800
+  },
+  {
+   "part_number": "G15W3J/A",
+   "category": "mac",
+   "title": "13インチMacBook Air [整備済製品] 8コアCPUと8コアGPUを搭載したApple M2チップ - シルバー",
+   "kind": "sold_out",
    "date": "2026-12-08",
    "price": 148800
   },
