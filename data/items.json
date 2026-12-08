@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T17:12:29+09:00",
- "count": 246,
+ "generated_at": "2026-12-08T18:12:26+09:00",
+ "count": 245,
  "items": [
   {
    "part_number": "FDEY4J/A",
@@ -1378,23 +1378,6 @@
    "color": "teal",
    "memory": "",
    "since": "2026-09-03"
-  },
-  {
-   "part_number": "FTMN3J/A",
-   "title": "iPhone 15 256GB - ブラック（SIMフリー）[整備済製品]",
-   "price": 112800,
-   "url": "https://www.apple.com/jp/shop/product/ftmn3j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-iphone-15-black-202412?wid=800&hei=800&fmt=webp&qlt=90&.v=dkRYUzNIZktUUlpiYVJibmhmNTFOZCs3VGlxUitScDZ1SzhNYW00VmdGNk9wQXdCN3lGYWkxbXNwOVQ5K1pwWUR5ZVpDdUpVU08vSGU1ZXgwbmQ5RnI4dEFmaFZ1c25Ua2czT05aWWpPU1U&traceId=1",
-   "category": "iphone",
-   "category_name": "iPhone",
-   "shipping": "24時間以内",
-   "model": "iphone15",
-   "year": "",
-   "capacity": "256gb",
-   "screen": "",
-   "color": "black",
-   "memory": "",
-   "since": "2026-08-06"
   },
   {
    "part_number": "FTMP3J/A",
