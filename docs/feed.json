@@ -3,8 +3,30 @@
   "site": "apple",
   "site_name": "林檎ポチ",
   "site_url": "https://apple.netaful.jp/",
-  "generated": "2026-12-08T19:12:20+09:00",
+  "generated": "2026-12-08T20:12:28+09:00",
   "items": [
+    {
+      "id": "apple:FYDR3J/A",
+      "title": "iPhone 16 128GB - ホワイト（SIMフリー）",
+      "url": "https://apple.netaful.jp/iphone/",
+      "date": "2026-12-08",
+      "note": "¥114,800",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-iphone-16-white-202509?wid=800&hei=800&fmt=webp&qlt=90&.v=V1BDbkFTZDNiSWFzd0lpYlliN2cvY2l4N0lEL1BnMUZQd3AyL1VYM2RVR09wQXdCN3lGYWkxbXNwOVQ5K1pwWUR5ZVpDdUpVU08vSGU1ZXgwbmQ5Rm8xTWlNdjR5eE5VcXRuMWNocHA1bXc&traceId=1",
+      "source": "apple",
+      "source_name": "林檎ポチ",
+      "icon": null
+    },
+    {
+      "id": "apple:FD3Y4J/A",
+      "title": "iPad（A16）Wi-Fi 128GB - シルバー",
+      "url": "https://apple.netaful.jp/ipad/",
+      "date": "2026-12-08",
+      "note": "¥62,800",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-ipad-11inch-11th-gen-wifi-silver-202512?wid=800&hei=800&fmt=webp&qlt=90&.v=YWtDZmdaY3QyRC90TnNIaC9CQVNBMnRGY2hGV2RCOGNkRzVDeVViYXhpSll3SWkvSnVicEZKdlhKK0Y3VDZNcWJEZlBJQ2ZHV1F3ZXMxVnZTTG94Yi9jVTIwcEJjL3Axby9SNE1La0phb1dZeU5JbU1ENmJDY3BxWENia0lZN0M&traceId=1",
+      "source": "apple",
+      "source_name": "林檎ポチ",
+      "icon": null
+    },
     {
       "id": "apple:FHFC4J/A",
       "title": "MacBook Neo Apple A18 Pro チップ、Touch ID - シルバー",
@@ -23,17 +45,6 @@
       "date": "2026-12-08",
       "note": "¥116,800",
       "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mac-neo-a18-pro-citrus-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=VFV6RG10eUMvaGwrUDMrSzU2QS8xYWpuTGF1UmZlWm1DcjRzeXRHRjdCWDhnQUluTWJMZ2VwalpRSFRFOWUxSEl3b0s2NGZJaTNFMHFCa1lhUnljaE92MHhUK1hWTUpnN0poZDNVWCtHMXBBTXV1QjdZaWlad1FOUExYQ0F4MXo&traceId=1",
-      "source": "apple",
-      "source_name": "林檎ポチ",
-      "icon": null
-    },
-    {
-      "id": "apple:FHFG4J/A",
-      "title": "MacBook Neo Apple A18 Pro チップ、Touch ID - インディゴ",
-      "url": "https://apple.netaful.jp/mac/",
-      "date": "2026-12-08",
-      "note": "¥116,800",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mac-neo-a18-pro-indigo-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=VFV6RG10eUMvaGwrUDMrSzU2QS8xZTZmdldtQTZla096VGlTcHp4bXJNRDhnQUluTWJMZ2VwalpRSFRFOWUxSEl3b0s2NGZJaTNFMHFCa1lhUnljaE92MHhUK1hWTUpnN0poZDNVWCtHMXF4NVVsckRFNVFNSVZpVms5Mzdaamo&traceId=1",
       "source": "apple",
       "source_name": "林檎ポチ",
       "icon": null
@@ -210,17 +221,6 @@
       "date": "2026-12-08",
       "note": "¥178,800",
       "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-macbook-air-m2-silver-202208?wid=800&hei=800&fmt=webp&qlt=90&.v=QkJpMElmU3Z2QTUxaWlZMkpyNUtsdlQxOXR0R2JEZG1NVlRjY2dYRjYzYkFENEdGUFE4N3l6Z3B4UmoyT0Y1V2J6b29ZblM4c256TmFyaWl3OVJFYUp2Z2FlcENLVWZIdUZNazg5UkU4di8wME1iV0hPUHZaR1RydTFYUUttbks&traceId=1",
-      "source": "apple",
-      "source_name": "林檎ポチ",
-      "icon": null
-    },
-    {
-      "id": "apple:G15Z2J/A",
-      "title": "13インチMacBook Air 8コアCPUと10コアGPUを搭載したApple M2チップ - スターライト",
-      "url": "https://apple.netaful.jp/mac/",
-      "date": "2026-12-08",
-      "note": "¥178,800",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-macbook-air-m2-starlight-202208?wid=800&hei=800&fmt=webp&qlt=90&.v=QkJpMElmU3Z2QTUxaWlZMkpyNUtsaE5pNEYrOEF1eWxSeUd5Vlg3QmliSU8vOEtqTFBxL0lBWmZtMnNNUnJCeS9tQ1R3QVM4dy9OT09SMVd0aVZzemFNU3lWazZXTWJaaitZREE4Rlh1T1dBUmpFazY3Z0tsUGMxUmNhdGo2N2k&traceId=1",
       "source": "apple",
       "source_name": "林檎ポチ",
       "icon": null
