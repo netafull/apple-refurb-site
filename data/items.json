@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T02:12:24+09:00",
- "count": 232,
+ "generated_at": "2026-12-09T03:12:23+09:00",
+ "count": 231,
  "items": [
   {
    "part_number": "FDEY4J/A",
@@ -1310,23 +1310,6 @@
    "color": "pink",
    "memory": "",
    "since": "2026-08-07"
-  },
-  {
-   "part_number": "FYDV3J/A",
-   "title": "iPhone 16 128GB - ティール（SIMフリー）[整備済製品]",
-   "price": 114800,
-   "url": "https://www.apple.com/jp/shop/product/fydv3j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-iphone-16-teal-202509?wid=800&hei=800&fmt=webp&qlt=90&.v=V1BDbkFTZDNiSWFzd0lpYlliN2cvWmF3WDJWWUM4S1RKbFZDTldJT2dsL09kUHJ3bHRzS3haWVpOTEtIcExwRVRVbGY1Uno3Zm5uM1BxeHV2clpndUphU0FmZTR0UjlNVnFmVUtXSnNIckE&traceId=1",
-   "category": "iphone",
-   "category_name": "iPhone",
-   "shipping": "24時間以内",
-   "model": "iphone16",
-   "year": "",
-   "capacity": "128gb",
-   "screen": "",
-   "color": "teal",
-   "memory": "",
-   "since": "2026-09-03"
   },
   {
    "part_number": "FTMH3J/A",
