@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T01:12:25+09:00",
- "count": 234,
+ "generated_at": "2026-12-09T02:12:24+09:00",
+ "count": 232,
  "items": [
   {
    "part_number": "FDEY4J/A",
@@ -1142,23 +1142,6 @@
    "since": "2026-07-30"
   },
   {
-   "part_number": "FTUH3J/A",
-   "title": "iPhone 15 Pro 512GB - ブラックチタニウム（SIMフリー）[整備済製品]",
-   "price": 163800,
-   "url": "https://www.apple.com/jp/shop/product/ftuh3j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-iphone-15-pro-blacktitanium-202412?wid=800&hei=800&fmt=webp&qlt=90&.v=dkRYUzNIZktUUlpiYVJibmhmNTFOWHVNTFN5d3c0eUpkaGNHMEJlYUYvU1QyUmcxZENxTlRGTmYxYW1JYWQrR25nLzhpUi9PcFZvN2RpQjBpWldFT280a3BmRTBrVXd6NHlFcW9qdEdCYnNsSDl3QTBIcEZKcHd0RXhaUmxNV3I&traceId=1",
-   "category": "iphone",
-   "category_name": "iPhone",
-   "shipping": "24時間以内",
-   "model": "iphone15pro",
-   "year": "",
-   "capacity": "512gb",
-   "screen": "",
-   "color": "blacktitanium",
-   "memory": "",
-   "since": "2026-07-30"
-  },
-  {
    "part_number": "FU0U3J/A",
    "title": "iPhone 15 Plus 512GB - ピンク（SIMフリー）[整備済製品]",
    "price": 156800,
@@ -1240,23 +1223,6 @@
    "capacity": "256gb",
    "screen": "",
    "color": "bluetitanium",
-   "memory": "",
-   "since": "2026-07-31"
-  },
-  {
-   "part_number": "FTMU3J/A",
-   "title": "iPhone 15 512GB - ブラック（SIMフリー）[整備済製品]",
-   "price": 142800,
-   "url": "https://www.apple.com/jp/shop/product/ftmu3j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-iphone-15-black-202412?wid=800&hei=800&fmt=webp&qlt=90&.v=dkRYUzNIZktUUlpiYVJibmhmNTFOZCs3VGlxUitScDZ1SzhNYW00VmdGNk9wQXdCN3lGYWkxbXNwOVQ5K1pwWUR5ZVpDdUpVU08vSGU1ZXgwbmQ5RnI4dEFmaFZ1c25Ua2czT05aWWpPU1U&traceId=1",
-   "category": "iphone",
-   "category_name": "iPhone",
-   "shipping": "24時間以内",
-   "model": "iphone15",
-   "year": "",
-   "capacity": "512gb",
-   "screen": "",
-   "color": "black",
    "memory": "",
    "since": "2026-07-31"
   },
