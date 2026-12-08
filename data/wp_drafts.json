@@ -11,14 +11,10 @@
  },
  "2026-12-08": {
   "iphone": {
-   "attempts": 1,
-   "failed": true,
-   "failure_notified": true
+   "post_id": 217228
   },
   "mac": {
-   "attempts": 1,
-   "failed": true,
-   "failure_notified": true
+   "post_id": 217225
   }
  }
 }
