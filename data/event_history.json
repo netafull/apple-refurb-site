@@ -21377,6 +21377,14 @@
    "price": 126800
   },
   {
+   "part_number": "FU0F3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 Plus 256GB - ブラック（SIMフリー）[整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-08",
+   "price": 126800
+  },
+  {
    "part_number": "FU0U3J/A",
    "category": "iphone",
    "title": "iPhone 15 Plus 512GB - ピンク（SIMフリー）[整備済製品]",
@@ -21589,6 +21597,14 @@
    "category": "mac",
    "title": "Mac mini [整備済製品] 12コアCPUと16コアGPUを搭載したApple M4 Proチップ、ギガビットEthernet",
    "kind": "restock",
+   "date": "2026-12-08",
+   "price": 329800
+  },
+  {
+   "part_number": "G1KZLJ/A",
+   "category": "mac",
+   "title": "Mac mini [整備済製品] 12コアCPUと16コアGPUを搭載したApple M4 Proチップ、ギガビットEthernet",
+   "kind": "sold_out",
    "date": "2026-12-08",
    "price": 329800
   }

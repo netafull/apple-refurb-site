@@ -3,19 +3,8 @@
   "site": "apple",
   "site_name": "林檎ポチ",
   "site_url": "https://apple.netaful.jp/",
-  "generated": "2026-12-08T13:12:22+09:00",
+  "generated": "2026-12-08T14:12:25+09:00",
   "items": [
-    {
-      "id": "apple:G1KZLJ/A",
-      "title": "Mac mini 12コアCPUと16コアGPUを搭載したApple M4 Proチップ、ギガビットEthernet",
-      "url": "https://apple.netaful.jp/mac/",
-      "date": "2026-12-08",
-      "note": "¥329,800",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mac-mini-pro-202501?wid=800&hei=800&fmt=webp&qlt=90&.v=MUZqZ3JUM0g1Wk9tcDV3bml3ODVUYU1ZTzY4RFpJSTBEWE10WnU3Y0lFS25zSXdJWE5qWENkcDE2MnZHK1ptc3JiOFZFN3FUV0tKQTBFRm1maXhPRDlwdnRJditNRFBWdkM0dkhYaTY4MUU&traceId=1",
-      "source": "apple",
-      "source_name": "林檎ポチ",
-      "icon": null
-    },
     {
       "id": "apple:G15Z6J/A",
       "title": "13インチMacBook Air 8コアCPUと10コアGPUを搭載したApple M2チップ - スターライト",
@@ -217,6 +206,17 @@
     {
       "id": "apple:G15S3J/A",
       "title": "13インチMacBook Air 8コアCPUと8コアGPUを搭載したApple M2チップ - スペースグレイ",
+      "url": "https://apple.netaful.jp/mac/",
+      "date": "2026-12-08",
+      "note": "¥148,800",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-macbook-air-m2-spacegray-202208?wid=800&hei=800&fmt=webp&qlt=90&.v=QkJpMElmU3Z2QTUxaWlZMkpyNUtsdExjdkZSUEY0WnZQQUR3bllVRXRvWU8vOEtqTFBxL0lBWmZtMnNNUnJCeS9tQ1R3QVM4dy9OT09SMVd0aVZzemFNU3lWazZXTWJaaitZREE4Rlh1T1drandQVDhDSVorVFpFRVpLSFg1RHk&traceId=1",
+      "source": "apple",
+      "source_name": "林檎ポチ",
+      "icon": null
+    },
+    {
+      "id": "apple:G15SCJ/A",
+      "title": "13インチMacBook Air 8コアCPUと10コアGPUを搭載したApple M2チップ - スペースグレイ",
       "url": "https://apple.netaful.jp/mac/",
       "date": "2026-12-08",
       "note": "¥148,800",
