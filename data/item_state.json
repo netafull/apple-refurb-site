@@ -69,10 +69,10 @@
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
  },
- "FHFE4J/A": {
+ "FHFC4J/A": {
   "first_seen": "2026-07-30",
   "last_seen": "2026-12-08",
-  "title": "MacBook Neo [整備済製品] Apple A18 Pro チップ、Touch ID - シトラス",
+  "title": "MacBook Neo [整備済製品] Apple A18 Pro チップ、Touch ID - シルバー",
   "category": "mac",
   "price": 116800,
   "price_history": [
@@ -87,10 +87,10 @@
   "restocked_at": "2026-12-08",
   "restocked_at_at": "2026-12-08T15:12:29+09:00"
  },
- "FHFC4J/A": {
+ "FHFE4J/A": {
   "first_seen": "2026-07-30",
   "last_seen": "2026-12-08",
-  "title": "MacBook Neo [整備済製品] Apple A18 Pro チップ、Touch ID - シルバー",
+  "title": "MacBook Neo [整備済製品] Apple A18 Pro チップ、Touch ID - シトラス",
   "category": "mac",
   "price": 116800,
   "price_history": [
@@ -158,22 +158,6 @@
   "baseline": null,
   "restocked_at": "2026-12-08",
   "restocked_at_at": "2026-12-08T13:12:22+09:00"
- },
- "G15S3J/A": {
-  "first_seen": "2026-12-08",
-  "first_seen_at": "2026-12-08T13:12:22+09:00",
-  "last_seen": "2026-12-08",
-  "title": "13インチMacBook Air [整備済製品] 8コアCPUと8コアGPUを搭載したApple M2チップ - スペースグレイ",
-  "category": "mac",
-  "price": 148800,
-  "price_history": [
-   [
-    "2026-12-08",
-    148800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null
  },
  "FCYT4J/A": {
   "first_seen": "2026-08-26",
@@ -1344,22 +1328,6 @@
   "first_seen_at": "2026-07-30T12:00:00+09:00",
   "restocked_at": "2026-11-24",
   "restocked_at_at": "2026-11-24T13:12:21+09:00"
- },
- "FGDP4J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-08",
-  "title": "14インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ - シルバー",
-  "category": "mac",
-  "price": 466800,
-  "price_history": [
-   [
-    "2026-07-30",
-    466800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00"
  },
  "FGDT4J/A": {
   "first_seen": "2026-07-30",
@@ -3551,28 +3519,6 @@
   "restocked_at": "2026-12-08",
   "restocked_at_at": "2026-12-08T13:12:22+09:00"
  },
- "FTMP3J/A": {
-  "first_seen": "2026-08-13",
-  "first_seen_at": "2026-08-13T19:20:39+09:00",
-  "last_seen": "2026-12-08",
-  "title": "iPhone 15 256GB - ピンク（SIMフリー）[整備済製品]",
-  "category": "iphone",
-  "price": 112800,
-  "price_history": [
-   [
-    "2026-08-13",
-    104800
-   ],
-   [
-    "2026-09-11",
-    112800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null,
-  "restocked_at": "2026-12-08",
-  "restocked_at_at": "2026-12-08T13:12:22+09:00"
- },
  "FTMQ3J/A": {
   "first_seen": "2026-08-21",
   "first_seen_at": "2026-08-21T14:46:20+09:00",
@@ -3653,28 +3599,6 @@
    ],
    [
     "2026-09-11",
-    114800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null,
-  "restocked_at": "2026-12-08",
-  "restocked_at_at": "2026-12-08T13:12:22+09:00"
- },
- "FYDR3J/A": {
-  "first_seen": "2026-08-15",
-  "first_seen_at": "2026-08-15T12:20:42+09:00",
-  "last_seen": "2026-12-08",
-  "title": "iPhone 16 128GB - ホワイト（SIMフリー）[整備済製品]",
-  "category": "iphone",
-  "price": 114800,
-  "price_history": [
-   [
-    "2026-08-15",
-    105800
-   ],
-   [
-    "2026-09-17",
     114800
    ]
   ],
@@ -4456,6 +4380,82 @@
   "sold_out_at": null,
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
+ },
+ "G15S3J/A": {
+  "first_seen": "2026-12-08",
+  "first_seen_at": "2026-12-08T13:12:22+09:00",
+  "last_seen": "2026-12-08",
+  "title": "13インチMacBook Air [整備済製品] 8コアCPUと8コアGPUを搭載したApple M2チップ - スペースグレイ",
+  "category": "mac",
+  "price": 148800,
+  "price_history": [
+   [
+    "2026-12-08",
+    148800
+   ]
+  ],
+  "sold_out_at": "2026-12-08",
+  "baseline": null
+ },
+ "FGDP4J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-08",
+  "title": "14インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ - シルバー",
+  "category": "mac",
+  "price": 466800,
+  "price_history": [
+   [
+    "2026-07-30",
+    466800
+   ]
+  ],
+  "sold_out_at": "2026-12-08",
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00"
+ },
+ "FTMP3J/A": {
+  "first_seen": "2026-08-13",
+  "first_seen_at": "2026-08-13T19:20:39+09:00",
+  "last_seen": "2026-12-08",
+  "title": "iPhone 15 256GB - ピンク（SIMフリー）[整備済製品]",
+  "category": "iphone",
+  "price": 112800,
+  "price_history": [
+   [
+    "2026-08-13",
+    104800
+   ],
+   [
+    "2026-09-11",
+    112800
+   ]
+  ],
+  "sold_out_at": "2026-12-08",
+  "baseline": null,
+  "restocked_at": "2026-12-08",
+  "restocked_at_at": "2026-12-08T13:12:22+09:00"
+ },
+ "FYDR3J/A": {
+  "first_seen": "2026-08-15",
+  "first_seen_at": "2026-08-15T12:20:42+09:00",
+  "last_seen": "2026-12-08",
+  "title": "iPhone 16 128GB - ホワイト（SIMフリー）[整備済製品]",
+  "category": "iphone",
+  "price": 114800,
+  "price_history": [
+   [
+    "2026-08-15",
+    105800
+   ],
+   [
+    "2026-09-17",
+    114800
+   ]
+  ],
+  "sold_out_at": "2026-12-08",
+  "baseline": null,
+  "restocked_at": "2026-12-08",
+  "restocked_at_at": "2026-12-08T13:12:22+09:00"
  },
  "FTMN3J/A": {
   "first_seen": "2026-08-06",
