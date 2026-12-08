@@ -157,22 +157,6 @@
   "sold_out_at": null,
   "baseline": null
  },
- "G15X2J/A": {
-  "first_seen": "2026-12-08",
-  "first_seen_at": "2026-12-08T13:12:22+09:00",
-  "last_seen": "2026-12-09",
-  "title": "13インチMacBook Air [整備済製品] 8コアCPUと10コアGPUを搭載したApple M2チップ - シルバー",
-  "category": "mac",
-  "price": 178800,
-  "price_history": [
-   [
-    "2026-12-08",
-    178800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null
- },
  "G160DJ/A": {
   "first_seen": "2026-12-08",
   "first_seen_at": "2026-12-08T13:12:22+09:00",
@@ -4184,6 +4168,22 @@
   "sold_out_at": null,
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
+ },
+ "G15X2J/A": {
+  "first_seen": "2026-12-08",
+  "first_seen_at": "2026-12-08T13:12:22+09:00",
+  "last_seen": "2026-12-09",
+  "title": "13インチMacBook Air [整備済製品] 8コアCPUと10コアGPUを搭載したApple M2チップ - シルバー",
+  "category": "mac",
+  "price": 178800,
+  "price_history": [
+   [
+    "2026-12-08",
+    178800
+   ]
+  ],
+  "sold_out_at": "2026-12-09",
+  "baseline": null
  },
  "FYDV3J/A": {
   "first_seen": "2026-09-03",

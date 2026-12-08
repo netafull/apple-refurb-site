@@ -3,7 +3,7 @@
   "site": "apple",
   "site_name": "林檎ポチ",
   "site_url": "https://apple.netaful.jp/",
-  "generated": "2026-12-09T05:12:20+09:00",
+  "generated": "2026-12-09T06:12:25+09:00",
   "items": [
     {
       "id": "apple:FHFC4J/A",
@@ -171,17 +171,6 @@
       "icon": null
     },
     {
-      "id": "apple:G15X2J/A",
-      "title": "13インチMacBook Air 8コアCPUと10コアGPUを搭載したApple M2チップ - シルバー",
-      "url": "https://apple.netaful.jp/mac/",
-      "date": "2026-12-08",
-      "note": "¥178,800",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-macbook-air-m2-silver-202208?wid=800&hei=800&fmt=webp&qlt=90&.v=QkJpMElmU3Z2QTUxaWlZMkpyNUtsdlQxOXR0R2JEZG1NVlRjY2dYRjYzYkFENEdGUFE4N3l6Z3B4UmoyT0Y1V2J6b29ZblM4c256TmFyaWl3OVJFYUp2Z2FlcENLVWZIdUZNazg5UkU4di8wME1iV0hPUHZaR1RydTFYUUttbks&traceId=1",
-      "source": "apple",
-      "source_name": "林檎ポチ",
-      "icon": null
-    },
-    {
       "id": "apple:G160DJ/A",
       "title": "13インチMacBook Air 8コアCPUと10コアGPUを搭載したApple M2チップ -ミッドナイト",
       "url": "https://apple.netaful.jp/mac/",
@@ -221,6 +210,17 @@
       "date": "2026-12-08",
       "note": "¥156,800",
       "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-iphone-15-plus-green-202412?wid=800&hei=800&fmt=webp&qlt=90&.v=dkRYUzNIZktUUlpiYVJibmhmNTFOZFJtZi9BTGZRZVBIUTQ5cEt3dHVyRkI1MGhlSDJaYkU1RXlETU05Q05ZQnZjRDZ3U3RCY3ZWM1JDUm5wVzZQNXZGWXpnbDZpK3hKWFhiME5WWmorZVJ1S1Z4dVRTWldNVTBuYnAweHF2ZEk&traceId=1",
+      "source": "apple",
+      "source_name": "林檎ポチ",
+      "icon": null
+    },
+    {
+      "id": "apple:FTMX3J/A",
+      "title": "iPhone 15 512GB - ブルー（SIMフリー）",
+      "url": "https://apple.netaful.jp/iphone/",
+      "date": "2026-12-08",
+      "note": "¥142,800",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-iphone-15-blue-202412?wid=800&hei=800&fmt=webp&qlt=90&.v=dkRYUzNIZktUUlpiYVJibmhmNTFOWFUvOGZ5dVBscEk2MVRKK2FWT0VVek9kUHJ3bHRzS3haWVpOTEtIcExwRVRVbGY1Uno3Zm5uM1BxeHV2clpndU1pTGNmSFhkZ0FyRGFHcnMzOTRDSFE&traceId=1",
       "source": "apple",
       "source_name": "林檎ポチ",
       "icon": null
