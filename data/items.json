@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T16:12:20+09:00",
- "count": 229,
+ "generated_at": "2026-12-09T17:12:20+09:00",
+ "count": 228,
  "items": [
   {
    "part_number": "FDEY4J/A",
@@ -3333,23 +3333,6 @@
    "color": "midnight",
    "memory": "16gb",
    "since": "2026-09-22"
-  },
-  {
-   "part_number": "G15X5J/A",
-   "title": "13インチMacBook Air [整備済製品] 8コアCPUと10コアGPUを搭載したApple M2チップ - シルバー",
-   "price": 209800,
-   "url": "https://www.apple.com/jp/shop/product/g15x5j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-macbook-air-m2-silver-202208?wid=800&hei=800&fmt=webp&qlt=90&.v=QkJpMElmU3Z2QTUxaWlZMkpyNUtsdlQxOXR0R2JEZG1NVlRjY2dYRjYzYkFENEdGUFE4N3l6Z3B4UmoyT0Y1V2J6b29ZblM4c256TmFyaWl3OVJFYUp2Z2FlcENLVWZIdUZNazg5UkU4di8wME1iV0hPUHZaR1RydTFYUUttbks&traceId=1",
-   "category": "mac",
-   "category_name": "Mac",
-   "shipping": "24時間以内",
-   "model": "macbookair",
-   "year": "2022",
-   "capacity": "512gb",
-   "screen": "13inch",
-   "color": "silver",
-   "memory": "24gb",
-   "since": "2026-12-08"
   },
   {
    "part_number": "G15Z5J/A",
