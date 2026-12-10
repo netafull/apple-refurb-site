@@ -3,8 +3,19 @@
   "site": "apple",
   "site_name": "林檎ポチ",
   "site_url": "https://apple.netaful.jp/",
-  "generated": "2026-12-10T15:12:30+09:00",
+  "generated": "2026-12-10T16:12:28+09:00",
   "items": [
+    {
+      "id": "apple:FDV94J/A",
+      "title": "15インチMacBook Air 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
+      "url": "https://apple.netaful.jp/mac/",
+      "date": "2026-12-10",
+      "note": "¥223,800",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba15-m5-silver-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=RzRDeEhDSzJOVmhSUDI1ZktlVUQ3VWttVlFCOEUrN0xiSDJ5REt1Z3lzK09wQXdCN3lGYWkxbXNwOVQ5K1pwWUR5ZVpDdUpVU08vSGU1ZXgwbmQ5Rms3Y0czSVNtZnZuMFAvNHZmM1RYd1k&traceId=1",
+      "source": "apple",
+      "source_name": "林檎ポチ",
+      "icon": null
+    },
     {
       "id": "apple:FHFA4J/A",
       "title": "MacBook Neo Apple A18 Pro チップ - シルバー",
@@ -210,17 +221,6 @@
       "date": "2026-12-08",
       "note": "¥99,800",
       "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-iphone-15-yellow-202412?wid=800&hei=800&fmt=webp&qlt=90&.v=dkRYUzNIZktUUlpiYVJibmhmNTFOUXNkRXpDbFk0Zk1XR1MxN1A5TnJkVnNOODhnSjhaWkRCNnpWVzlJdWpGdjl4VGJTa0Z6K25XajlIZ3dxUWxxaFlqN2ZlVmZ4SEYzN0l5WEp1VjJaTEE&traceId=1",
-      "source": "apple",
-      "source_name": "林檎ポチ",
-      "icon": null
-    },
-    {
-      "id": "apple:FTMM3J/A",
-      "title": "iPhone 15 128GB - グリーン（SIMフリー）",
-      "url": "https://apple.netaful.jp/iphone/",
-      "date": "2026-12-08",
-      "note": "¥99,800",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-iphone-15-green-202412?wid=800&hei=800&fmt=webp&qlt=90&.v=dkRYUzNIZktUUlpiYVJibmhmNTFOWlRabys0NUVWOWVMSm5jaWhHc0V2aU9wQXdCN3lGYWkxbXNwOVQ5K1pwWUR5ZVpDdUpVU08vSGU1ZXgwbmQ5RmpNWnlpUnEraEt5UXRiQ2FvTmw0RlE&traceId=1",
       "source": "apple",
       "source_name": "林檎ポチ",
       "icon": null
