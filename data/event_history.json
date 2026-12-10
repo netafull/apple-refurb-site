@@ -22511,6 +22511,22 @@
    "kind": "restock",
    "date": "2026-12-10",
    "price": 1180800
+  },
+  {
+   "part_number": "FDH74J/A",
+   "category": "mac",
+   "title": "13インチMacBook Air [整備済製品] 10コアCPUと8コアGPUを搭載したApple M5チップ - シルバー",
+   "kind": "sold_out",
+   "date": "2026-12-11",
+   "price": 189800
+  },
+  {
+   "part_number": "FDHH4J/A",
+   "category": "mac",
+   "title": "13インチMacBook Air [整備済製品] 10コアCPUと8コアGPUを搭載したApple M5チップ - スカイブルー",
+   "kind": "sold_out",
+   "date": "2026-12-11",
+   "price": 189800
   }
  ]
 }
