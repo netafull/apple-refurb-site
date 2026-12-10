@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10T13:12:27+09:00",
- "count": 218,
+ "generated_at": "2026-12-10T14:12:26+09:00",
+ "count": 217,
  "items": [
   {
    "part_number": "FDEY4J/A",
@@ -885,23 +885,6 @@
    "color": "silver",
    "memory": "",
    "since": "2026-07-30"
-  },
-  {
-   "part_number": "FNXH3J/A",
-   "title": "11インチiPad Pro Wi-Fi 512GB - スペースグレイ（第4世代）[整備済製品]",
-   "price": 168800,
-   "url": "https://www.apple.com/jp/shop/product/fnxh3j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-ipad-pro-11inch-4th-gen-wifi-spacegray-202409?wid=800&hei=800&fmt=webp&qlt=90&.v=NlFPcjRNNHN6R2NSYmRWVHhzR3RnakVWTUt2U3gxLzFZYjhEYkFER2pxQTBsYjF2Q1hxUjlkOUpsQ015MjBTZ2xjKzZ6a01yWmdXSWN1OEdwV25GOWlNS0N1dUh5SXR4TktnWkdHa2NuSVFNbUdRdE1uMDRuenRkQUVjOURmMm1hL256YWdNcGRBK1d4UVhCYnBMS3dR&traceId=1",
-   "category": "ipad",
-   "category_name": "iPad",
-   "shipping": "24時間以内",
-   "model": "ipadpro_11",
-   "year": "2022",
-   "capacity": "512gb",
-   "screen": "11inch",
-   "color": "space_gray",
-   "memory": "",
-   "since": "2026-10-26"
   },
   {
    "part_number": "FNYE3J/A",
