@@ -1411,10 +1411,10 @@
   "categories": {
    "homepod": 1,
    "ipad": 57,
-   "iphone": 19,
-   "mac": 160,
+   "iphone": 18,
+   "mac": 155,
    "watch": 19
   },
-  "total": 256
+  "total": 250
  }
 }

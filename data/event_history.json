@@ -21977,6 +21977,14 @@
    "price": 267800
   },
   {
+   "part_number": "FDH94J/A",
+   "category": "mac",
+   "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
+   "kind": "sold_out",
+   "date": "2026-12-10",
+   "price": 267800
+  },
+  {
    "part_number": "FDHA4J/A",
    "category": "mac",
    "title": "13インチMacBook Air [整備済製品] 10コアCPUと8コアGPUを搭載したApple M5チップ - スターライト",
@@ -22121,9 +22129,25 @@
    "price": 363800
   },
   {
+   "part_number": "FHFA4J/A",
+   "category": "mac",
+   "title": "MacBook Neo [整備済製品] Apple A18 Pro チップ - シルバー",
+   "kind": "sold_out",
+   "date": "2026-12-10",
+   "price": 102800
+  },
+  {
    "part_number": "FHFD4J/A",
    "category": "mac",
    "title": "MacBook Neo [整備済製品] Apple A18 Pro チップ - シトラス",
+   "kind": "sold_out",
+   "date": "2026-12-10",
+   "price": 102800
+  },
+  {
+   "part_number": "FHFF4J/A",
+   "category": "mac",
+   "title": "MacBook Neo [整備済製品] Apple A18 Pro チップ - インディゴ",
    "kind": "sold_out",
    "date": "2026-12-10",
    "price": 102800
@@ -22135,6 +22159,14 @@
    "kind": "sold_out",
    "date": "2026-12-10",
    "price": 168800
+  },
+  {
+   "part_number": "FTMJ3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 128GB - ピンク（SIMフリー）[整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-10",
+   "price": 99800
   },
   {
    "part_number": "FTMX3J/A",
@@ -22173,6 +22205,14 @@
    "category": "mac",
    "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
    "kind": "restock",
+   "date": "2026-12-10",
+   "price": 236800
+  },
+  {
+   "part_number": "G1L01J/A",
+   "category": "mac",
+   "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
+   "kind": "sold_out",
    "date": "2026-12-10",
    "price": 236800
   },
@@ -22245,6 +22285,14 @@
    "category": "mac",
    "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト",
    "kind": "restock",
+   "date": "2026-12-10",
+   "price": 253800
+  },
+  {
+   "part_number": "G1LW0J/A",
+   "category": "mac",
+   "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト",
+   "kind": "sold_out",
    "date": "2026-12-10",
    "price": 253800
   },
