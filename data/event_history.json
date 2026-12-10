@@ -22527,6 +22527,30 @@
    "kind": "sold_out",
    "date": "2026-12-11",
    "price": 189800
+  },
+  {
+   "part_number": "FDVN4J/A",
+   "category": "mac",
+   "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト",
+   "kind": "sold_out",
+   "date": "2026-12-11",
+   "price": 301800
+  },
+  {
+   "part_number": "G1K15J/A",
+   "category": "mac",
+   "title": "24インチiMac [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet - シルバー",
+   "kind": "sold_out",
+   "date": "2026-12-11",
+   "price": 368800
+  },
+  {
+   "part_number": "G1L00J/A",
+   "category": "mac",
+   "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
+   "kind": "sold_out",
+   "date": "2026-12-11",
+   "price": 204800
   }
  ]
 }
