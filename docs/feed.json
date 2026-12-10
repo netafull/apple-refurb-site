@@ -3,7 +3,7 @@
   "site": "apple",
   "site_name": "林檎ポチ",
   "site_url": "https://apple.netaful.jp/",
-  "generated": "2026-12-10T10:12:22+09:00",
+  "generated": "2026-12-10T11:12:31+09:00",
   "items": [
     {
       "id": "apple:FHFA4J/A",
@@ -56,17 +56,6 @@
       "date": "2026-12-08",
       "note": "¥224,800",
       "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-macbook-air-m2-spacegray-202208?wid=800&hei=800&fmt=webp&qlt=90&.v=QkJpMElmU3Z2QTUxaWlZMkpyNUtsdExjdkZSUEY0WnZQQUR3bllVRXRvWU8vOEtqTFBxL0lBWmZtMnNNUnJCeS9tQ1R3QVM4dy9OT09SMVd0aVZzemFNU3lWazZXTWJaaitZREE4Rlh1T1drandQVDhDSVorVFpFRVpLSFg1RHk&traceId=1",
-      "source": "apple",
-      "source_name": "林檎ポチ",
-      "icon": null
-    },
-    {
-      "id": "apple:G15X3J/A",
-      "title": "13インチMacBook Air 8コアCPUと10コアGPUを搭載したApple M2チップ - シルバー",
-      "url": "https://apple.netaful.jp/mac/",
-      "date": "2026-12-08",
-      "note": "¥224,800",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-macbook-air-m2-silver-202208?wid=800&hei=800&fmt=webp&qlt=90&.v=QkJpMElmU3Z2QTUxaWlZMkpyNUtsdlQxOXR0R2JEZG1NVlRjY2dYRjYzYkFENEdGUFE4N3l6Z3B4UmoyT0Y1V2J6b29ZblM4c256TmFyaWl3OVJFYUp2Z2FlcENLVWZIdUZNazg5UkU4di8wME1iV0hPUHZaR1RydTFYUUttbks&traceId=1",
       "source": "apple",
       "source_name": "林檎ポチ",
       "icon": null
@@ -221,6 +210,17 @@
       "date": "2026-12-08",
       "note": "¥99,800",
       "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-iphone-15-pink-202412?wid=800&hei=800&fmt=webp&qlt=90&.v=dkRYUzNIZktUUlpiYVJibmhmNTFOYnd0SDllNVJINlEvZSsvSkZ1Vmhsek9kUHJ3bHRzS3haWVpOTEtIcExwRVRVbGY1Uno3Zm5uM1BxeHV2clpndU9qZlRDenBOMGo3OW5GTWt4YXMzbFk&traceId=1",
+      "source": "apple",
+      "source_name": "林檎ポチ",
+      "icon": null
+    },
+    {
+      "id": "apple:FTMK3J/A",
+      "title": "iPhone 15 128GB - イエロー（SIMフリー）",
+      "url": "https://apple.netaful.jp/iphone/",
+      "date": "2026-12-08",
+      "note": "¥99,800",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-iphone-15-yellow-202412?wid=800&hei=800&fmt=webp&qlt=90&.v=dkRYUzNIZktUUlpiYVJibmhmNTFOUXNkRXpDbFk0Zk1XR1MxN1A5TnJkVnNOODhnSjhaWkRCNnpWVzlJdWpGdjl4VGJTa0Z6K25XajlIZ3dxUWxxaFlqN2ZlVmZ4SEYzN0l5WEp1VjJaTEE&traceId=1",
       "source": "apple",
       "source_name": "林檎ポチ",
       "icon": null
