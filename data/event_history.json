@@ -22529,12 +22529,28 @@
    "price": 189800
   },
   {
+   "part_number": "FDHK4J/A",
+   "category": "mac",
+   "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スカイブルー",
+   "kind": "sold_out",
+   "date": "2026-12-11",
+   "price": 267800
+  },
+  {
    "part_number": "FDVN4J/A",
    "category": "mac",
    "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト",
    "kind": "sold_out",
    "date": "2026-12-11",
    "price": 301800
+  },
+  {
+   "part_number": "FU0X3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 Plus 512GB - グリーン（SIMフリー）[整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-11",
+   "price": 156800
   },
   {
    "part_number": "G1K15J/A",

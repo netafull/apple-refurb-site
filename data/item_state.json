@@ -545,24 +545,6 @@
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
  },
- "FDHK4J/A": {
-  "first_seen": "2026-08-04",
-  "first_seen_at": "2026-08-04T15:39:19+09:00",
-  "last_seen": "2026-12-11",
-  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スカイブルー",
-  "category": "mac",
-  "price": 267800,
-  "price_history": [
-   [
-    "2026-08-04",
-    267800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null,
-  "restocked_at": "2026-12-10",
-  "restocked_at_at": "2026-12-10T19:12:21+09:00"
- },
  "FDVA4J/A": {
   "first_seen": "2026-07-30",
   "last_seen": "2026-12-11",
@@ -3571,28 +3553,6 @@
   "restocked_at": "2026-11-18",
   "restocked_at_at": "2026-11-18T04:12:20+09:00"
  },
- "FU0X3J/A": {
-  "first_seen": "2026-08-17",
-  "first_seen_at": "2026-08-17T12:12:03+09:00",
-  "last_seen": "2026-12-11",
-  "title": "iPhone 15 Plus 512GB - グリーン（SIMフリー）[整備済製品]",
-  "category": "iphone",
-  "price": 156800,
-  "price_history": [
-   [
-    "2026-08-17",
-    151800
-   ],
-   [
-    "2026-09-11",
-    156800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null,
-  "restocked_at": "2026-12-08",
-  "restocked_at_at": "2026-12-08T13:12:22+09:00"
- },
  "FU6U3J/A": {
   "first_seen": "2026-08-21",
   "first_seen_at": "2026-08-21T14:46:20+09:00",
@@ -4132,6 +4092,46 @@
   "sold_out_at": null,
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
+ },
+ "FDHK4J/A": {
+  "first_seen": "2026-08-04",
+  "first_seen_at": "2026-08-04T15:39:19+09:00",
+  "last_seen": "2026-12-11",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スカイブルー",
+  "category": "mac",
+  "price": 267800,
+  "price_history": [
+   [
+    "2026-08-04",
+    267800
+   ]
+  ],
+  "sold_out_at": "2026-12-11",
+  "baseline": null,
+  "restocked_at": "2026-12-10",
+  "restocked_at_at": "2026-12-10T19:12:21+09:00"
+ },
+ "FU0X3J/A": {
+  "first_seen": "2026-08-17",
+  "first_seen_at": "2026-08-17T12:12:03+09:00",
+  "last_seen": "2026-12-11",
+  "title": "iPhone 15 Plus 512GB - グリーン（SIMフリー）[整備済製品]",
+  "category": "iphone",
+  "price": 156800,
+  "price_history": [
+   [
+    "2026-08-17",
+    151800
+   ],
+   [
+    "2026-09-11",
+    156800
+   ]
+  ],
+  "sold_out_at": "2026-12-11",
+  "baseline": null,
+  "restocked_at": "2026-12-08",
+  "restocked_at_at": "2026-12-08T13:12:22+09:00"
  },
  "G1L00J/A": {
   "first_seen": "2026-08-04",
