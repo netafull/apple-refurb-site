@@ -22521,6 +22521,22 @@
    "price": 175800
   },
   {
+   "part_number": "FD2U4J/A",
+   "category": "mac",
+   "title": "24インチiMac [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet - ピンク",
+   "kind": "restock",
+   "date": "2026-12-11",
+   "price": 292800
+  },
+  {
+   "part_number": "FD2V4J/A",
+   "category": "mac",
+   "title": "24インチiMac [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet - パープル",
+   "kind": "restock",
+   "date": "2026-12-11",
+   "price": 292800
+  },
+  {
    "part_number": "FDH74J/A",
    "category": "mac",
    "title": "13インチMacBook Air [整備済製品] 10コアCPUと8コアGPUを搭載したApple M5チップ - シルバー",
@@ -22681,6 +22697,22 @@
    "price": 73800
   },
   {
+   "part_number": "FFEW4J/A",
+   "category": "mac",
+   "title": "Studio Display [整備済製品] - 標準ガラス - 傾きと高さを調整できるスタンド",
+   "kind": "restock",
+   "date": "2026-12-11",
+   "price": 288800
+  },
+  {
+   "part_number": "FFF04J/A",
+   "category": "mac",
+   "title": "Studio Display [整備済製品] - Nano-textureガラス - 傾きと高さを調整できるスタンド",
+   "kind": "restock",
+   "date": "2026-12-11",
+   "price": 329800
+  },
+  {
    "part_number": "FGDN4J/A",
    "category": "mac",
    "title": "14インチMacBook Pro [整備済製品] 15コアCPUと16コアGPUを搭載したApple M5 Proチップ - シルバー",
@@ -22721,12 +22753,204 @@
    "price": 156800
   },
   {
+   "part_number": "FWUC3J/A",
+   "category": "mac",
+   "title": "24インチiMac [整備済製品] 8コアCPUと8コアGPUを搭載したApple M4チップ - シルバー",
+   "kind": "restock",
+   "date": "2026-12-11",
+   "price": 197800
+  },
+  {
+   "part_number": "FWUF3J/A",
+   "category": "mac",
+   "title": "24インチiMac [整備済製品] 8コアCPUと8コアGPUを搭載したApple M4チップ - ブルー",
+   "kind": "restock",
+   "date": "2026-12-11",
+   "price": 197800
+  },
+  {
+   "part_number": "FWUH3J/A",
+   "category": "mac",
+   "title": "24インチiMac [整備済製品] 8コアCPUと8コアGPUを搭載したApple M4チップ - パープル",
+   "kind": "restock",
+   "date": "2026-12-11",
+   "price": 197800
+  },
+  {
+   "part_number": "FWUJ3J/A",
+   "category": "mac",
+   "title": "24インチiMac [整備済製品] 8コアCPUと8コアGPUを搭載したApple M4チップ - オレンジ",
+   "kind": "arrival",
+   "date": "2026-12-11",
+   "price": 197800
+  },
+  {
+   "part_number": "FWUW3J/A",
+   "category": "mac",
+   "title": "24インチiMac [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet - イエロー",
+   "kind": "arrival",
+   "date": "2026-12-11",
+   "price": 231800
+  },
+  {
+   "part_number": "FWV03J/A",
+   "category": "mac",
+   "title": "24インチiMac [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet - グリーン",
+   "kind": "restock",
+   "date": "2026-12-11",
+   "price": 261800
+  },
+  {
+   "part_number": "G1E20J/A",
+   "category": "mac",
+   "title": "24インチiMac [整備済製品] 8コアCPUと8コアGPUを搭載したApple M4チップ、ギガビットEthernet - シルバー",
+   "kind": "restock",
+   "date": "2026-12-11",
+   "price": 201800
+  },
+  {
+   "part_number": "G1E21J/A",
+   "category": "mac",
+   "title": "24インチiMac [整備済製品] 8コアCPUと8コアGPUを搭載したApple M4チップ - シルバー",
+   "kind": "restock",
+   "date": "2026-12-11",
+   "price": 227800
+  },
+  {
+   "part_number": "G1E22J/A",
+   "category": "mac",
+   "title": "24インチiMac [整備済製品] 8コアCPUと8コアGPUを搭載したApple M4チップ - シルバー",
+   "kind": "restock",
+   "date": "2026-12-11",
+   "price": 273800
+  },
+  {
+   "part_number": "G1E23J/A",
+   "category": "mac",
+   "title": "24インチiMac [整備済製品] 8コアCPUと8コアGPUを搭載したApple M4チップ - シルバー",
+   "kind": "restock",
+   "date": "2026-12-11",
+   "price": 227800
+  },
+  {
+   "part_number": "G1E25J/A",
+   "category": "mac",
+   "title": "24インチiMac [整備済製品] 8コアCPUと8コアGPUを搭載したApple M4チップ - シルバー",
+   "kind": "restock",
+   "date": "2026-12-11",
+   "price": 304800
+  },
+  {
+   "part_number": "G1E52J/A",
+   "category": "mac",
+   "title": "24インチiMac [整備済製品] 8コアCPUと8コアGPUを搭載したApple M4チップ - ブルー",
+   "kind": "arrival",
+   "date": "2026-12-11",
+   "price": 273800
+  },
+  {
+   "part_number": "G1E53J/A",
+   "category": "mac",
+   "title": "24インチiMac [整備済製品] 8コアCPUと8コアGPUを搭載したApple M4チップ - ブルー",
+   "kind": "restock",
+   "date": "2026-12-11",
+   "price": 227800
+  },
+  {
+   "part_number": "G1E54J/A",
+   "category": "mac",
+   "title": "24インチiMac [整備済製品] 8コアCPUと8コアGPUを搭載したApple M4チップ - ブルー",
+   "kind": "restock",
+   "date": "2026-12-11",
+   "price": 258800
+  },
+  {
+   "part_number": "G1E74J/A",
+   "category": "mac",
+   "title": "24インチiMac [整備済製品] 8コアCPUと8コアGPUを搭載したApple M4チップ - パープル",
+   "kind": "arrival",
+   "date": "2026-12-11",
+   "price": 258800
+  },
+  {
+   "part_number": "G1EJ0J/A",
+   "category": "mac",
+   "title": "24インチiMac [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet - シルバー",
+   "kind": "restock",
+   "date": "2026-12-11",
+   "price": 307800
+  },
+  {
+   "part_number": "G1ET1J/A",
+   "category": "mac",
+   "title": "24インチiMac [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet、Nano-textureガラス - パープル",
+   "kind": "arrival",
+   "date": "2026-12-11",
+   "price": 261800
+  },
+  {
+   "part_number": "G1K10J/A",
+   "category": "mac",
+   "title": "24インチiMac [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet - シルバー",
+   "kind": "restock",
+   "date": "2026-12-11",
+   "price": 337800
+  },
+  {
+   "part_number": "G1K15J/A",
+   "category": "mac",
+   "title": "24インチiMac [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet - シルバー",
+   "kind": "restock",
+   "date": "2026-12-11",
+   "price": 368800
+  },
+  {
    "part_number": "G1K15J/A",
    "category": "mac",
    "title": "24インチiMac [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet - シルバー",
    "kind": "sold_out",
    "date": "2026-12-11",
    "price": 368800
+  },
+  {
+   "part_number": "G1K21J/A",
+   "category": "mac",
+   "title": "24インチiMac [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet、Nano-textureガラス - イエロー",
+   "kind": "arrival",
+   "date": "2026-12-11",
+   "price": 399800
+  },
+  {
+   "part_number": "G1K24J/A",
+   "category": "mac",
+   "title": "24インチiMac [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet - イエロー",
+   "kind": "arrival",
+   "date": "2026-12-11",
+   "price": 322800
+  },
+  {
+   "part_number": "G1K30J/A",
+   "category": "mac",
+   "title": "24インチiMac [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet - グリーン",
+   "kind": "restock",
+   "date": "2026-12-11",
+   "price": 337800
+  },
+  {
+   "part_number": "G1K60J/A",
+   "category": "mac",
+   "title": "24インチiMac [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet - ピンク",
+   "kind": "restock",
+   "date": "2026-12-11",
+   "price": 337800
+  },
+  {
+   "part_number": "G1K74J/A",
+   "category": "mac",
+   "title": "24インチiMac [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet - パープル",
+   "kind": "arrival",
+   "date": "2026-12-11",
+   "price": 322800
   },
   {
    "part_number": "G1L00J/A",
