@@ -22569,12 +22569,84 @@
    "price": 301800
   },
   {
+   "part_number": "FEH34J/A",
+   "category": "watch",
+   "title": "Apple Watch SE 3（GPSモデル）- 40mmスターライトアルミニウムケースとS/Mスターライトスポーツバンド [整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-11",
+   "price": 35800
+  },
+  {
+   "part_number": "FEHG4J/A",
+   "category": "watch",
+   "title": "Apple Watch SE 3（GPSモデル）- 44mmスターライトアルミニウムケースとS/Mスターライトスポーツバンド [整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-11",
+   "price": 39800
+  },
+  {
+   "part_number": "FEHJ4J/A",
+   "category": "watch",
+   "title": "Apple Watch SE 3（GPSモデル）- 44mmスターライトアルミニウムケースとM/Lスターライトスポーツバンド [整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-11",
+   "price": 39800
+  },
+  {
+   "part_number": "FEHN4J/A",
+   "category": "watch",
+   "title": "Apple Watch SE 3（GPSモデル）- 44mmミッドナイトアルミニウムケースとS/Mミッドナイトスポーツバンド [整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-11",
+   "price": 39800
+  },
+  {
+   "part_number": "FEHQ4J/A",
+   "category": "watch",
+   "title": "Apple Watch SE 3（GPSモデル）- 44mmミッドナイトアルミニウムケースとM/Lミッドナイトスポーツバンド [整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-11",
+   "price": 39800
+  },
+  {
+   "part_number": "FEP64J/A",
+   "category": "watch",
+   "title": "Apple Watch SE 3（GPS + Cellularモデル）- 40mmスターライトアルミニウムケースとS/Mスターライトスポーツバンド [整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-11",
+   "price": 41800
+  },
+  {
+   "part_number": "FEP74J/A",
+   "category": "watch",
+   "title": "Apple Watch SE 3（GPS + Cellularモデル）- 40mmスターライトアルミニウムケースとM/Lスターライトスポーツバンド [整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-11",
+   "price": 41800
+  },
+  {
+   "part_number": "FEPH4J/A",
+   "category": "watch",
+   "title": "Apple Watch SE 3（GPS + Cellularモデル）- 44mmミッドナイトアルミニウムケースとS/Mミッドナイトスポーツバンド [整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-11",
+   "price": 46800
+  },
+  {
    "part_number": "FFC44J/A",
    "category": "watch",
    "title": "Apple Watch Series 11（GPS + Cellularモデル）- 46mmジェットブラックアルミニウムケースとM/Lブラックスポーツバンド [整備済製品]",
    "kind": "sold_out",
    "date": "2026-12-11",
    "price": 73800
+  },
+  {
+   "part_number": "FGDN4J/A",
+   "category": "mac",
+   "title": "14インチMacBook Pro [整備済製品] 15コアCPUと16コアGPUを搭載したApple M5 Proチップ - シルバー",
+   "kind": "sold_out",
+   "date": "2026-12-11",
+   "price": 363800
   },
   {
    "part_number": "FN873J/A",
@@ -22617,6 +22689,14 @@
    "price": 204800
   },
   {
+   "part_number": "G1L61J/A",
+   "category": "mac",
+   "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト",
+   "kind": "sold_out",
+   "date": "2026-12-11",
+   "price": 236800
+  },
+  {
    "part_number": "G1L91J/A",
    "category": "mac",
    "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スカイブルー",
@@ -22639,6 +22719,14 @@
    "kind": "sold_out",
    "date": "2026-12-11",
    "price": 746800
+  },
+  {
+   "part_number": "G1MY4J/A",
+   "category": "mac",
+   "title": "16インチMacBook Pro [整備済製品] 18コアCPUと40コアGPUを搭載したApple M5 Maxチップ、Nano-textureディスプレイ - シルバー",
+   "kind": "sold_out",
+   "date": "2026-12-11",
+   "price": 805800
   }
  ]
 }
