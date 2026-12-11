@@ -22513,6 +22513,14 @@
    "price": 1180800
   },
   {
+   "part_number": "FCYT4J/A",
+   "category": "mac",
+   "title": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet",
+   "kind": "sold_out",
+   "date": "2026-12-11",
+   "price": 175800
+  },
+  {
    "part_number": "FDH74J/A",
    "category": "mac",
    "title": "13インチMacBook Air [整備済製品] 10コアCPUと8コアGPUを搭載したApple M5チップ - シルバー",
@@ -22695,6 +22703,14 @@
    "kind": "restock",
    "date": "2026-12-11",
    "price": 37800
+  },
+  {
+   "part_number": "FTMH3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 128GB - ブラック（SIMフリー）[整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-11",
+   "price": 99800
   },
   {
    "part_number": "FU0X3J/A",
