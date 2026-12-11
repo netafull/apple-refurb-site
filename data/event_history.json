@@ -22521,6 +22521,14 @@
    "price": 189800
   },
   {
+   "part_number": "FDHF4J/A",
+   "category": "mac",
+   "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト",
+   "kind": "sold_out",
+   "date": "2026-12-11",
+   "price": 236800
+  },
+  {
    "part_number": "FDHH4J/A",
    "category": "mac",
    "title": "13インチMacBook Air [整備済製品] 10コアCPUと8コアGPUを搭載したApple M5チップ - スカイブルー",
@@ -22535,6 +22543,14 @@
    "kind": "sold_out",
    "date": "2026-12-11",
    "price": 267800
+  },
+  {
+   "part_number": "FDVH4J/A",
+   "category": "mac",
+   "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト",
+   "kind": "sold_out",
+   "date": "2026-12-11",
+   "price": 223800
   },
   {
    "part_number": "FDVN4J/A",
