@@ -269,24 +269,6 @@
   "restocked_at": "2026-12-10",
   "restocked_at_at": "2026-12-10T19:12:21+09:00"
  },
- "FDHC4J/A": {
-  "first_seen": "2026-08-04",
-  "first_seen_at": "2026-08-04T15:39:19+09:00",
-  "last_seen": "2026-12-11",
-  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト",
-  "category": "mac",
-  "price": 236800,
-  "price_history": [
-   [
-    "2026-08-04",
-    236800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null,
-  "restocked_at": "2026-12-10",
-  "restocked_at_at": "2026-12-10T19:12:21+09:00"
- },
  "G1DF0J/A": {
   "first_seen": "2026-07-30",
   "last_seen": "2026-12-11",
@@ -626,24 +608,6 @@
   "sold_out_at": null,
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
- },
- "FDVC4J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-11",
-  "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
-  "category": "mac",
-  "price": 301800,
-  "price_history": [
-   [
-    "2026-07-30",
-    301800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-12-11",
-  "restocked_at_at": "2026-12-11T13:12:25+09:00"
  },
  "G1EL0J/A": {
   "first_seen": "2026-12-01",
@@ -4092,6 +4056,42 @@
   "sold_out_at": null,
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
+ },
+ "FDHC4J/A": {
+  "first_seen": "2026-08-04",
+  "first_seen_at": "2026-08-04T15:39:19+09:00",
+  "last_seen": "2026-12-11",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト",
+  "category": "mac",
+  "price": 236800,
+  "price_history": [
+   [
+    "2026-08-04",
+    236800
+   ]
+  ],
+  "sold_out_at": "2026-12-11",
+  "baseline": null,
+  "restocked_at": "2026-12-10",
+  "restocked_at_at": "2026-12-10T19:12:21+09:00"
+ },
+ "FDVC4J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-11",
+  "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
+  "category": "mac",
+  "price": 301800,
+  "price_history": [
+   [
+    "2026-07-30",
+    301800
+   ]
+  ],
+  "sold_out_at": "2026-12-11",
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-11",
+  "restocked_at_at": "2026-12-11T13:12:25+09:00"
  },
  "G1L31J/A": {
   "first_seen": "2026-08-04",
