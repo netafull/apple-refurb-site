@@ -15,24 +15,6 @@
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
  },
- "FCYT4J/A": {
-  "first_seen": "2026-08-26",
-  "first_seen_at": "2026-08-26T10:56:52+09:00",
-  "last_seen": "2026-12-12",
-  "title": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet",
-  "category": "mac",
-  "price": 175800,
-  "price_history": [
-   [
-    "2026-08-26",
-    175800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null,
-  "restocked_at": "2026-12-12",
-  "restocked_at_at": "2026-12-12T00:12:22+09:00"
- },
  "G15T2J/A": {
   "first_seen": "2026-12-08",
   "first_seen_at": "2026-12-08T13:12:22+09:00",
@@ -1058,24 +1040,6 @@
   ],
   "sold_out_at": null,
   "baseline": null
- },
- "FFF04J/A": {
-  "first_seen": "2026-08-13",
-  "first_seen_at": "2026-08-13T11:44:53+09:00",
-  "last_seen": "2026-12-12",
-  "title": "Studio Display [整備済製品] - Nano-textureガラス - 傾きと高さを調整できるスタンド",
-  "category": "mac",
-  "price": 329800,
-  "price_history": [
-   [
-    "2026-08-13",
-    329800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null,
-  "restocked_at": "2026-12-11",
-  "restocked_at_at": "2026-12-11T22:12:29+09:00"
  },
  "G1K10J/A": {
   "first_seen": "2026-09-08",
@@ -4538,6 +4502,42 @@
   "sold_out_at": null,
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
+ },
+ "FCYT4J/A": {
+  "first_seen": "2026-08-26",
+  "first_seen_at": "2026-08-26T10:56:52+09:00",
+  "last_seen": "2026-12-12",
+  "title": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet",
+  "category": "mac",
+  "price": 175800,
+  "price_history": [
+   [
+    "2026-08-26",
+    175800
+   ]
+  ],
+  "sold_out_at": "2026-12-12",
+  "baseline": null,
+  "restocked_at": "2026-12-12",
+  "restocked_at_at": "2026-12-12T00:12:22+09:00"
+ },
+ "FFF04J/A": {
+  "first_seen": "2026-08-13",
+  "first_seen_at": "2026-08-13T11:44:53+09:00",
+  "last_seen": "2026-12-12",
+  "title": "Studio Display [整備済製品] - Nano-textureガラス - 傾きと高さを調整できるスタンド",
+  "category": "mac",
+  "price": 329800,
+  "price_history": [
+   [
+    "2026-08-13",
+    329800
+   ]
+  ],
+  "sold_out_at": "2026-12-12",
+  "baseline": null,
+  "restocked_at": "2026-12-11",
+  "restocked_at_at": "2026-12-11T22:12:29+09:00"
  },
  "G1615J/A": {
   "first_seen": "2026-09-22",

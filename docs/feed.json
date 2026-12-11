@@ -3,19 +3,8 @@
   "site": "apple",
   "site_name": "林檎ポチ",
   "site_url": "https://apple.netaful.jp/",
-  "generated": "2026-12-12T00:12:22+09:00",
+  "generated": "2026-12-12T01:12:30+09:00",
   "items": [
-    {
-      "id": "apple:FCYT4J/A",
-      "title": "Mac mini 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet",
-      "url": "https://apple.netaful.jp/mac/",
-      "date": "2026-12-12",
-      "note": "¥175,800",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mac-mini-202501?wid=800&hei=800&fmt=webp&qlt=90&.v=MUZqZ3JUM0g1Wk9tcDV3bml3ODVUVWwrTUt5M1dvbStMc2JKRWpJS0ZoMytZSlBBQkx6RDgwNDVIVmEySld6Tm0yRkkrVHUrOGtna0dDMk1MQVpsNjY1RDRKeWZrK3psTHgvVFlCTUF0dUU&traceId=1",
-      "source": "apple",
-      "source_name": "林檎ポチ",
-      "icon": null
-    },
     {
       "id": "apple:G1K21J/A",
       "title": "24インチiMac 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet、Nano-textureガラス - イエロー",
@@ -67,17 +56,6 @@
       "date": "2026-12-11",
       "note": "¥337,800",
       "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-imac-touch-id-pink-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=bkJMZndVZ3FmczBxSlhwVSsrTHZnV010MVE1ZzhCeUlSL005dFhNNXpvZGVFR3BNVCtOSS9iaVo4aVVFYkF3VnlPWjFvdU5EZVdwUnRCZ2RHSDBFS29adFZreStoOFY0RFZNUmQzMWc5emk1dDgvV3BhU1hoSzFPUEZjam5HQ2g&traceId=1",
-      "source": "apple",
-      "source_name": "林檎ポチ",
-      "icon": null
-    },
-    {
-      "id": "apple:FFF04J/A",
-      "title": "Studio Display - Nano-textureガラス - 傾きと高さを調整できるスタンド",
-      "url": "https://apple.netaful.jp/mac/",
-      "date": "2026-12-11",
-      "note": "¥329,800",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mac-studio-display-tilt-height-202206?wid=800&hei=800&fmt=webp&qlt=90&.v=SHNkQVBCNFdPWW5Id3MyYjJjL2FJak1JbUpGajlzb1ZKR29lMnp5bXgxVlhOTXoxalNTSnNHQUdNQUdnQmpmUHpuVDY4SmJiQ3NXV0dUU3loNlM2UkUxSlgrVWMrMzU1OXo2c2JyNjJZTGdBbmdvVmp1aENTSG13NHJ3TkcvSGk&traceId=1",
       "source": "apple",
       "source_name": "林檎ポチ",
       "icon": null
@@ -221,6 +199,28 @@
       "date": "2026-12-11",
       "note": "¥258,800",
       "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-imac-purple-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=cXRlVkRHRFhPaVFiU2ZZV0Yvbk5ucVJBV2d0VHhUNU54Kzh2SFVkOXhkV2VEL3lKSDg2bFdqdDJJSFNKbFlRNmppU2w4VFNSVERQaklTcWlPMFlGdXlEUE5zRFBjUit0Vnp3bjQ2VUtGSE0&traceId=1",
+      "source": "apple",
+      "source_name": "林檎ポチ",
+      "icon": null
+    },
+    {
+      "id": "apple:FWUW3J/A",
+      "title": "24インチiMac 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet - イエロー",
+      "url": "https://apple.netaful.jp/mac/",
+      "date": "2026-12-11",
+      "note": "¥231,800",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-imac-touch-id-yellow-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=bkJMZndVZ3FmczBxSlhwVSsrTHZnYVpDWFMwZlFQajI0K1B6MDNjRnZPZUlnUEg4RFNibTl1dHowYmhhdWtZTnZjRDZ3U3RCY3ZWM1JDUm5wVzZQNXI1VzB5ZVBkQ2ZWWlBMcFF0TU9nL0VjSzRXeG45dTdtK1VJTW4vVDJncXA&traceId=1",
+      "source": "apple",
+      "source_name": "林檎ポチ",
+      "icon": null
+    },
+    {
+      "id": "apple:G1E21J/A",
+      "title": "24インチiMac 8コアCPUと8コアGPUを搭載したApple M4チップ - シルバー",
+      "url": "https://apple.netaful.jp/mac/",
+      "date": "2026-12-11",
+      "note": "¥227,800",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-imac-silver-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=eFMwY1gzMWtXOGpzWmlpdGhic2Qxcll4dDkwYXoxTFU5R1h3SmdLdTlaQ2VEL3lKSDg2bFdqdDJJSFNKbFlRNmppU2w4VFNSVERQaklTcWlPMFlGdXdoMnY2d0ZVTVhvYlJXN0ZtWTNPUzQ&traceId=1",
       "source": "apple",
       "source_name": "林檎ポチ",
       "icon": null
