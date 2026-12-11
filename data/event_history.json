@@ -22545,6 +22545,14 @@
    "price": 267800
   },
   {
+   "part_number": "FDV94J/A",
+   "category": "mac",
+   "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
+   "kind": "sold_out",
+   "date": "2026-12-11",
+   "price": 223800
+  },
+  {
    "part_number": "FDVH4J/A",
    "category": "mac",
    "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト",
@@ -22567,6 +22575,22 @@
    "kind": "sold_out",
    "date": "2026-12-11",
    "price": 73800
+  },
+  {
+   "part_number": "FN873J/A",
+   "category": "appletv",
+   "title": "Apple TV 4K 64GB（第3世代）Wi-Fiモデル [整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-11",
+   "price": 29800
+  },
+  {
+   "part_number": "FN893J/A",
+   "category": "appletv",
+   "title": "Apple TV 4K 128GB（第3世代）Wi-Fi + Ethernetモデル [整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-11",
+   "price": 37800
   },
   {
    "part_number": "FU0X3J/A",

@@ -1,7 +1,41 @@
 {
- "generated_at": "2026-12-11T10:12:22+09:00",
- "count": 221,
+ "generated_at": "2026-12-11T11:12:22+09:00",
+ "count": 222,
  "items": [
+  {
+   "part_number": "FN893J/A",
+   "title": "Apple TV 4K 128GB（第3世代）Wi-Fi + Ethernetモデル [整備済製品]",
+   "price": 37800,
+   "url": "https://www.apple.com/jp/shop/product/fn893j/a",
+   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-apple-tv-4k-ethernet-2022?wid=800&hei=800&fmt=webp&qlt=90&.v=Q1VVSThUT1l1U1JCNXhQbkRWSytWeVZnL2I4Q1ZCc1JnalJNbHYxbW5RcGVFR3BNVCtOSS9iaVo4aVVFYkF3VnlPWjFvdU5EZVdwUnRCZ2RHSDBFS3EvL290ekVGaVdrV0ZKT3FIVUFwYmdVRk5BYjU4dkMrYjBKSjFqVXFOVGg&traceId=1",
+   "category": "appletv",
+   "category_name": "Apple TV",
+   "shipping": "24時間以内",
+   "model": "appletv4k",
+   "year": "",
+   "capacity": "",
+   "screen": "",
+   "color": "",
+   "memory": "",
+   "since": "2026-07-30"
+  },
+  {
+   "part_number": "FN873J/A",
+   "title": "Apple TV 4K 64GB（第3世代）Wi-Fiモデル [整備済製品]",
+   "price": 29800,
+   "url": "https://www.apple.com/jp/shop/product/fn873j/a",
+   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-apple-tv-4k-2022?wid=800&hei=800&fmt=webp&qlt=90&.v=Q1VVSThUT1l1U1JCNXhQbkRWSytWeXRGYjZOZ1h5TU9vdGUxaDFnM1dxUVh1bEh3ZW9GdTdOcG0yazZNaDdaKytOY25WM3o3YS9Sb1BHNU54bjhuOUpKSXo0RHZwR3V2cDQ1Q3M4UGR4Mm8&traceId=1",
+   "category": "appletv",
+   "category_name": "Apple TV",
+   "shipping": "24時間以内",
+   "model": "appletv4k",
+   "year": "",
+   "capacity": "",
+   "screen": "",
+   "color": "",
+   "memory": "",
+   "since": "2026-07-30"
+  },
   {
    "part_number": "FDEY4J/A",
    "title": "HomePod（第2世代）[整備済製品] - ホワイト",
@@ -3333,23 +3367,6 @@
    "color": "midnight",
    "memory": "16gb",
    "since": "2026-09-22"
-  },
-  {
-   "part_number": "FDV94J/A",
-   "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
-   "price": 223800,
-   "url": "https://www.apple.com/jp/shop/product/fdv94j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba15-m5-silver-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=RzRDeEhDSzJOVmhSUDI1ZktlVUQ3VWttVlFCOEUrN0xiSDJ5REt1Z3lzK09wQXdCN3lGYWkxbXNwOVQ5K1pwWUR5ZVpDdUpVU08vSGU1ZXgwbmQ5Rms3Y0czSVNtZnZuMFAvNHZmM1RYd1k&traceId=1",
-   "category": "mac",
-   "category_name": "Mac",
-   "shipping": "24時間以内",
-   "model": "macbookair",
-   "year": "2026",
-   "capacity": "512gb",
-   "screen": "15inch",
-   "color": "silver",
-   "memory": "16gb",
-   "since": "2026-07-30"
   },
   {
    "part_number": "G15Z5J/A",
