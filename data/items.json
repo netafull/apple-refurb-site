@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-12T01:12:30+09:00",
- "count": 248,
+ "generated_at": "2026-12-12T02:12:25+09:00",
+ "count": 247,
  "items": [
   {
    "part_number": "FN893J/A",
@@ -3061,23 +3061,6 @@
    "color": "orange",
    "memory": "24gb",
    "since": "2026-09-15"
-  },
-  {
-   "part_number": "FFEW4J/A",
-   "title": "Studio Display [整備済製品] - 標準ガラス - 傾きと高さを調整できるスタンド",
-   "price": 288800,
-   "url": "https://www.apple.com/jp/shop/product/ffew4j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mac-studio-display-tilt-height-202206?wid=800&hei=800&fmt=webp&qlt=90&.v=SHNkQVBCNFdPWW5Id3MyYjJjL2FJak1JbUpGajlzb1ZKR29lMnp5bXgxVlhOTXoxalNTSnNHQUdNQUdnQmpmUHpuVDY4SmJiQ3NXV0dUU3loNlM2UkUxSlgrVWMrMzU1OXo2c2JyNjJZTGdBbmdvVmp1aENTSG13NHJ3TkcvSGk&traceId=1",
-   "category": "mac",
-   "category_name": "Mac",
-   "shipping": "24時間以内",
-   "model": "display",
-   "year": "2026",
-   "capacity": "",
-   "screen": "27inch",
-   "color": "",
-   "memory": "",
-   "since": "2026-07-30"
   },
   {
    "part_number": "FDE14J/A",

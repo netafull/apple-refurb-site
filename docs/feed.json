@@ -3,7 +3,7 @@
   "site": "apple",
   "site_name": "林檎ポチ",
   "site_url": "https://apple.netaful.jp/",
-  "generated": "2026-12-12T01:12:30+09:00",
+  "generated": "2026-12-12T02:12:25+09:00",
   "items": [
     {
       "id": "apple:G1K21J/A",
@@ -127,17 +127,6 @@
       "icon": null
     },
     {
-      "id": "apple:FFEW4J/A",
-      "title": "Studio Display - 標準ガラス - 傾きと高さを調整できるスタンド",
-      "url": "https://apple.netaful.jp/mac/",
-      "date": "2026-12-11",
-      "note": "¥288,800",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mac-studio-display-tilt-height-202206?wid=800&hei=800&fmt=webp&qlt=90&.v=SHNkQVBCNFdPWW5Id3MyYjJjL2FJak1JbUpGajlzb1ZKR29lMnp5bXgxVlhOTXoxalNTSnNHQUdNQUdnQmpmUHpuVDY4SmJiQ3NXV0dUU3loNlM2UkUxSlgrVWMrMzU1OXo2c2JyNjJZTGdBbmdvVmp1aENTSG13NHJ3TkcvSGk&traceId=1",
-      "source": "apple",
-      "source_name": "林檎ポチ",
-      "icon": null
-    },
-    {
       "id": "apple:G1E22J/A",
       "title": "24インチiMac 8コアCPUと8コアGPUを搭載したApple M4チップ - シルバー",
       "url": "https://apple.netaful.jp/mac/",
@@ -216,6 +205,17 @@
     },
     {
       "id": "apple:G1E21J/A",
+      "title": "24インチiMac 8コアCPUと8コアGPUを搭載したApple M4チップ - シルバー",
+      "url": "https://apple.netaful.jp/mac/",
+      "date": "2026-12-11",
+      "note": "¥227,800",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-imac-silver-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=eFMwY1gzMWtXOGpzWmlpdGhic2Qxcll4dDkwYXoxTFU5R1h3SmdLdTlaQ2VEL3lKSDg2bFdqdDJJSFNKbFlRNmppU2w4VFNSVERQaklTcWlPMFlGdXdoMnY2d0ZVTVhvYlJXN0ZtWTNPUzQ&traceId=1",
+      "source": "apple",
+      "source_name": "林檎ポチ",
+      "icon": null
+    },
+    {
+      "id": "apple:G1E23J/A",
       "title": "24インチiMac 8コアCPUと8コアGPUを搭載したApple M4チップ - シルバー",
       "url": "https://apple.netaful.jp/mac/",
       "date": "2026-12-11",
