@@ -23015,6 +23015,14 @@
    "kind": "sold_out",
    "date": "2026-12-11",
    "price": 805800
+  },
+  {
+   "part_number": "FCYT4J/A",
+   "category": "mac",
+   "title": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet",
+   "kind": "restock",
+   "date": "2026-12-12",
+   "price": 175800
   }
  ]
 }

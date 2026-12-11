@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11T23:12:21+09:00",
- "count": 249,
+ "generated_at": "2026-12-12T00:12:22+09:00",
+ "count": 250,
  "items": [
   {
    "part_number": "FN893J/A",
@@ -3775,6 +3775,23 @@
    "color": "midnight",
    "memory": "24gb",
    "since": "2026-12-08"
+  },
+  {
+   "part_number": "FCYT4J/A",
+   "title": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet",
+   "price": 175800,
+   "url": "https://www.apple.com/jp/shop/product/fcyt4j/a",
+   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mac-mini-202501?wid=800&hei=800&fmt=webp&qlt=90&.v=MUZqZ3JUM0g1Wk9tcDV3bml3ODVUVWwrTUt5M1dvbStMc2JKRWpJS0ZoMytZSlBBQkx6RDgwNDVIVmEySld6Tm0yRkkrVHUrOGtna0dDMk1MQVpsNjY1RDRKeWZrK3psTHgvVFlCTUF0dUU&traceId=1",
+   "category": "mac",
+   "category_name": "Mac",
+   "shipping": "24時間以内",
+   "model": "macmini",
+   "year": "2024",
+   "capacity": "512gb",
+   "screen": "",
+   "color": "silver",
+   "memory": "24gb",
+   "since": "2026-08-26"
   },
   {
    "part_number": "FHFH4J/A",
