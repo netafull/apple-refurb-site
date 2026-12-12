@@ -3,8 +3,19 @@
   "site": "apple",
   "site_name": "林檎ポチ",
   "site_url": "https://apple.netaful.jp/",
-  "generated": "2026-12-13T07:12:23+09:00",
+  "generated": "2026-12-13T08:12:20+09:00",
   "items": [
+    {
+      "id": "apple:FHFJ4J/A",
+      "title": "MacBook Neo Apple A18 Pro チップ、Touch ID - ブラッシュ",
+      "url": "https://apple.netaful.jp/mac/",
+      "date": "2026-12-13",
+      "note": "¥116,800",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mac-neo-a18-pro-blush-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=VFV6RG10eUMvaGwrUDMrSzU2QS8xYlFFbmNPeWduQ0ZxekRqemRjQVpwd29NVTcxc0h4TlorZUlMZEEwOTJNOGJ6b29ZblM4c256TmFyaWl3OVJFYUVIMS9hcHV1V3NBSFZrMVJzRmFFRWNDaVQ0RU5FQ2JUWGRpRHcwQkZ1Nno&traceId=1",
+      "source": "apple",
+      "source_name": "林檎ポチ",
+      "icon": null
+    },
     {
       "id": "apple:G1CW0J/A",
       "title": "13インチMacBook Air 10コアCPUと10コアGPUを搭載したApple M4チップ - スターライト",
@@ -210,17 +221,6 @@
       "date": "2026-12-11",
       "note": "¥231,800",
       "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-imac-touch-id-yellow-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=bkJMZndVZ3FmczBxSlhwVSsrTHZnYVpDWFMwZlFQajI0K1B6MDNjRnZPZUlnUEg4RFNibTl1dHowYmhhdWtZTnZjRDZ3U3RCY3ZWM1JDUm5wVzZQNXI1VzB5ZVBkQ2ZWWlBMcFF0TU9nL0VjSzRXeG45dTdtK1VJTW4vVDJncXA&traceId=1",
-      "source": "apple",
-      "source_name": "林檎ポチ",
-      "icon": null
-    },
-    {
-      "id": "apple:G1E21J/A",
-      "title": "24インチiMac 8コアCPUと8コアGPUを搭載したApple M4チップ - シルバー",
-      "url": "https://apple.netaful.jp/mac/",
-      "date": "2026-12-11",
-      "note": "¥227,800",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-imac-silver-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=eFMwY1gzMWtXOGpzWmlpdGhic2Qxcll4dDkwYXoxTFU5R1h3SmdLdTlaQ2VEL3lKSDg2bFdqdDJJSFNKbFlRNmppU2w4VFNSVERQaklTcWlPMFlGdXdoMnY2d0ZVTVhvYlJXN0ZtWTNPUzQ&traceId=1",
       "source": "apple",
       "source_name": "林檎ポチ",
       "icon": null
