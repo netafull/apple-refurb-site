@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-12T09:12:21+09:00",
- "count": 246,
+ "generated_at": "2026-12-12T10:12:22+09:00",
+ "count": 245,
  "items": [
   {
    "part_number": "FN893J/A",
@@ -1257,23 +1257,6 @@
    "capacity": "128gb",
    "screen": "",
    "color": "black",
-   "memory": "",
-   "since": "2026-07-31"
-  },
-  {
-   "part_number": "FTMM3J/A",
-   "title": "iPhone 15 128GB - グリーン（SIMフリー）[整備済製品]",
-   "price": 99800,
-   "url": "https://www.apple.com/jp/shop/product/ftmm3j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-iphone-15-green-202412?wid=800&hei=800&fmt=webp&qlt=90&.v=dkRYUzNIZktUUlpiYVJibmhmNTFOWlRabys0NUVWOWVMSm5jaWhHc0V2aU9wQXdCN3lGYWkxbXNwOVQ5K1pwWUR5ZVpDdUpVU08vSGU1ZXgwbmQ5RmpNWnlpUnEraEt5UXRiQ2FvTmw0RlE&traceId=1",
-   "category": "iphone",
-   "category_name": "iPhone",
-   "shipping": "24時間以内",
-   "model": "iphone15",
-   "year": "",
-   "capacity": "128gb",
-   "screen": "",
-   "color": "green",
    "memory": "",
    "since": "2026-07-31"
   },
