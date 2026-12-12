@@ -23089,6 +23089,14 @@
    "price": 102800
   },
   {
+   "part_number": "FHFD4J/A",
+   "category": "mac",
+   "title": "MacBook Neo [整備済製品] Apple A18 Pro チップ - シトラス",
+   "kind": "sold_out",
+   "date": "2026-12-12",
+   "price": 102800
+  },
+  {
    "part_number": "FHFE4J/A",
    "category": "mac",
    "title": "MacBook Neo [整備済製品] Apple A18 Pro チップ、Touch ID - シトラス",
@@ -23199,6 +23207,22 @@
    "kind": "sold_out",
    "date": "2026-12-12",
    "price": 177800
+  },
+  {
+   "part_number": "G15Z5J/A",
+   "category": "mac",
+   "title": "13インチMacBook Air [整備済製品] 8コアCPUと10コアGPUを搭載したApple M2チップ - スターライト",
+   "kind": "sold_out",
+   "date": "2026-12-12",
+   "price": 209800
+  },
+  {
+   "part_number": "G160DJ/A",
+   "category": "mac",
+   "title": "13インチMacBook Air [整備済製品] 8コアCPUと10コアGPUを搭載したApple M2チップ -ミッドナイト",
+   "kind": "sold_out",
+   "date": "2026-12-12",
+   "price": 178800
   },
   {
    "part_number": "G1CW0J/A",

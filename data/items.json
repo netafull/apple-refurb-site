@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-12T18:12:29+09:00",
- "count": 246,
+ "generated_at": "2026-12-12T19:12:19+09:00",
+ "count": 243,
  "items": [
   {
    "part_number": "FN893J/A",
@@ -3522,23 +3522,6 @@
    "since": "2026-09-22"
   },
   {
-   "part_number": "G15Z5J/A",
-   "title": "13インチMacBook Air [整備済製品] 8コアCPUと10コアGPUを搭載したApple M2チップ - スターライト",
-   "price": 209800,
-   "url": "https://www.apple.com/jp/shop/product/g15z5j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-macbook-air-m2-starlight-202208?wid=800&hei=800&fmt=webp&qlt=90&.v=QkJpMElmU3Z2QTUxaWlZMkpyNUtsaE5pNEYrOEF1eWxSeUd5Vlg3QmliSU8vOEtqTFBxL0lBWmZtMnNNUnJCeS9tQ1R3QVM4dy9OT09SMVd0aVZzemFNU3lWazZXTWJaaitZREE4Rlh1T1dBUmpFazY3Z0tsUGMxUmNhdGo2N2k&traceId=1",
-   "category": "mac",
-   "category_name": "Mac",
-   "shipping": "24時間以内",
-   "model": "macbookair",
-   "year": "2022",
-   "capacity": "512gb",
-   "screen": "13inch",
-   "color": "starlight",
-   "memory": "24gb",
-   "since": "2026-12-08"
-  },
-  {
    "part_number": "G1E20J/A",
    "title": "24インチiMac [整備済製品] 8コアCPUと8コアGPUを搭載したApple M4チップ、ギガビットEthernet - シルバー",
    "price": 201800,
@@ -3641,23 +3624,6 @@
    "since": "2026-12-08"
   },
   {
-   "part_number": "G160DJ/A",
-   "title": "13インチMacBook Air [整備済製品] 8コアCPUと10コアGPUを搭載したApple M2チップ -ミッドナイト",
-   "price": 178800,
-   "url": "https://www.apple.com/jp/shop/product/g160dj/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-macbook-air-m2-midnight-202208?wid=800&hei=800&fmt=webp&qlt=90&.v=QkJpMElmU3Z2QTUxaWlZMkpyNUtscEh6aWY2ZWN0VmhIWTdsdGVnU0taT1Fjc0V1V21tRVp1R1h4R1VLQXRodXAxU0NpNTVPeXI2MU5LQkN5QkNQbE84Wk02UHh2VWFhMldnSE5KcVF2TkF2Rm5wai9Qanc1ek43aEI2b05NUGM&traceId=1",
-   "category": "mac",
-   "category_name": "Mac",
-   "shipping": "24時間以内",
-   "model": "macbookair",
-   "year": "2022",
-   "capacity": "256gb",
-   "screen": "13inch",
-   "color": "midnight",
-   "memory": "24gb",
-   "since": "2026-12-08"
-  },
-  {
    "part_number": "FHFJ4J/A",
    "title": "MacBook Neo [整備済製品] Apple A18 Pro チップ、Touch ID - ブラッシュ",
    "price": 116800,
@@ -3688,23 +3654,6 @@
    "capacity": "256gb",
    "screen": "13inch",
    "color": "silver",
-   "memory": "8gb",
-   "since": "2026-07-30"
-  },
-  {
-   "part_number": "FHFD4J/A",
-   "title": "MacBook Neo [整備済製品] Apple A18 Pro チップ - シトラス",
-   "price": 102800,
-   "url": "https://www.apple.com/jp/shop/product/fhfd4j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mac-neo-a18-pro-citrus-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=VFV6RG10eUMvaGwrUDMrSzU2QS8xYWpuTGF1UmZlWm1DcjRzeXRHRjdCWDhnQUluTWJMZ2VwalpRSFRFOWUxSEl3b0s2NGZJaTNFMHFCa1lhUnljaE92MHhUK1hWTUpnN0poZDNVWCtHMXBBTXV1QjdZaWlad1FOUExYQ0F4MXo&traceId=1",
-   "category": "mac",
-   "category_name": "Mac",
-   "shipping": "24時間以内",
-   "model": "macbookneo",
-   "year": "2026",
-   "capacity": "256gb",
-   "screen": "13inch",
-   "color": "citrus",
    "memory": "8gb",
    "since": "2026-07-30"
   },
