@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-12T21:12:27+09:00",
- "count": 240,
+ "generated_at": "2026-12-12T22:12:19+09:00",
+ "count": 239,
  "items": [
   {
    "part_number": "FN893J/A",
@@ -3605,23 +3605,6 @@
    "color": "orange",
    "memory": "16gb",
    "since": "2026-12-11"
-  },
-  {
-   "part_number": "G15T2J/A",
-   "title": "13インチMacBook Air [整備済製品] 8コアCPUと10コアGPUを搭載したApple M2チップ - スペースグレイ",
-   "price": 178800,
-   "url": "https://www.apple.com/jp/shop/product/g15t2j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-macbook-air-m2-spacegray-202208?wid=800&hei=800&fmt=webp&qlt=90&.v=QkJpMElmU3Z2QTUxaWlZMkpyNUtsdExjdkZSUEY0WnZQQUR3bllVRXRvWU8vOEtqTFBxL0lBWmZtMnNNUnJCeS9tQ1R3QVM4dy9OT09SMVd0aVZzemFNU3lWazZXTWJaaitZREE4Rlh1T1drandQVDhDSVorVFpFRVpLSFg1RHk&traceId=1",
-   "category": "mac",
-   "category_name": "Mac",
-   "shipping": "24時間以内",
-   "model": "macbookair",
-   "year": "2022",
-   "capacity": "512gb",
-   "screen": "13inch",
-   "color": "space_gray",
-   "memory": "16gb",
-   "since": "2026-12-08"
   },
   {
    "part_number": "FHFH4J/A",
