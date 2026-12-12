@@ -1432,11 +1432,11 @@
   "categories": {
    "appletv": 2,
    "homepod": 1,
-   "ipad": 57,
+   "ipad": 56,
    "iphone": 13,
-   "mac": 153,
+   "mac": 149,
    "watch": 26
   },
-  "total": 252
+  "total": 247
  }
 }

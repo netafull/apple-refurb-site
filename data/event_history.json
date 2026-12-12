@@ -23073,6 +23073,14 @@
    "price": 116800
   },
   {
+   "part_number": "FHFC4J/A",
+   "category": "mac",
+   "title": "MacBook Neo [整備済製品] Apple A18 Pro チップ、Touch ID - シルバー",
+   "kind": "sold_out",
+   "date": "2026-12-12",
+   "price": 116800
+  },
+  {
    "part_number": "FHFD4J/A",
    "category": "mac",
    "title": "MacBook Neo [整備済製品] Apple A18 Pro チップ - シトラス",
@@ -23085,6 +23093,14 @@
    "category": "mac",
    "title": "MacBook Neo [整備済製品] Apple A18 Pro チップ、Touch ID - シトラス",
    "kind": "restock",
+   "date": "2026-12-12",
+   "price": 116800
+  },
+  {
+   "part_number": "FHFE4J/A",
+   "category": "mac",
+   "title": "MacBook Neo [整備済製品] Apple A18 Pro チップ、Touch ID - シトラス",
+   "kind": "sold_out",
    "date": "2026-12-12",
    "price": 116800
   },
@@ -23113,10 +23129,26 @@
    "price": 116800
   },
   {
+   "part_number": "FNXF3J/A",
+   "category": "ipad",
+   "title": "11インチiPad Pro Wi-Fi 256GB - スペースグレイ（第4世代）[整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-12",
+   "price": 138800
+  },
+  {
    "part_number": "FRYM3J/A",
    "category": "mac",
    "title": "15インチMacBook Air [整備済製品] 8コアCPUと10コアGPUを搭載したApple M3チップ - スペースグレイ",
    "kind": "arrival",
+   "date": "2026-12-12",
+   "price": 156800
+  },
+  {
+   "part_number": "FRYM3J/A",
+   "category": "mac",
+   "title": "15インチMacBook Air [整備済製品] 8コアCPUと10コアGPUを搭載したApple M3チップ - スペースグレイ",
+   "kind": "sold_out",
    "date": "2026-12-12",
    "price": 156800
   },
@@ -23149,6 +23181,14 @@
    "category": "mac",
    "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - シルバー",
    "kind": "restock",
+   "date": "2026-12-12",
+   "price": 177800
+  },
+  {
+   "part_number": "FW0X3J/A",
+   "category": "mac",
+   "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - シルバー",
+   "kind": "sold_out",
    "date": "2026-12-12",
    "price": 177800
   },

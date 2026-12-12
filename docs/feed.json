@@ -3,7 +3,7 @@
   "site": "apple",
   "site_name": "林檎ポチ",
   "site_url": "https://apple.netaful.jp/",
-  "generated": "2026-12-12T15:12:21+09:00",
+  "generated": "2026-12-12T16:12:21+09:00",
   "items": [
     {
       "id": "apple:G1CW0J/A",
@@ -23,50 +23,6 @@
       "date": "2026-12-12",
       "note": "¥222,800",
       "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba13-m4-midnight-202503?wid=800&hei=800&fmt=webp&qlt=90&.v=WlpoUU93OHdhdkJvNmxqdWVVY1FId0pQK2FzS25mbnVTcVVpU2Z2MzcyWE5PUGtsSXhYYzQzWGhCbHQ5VVJhS0ZXZzlzM2cwVmJseGdsS3RYT09za2syTk85N0cyTk5UWk4xaTRiaytQdHArYWpGdS9XeFgvbS9ITnNYOEhYaG4&traceId=1",
-      "source": "apple",
-      "source_name": "林檎ポチ",
-      "icon": null
-    },
-    {
-      "id": "apple:FW0X3J/A",
-      "title": "13インチMacBook Air 10コアCPUと10コアGPUを搭載したApple M4チップ - シルバー",
-      "url": "https://apple.netaful.jp/mac/",
-      "date": "2026-12-12",
-      "note": "¥177,800",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba13-m4-silver-202503?wid=800&hei=800&fmt=webp&qlt=90&.v=WlpoUU93OHdhdkJvNmxqdWVVY1FIL0ZkYS9rZWU0cUg2YnE5a2VBWVh5U09wQXdCN3lGYWkxbXNwOVQ5K1pwWUR5ZVpDdUpVU08vSGU1ZXgwbmQ5RnZHZGNGbjJUTUZJVnBRNU91UUlScVk&traceId=1",
-      "source": "apple",
-      "source_name": "林檎ポチ",
-      "icon": null
-    },
-    {
-      "id": "apple:FRYM3J/A",
-      "title": "15インチMacBook Air 8コアCPUと10コアGPUを搭載したApple M3チップ - スペースグレイ",
-      "url": "https://apple.netaful.jp/mac/",
-      "date": "2026-12-12",
-      "note": "¥156,800",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba15-m3-spacegray-202405?wid=800&hei=800&fmt=webp&qlt=90&.v=M0xhUE9QWVFwT3UxSkErRjdjVFVkcUx6aVZOZnpSY3Z6MWdkRXE1V2VjUmVFR3BNVCtOSS9iaVo4aVVFYkF3VnlPWjFvdU5EZVdwUnRCZ2RHSDBFS2o5ZERTWVJHWVplR2pzM2kxYjl4Vmw3elJuQlNOb1hBU2ZGc01uK0d5YTU&traceId=1",
-      "source": "apple",
-      "source_name": "林檎ポチ",
-      "icon": null
-    },
-    {
-      "id": "apple:FHFC4J/A",
-      "title": "MacBook Neo Apple A18 Pro チップ、Touch ID - シルバー",
-      "url": "https://apple.netaful.jp/mac/",
-      "date": "2026-12-12",
-      "note": "¥116,800",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mac-neo-a18-pro-silver-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=VFV6RG10eUMvaGwrUDMrSzU2QS8xYllDQUIwMnV0STF0WFRmN05vUUc0cjhnQUluTWJMZ2VwalpRSFRFOWUxSEl3b0s2NGZJaTNFMHFCa1lhUnljaE92MHhUK1hWTUpnN0poZDNVWCtHMXFJa1Evbk5jTUkvY1BFNEk1c3RMc3Q&traceId=1",
-      "source": "apple",
-      "source_name": "林檎ポチ",
-      "icon": null
-    },
-    {
-      "id": "apple:FHFE4J/A",
-      "title": "MacBook Neo Apple A18 Pro チップ、Touch ID - シトラス",
-      "url": "https://apple.netaful.jp/mac/",
-      "date": "2026-12-12",
-      "note": "¥116,800",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mac-neo-a18-pro-citrus-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=VFV6RG10eUMvaGwrUDMrSzU2QS8xYWpuTGF1UmZlWm1DcjRzeXRHRjdCWDhnQUluTWJMZ2VwalpRSFRFOWUxSEl3b0s2NGZJaTNFMHFCa1lhUnljaE92MHhUK1hWTUpnN0poZDNVWCtHMXBBTXV1QjdZaWlad1FOUExYQ0F4MXo&traceId=1",
       "source": "apple",
       "source_name": "林檎ポチ",
       "icon": null
@@ -221,6 +177,50 @@
       "date": "2026-12-11",
       "note": "¥304,800",
       "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-imac-silver-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=eFMwY1gzMWtXOGpzWmlpdGhic2Qxcll4dDkwYXoxTFU5R1h3SmdLdTlaQ2VEL3lKSDg2bFdqdDJJSFNKbFlRNmppU2w4VFNSVERQaklTcWlPMFlGdXdoMnY2d0ZVTVhvYlJXN0ZtWTNPUzQ&traceId=1",
+      "source": "apple",
+      "source_name": "林檎ポチ",
+      "icon": null
+    },
+    {
+      "id": "apple:FD2U4J/A",
+      "title": "24インチiMac 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet - ピンク",
+      "url": "https://apple.netaful.jp/mac/",
+      "date": "2026-12-11",
+      "note": "¥292,800",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-imac-touch-id-pink-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=bkJMZndVZ3FmczBxSlhwVSsrTHZnV010MVE1ZzhCeUlSL005dFhNNXpvZGVFR3BNVCtOSS9iaVo4aVVFYkF3VnlPWjFvdU5EZVdwUnRCZ2RHSDBFS29adFZreStoOFY0RFZNUmQzMWc5emk1dDgvV3BhU1hoSzFPUEZjam5HQ2g&traceId=1",
+      "source": "apple",
+      "source_name": "林檎ポチ",
+      "icon": null
+    },
+    {
+      "id": "apple:FD2V4J/A",
+      "title": "24インチiMac 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet - パープル",
+      "url": "https://apple.netaful.jp/mac/",
+      "date": "2026-12-11",
+      "note": "¥306,800→¥292,800（5%OFF）",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-imac-touch-id-purple-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=bkJMZndVZ3FmczBxSlhwVSsrTHZnVVM3cUlJTGRQM2xLN25jS244d3ZIcUlnUEg4RFNibTl1dHowYmhhdWtZTnZjRDZ3U3RCY3ZWM1JDUm5wVzZQNXF2b2FmbHpNQ3ZWcVhjNkV0OS9nWVhuTzk0Tk5vMEsrVjRKdHJ0bU5oVno&traceId=1",
+      "source": "apple",
+      "source_name": "林檎ポチ",
+      "icon": null
+    },
+    {
+      "id": "apple:G1E22J/A",
+      "title": "24インチiMac 8コアCPUと8コアGPUを搭載したApple M4チップ - シルバー",
+      "url": "https://apple.netaful.jp/mac/",
+      "date": "2026-12-11",
+      "note": "¥286,800→¥273,800（5%OFF）",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-imac-silver-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=eFMwY1gzMWtXOGpzWmlpdGhic2Qxcll4dDkwYXoxTFU5R1h3SmdLdTlaQ2VEL3lKSDg2bFdqdDJJSFNKbFlRNmppU2w4VFNSVERQaklTcWlPMFlGdXdoMnY2d0ZVTVhvYlJXN0ZtWTNPUzQ&traceId=1",
+      "source": "apple",
+      "source_name": "林檎ポチ",
+      "icon": null
+    },
+    {
+      "id": "apple:G1E52J/A",
+      "title": "24インチiMac 8コアCPUと8コアGPUを搭載したApple M4チップ - ブルー",
+      "url": "https://apple.netaful.jp/mac/",
+      "date": "2026-12-11",
+      "note": "¥273,800",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-imac-blue-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=SnJnSDA4S0p6T1VNYVEvWjhhVFc5UHZOUFo4OHA0am9aZ2F2VG8vSmxKTVh1bEh3ZW9GdTdOcG0yazZNaDdaKzRzSW9jOFBtbWtIUXVKT0xENmdwVmFPUnZvem1LbUx4L2JaZ3VnSFI1cTA&traceId=1",
       "source": "apple",
       "source_name": "林檎ポチ",
       "icon": null
