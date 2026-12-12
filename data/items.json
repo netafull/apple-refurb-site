@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-12T16:12:21+09:00",
- "count": 247,
+ "generated_at": "2026-12-12T17:12:19+09:00",
+ "count": 246,
  "items": [
   {
    "part_number": "FN893J/A",
@@ -3656,23 +3656,6 @@
    "color": "midnight",
    "memory": "24gb",
    "since": "2026-12-08"
-  },
-  {
-   "part_number": "FHFG4J/A",
-   "title": "MacBook Neo [整備済製品] Apple A18 Pro チップ、Touch ID - インディゴ",
-   "price": 116800,
-   "url": "https://www.apple.com/jp/shop/product/fhfg4j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mac-neo-a18-pro-indigo-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=VFV6RG10eUMvaGwrUDMrSzU2QS8xZTZmdldtQTZla096VGlTcHp4bXJNRDhnQUluTWJMZ2VwalpRSFRFOWUxSEl3b0s2NGZJaTNFMHFCa1lhUnljaE92MHhUK1hWTUpnN0poZDNVWCtHMXF4NVVsckRFNVFNSVZpVms5Mzdaamo&traceId=1",
-   "category": "mac",
-   "category_name": "Mac",
-   "shipping": "24時間以内",
-   "model": "macbookneo",
-   "year": "2026",
-   "capacity": "512gb",
-   "screen": "13inch",
-   "color": "indigo",
-   "memory": "8gb",
-   "since": "2026-07-30"
   },
   {
    "part_number": "FHFJ4J/A",
