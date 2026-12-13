@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T20:12:26+09:00",
- "count": 235,
+ "generated_at": "2026-12-13T21:12:27+09:00",
+ "count": 233,
  "items": [
   {
    "part_number": "FN893J/A",
@@ -3420,23 +3420,6 @@
    "since": "2026-09-08"
   },
   {
-   "part_number": "G15T3J/A",
-   "title": "13インチMacBook Air [整備済製品] 8コアCPUと10コアGPUを搭載したApple M2チップ - スペースグレイ",
-   "price": 224800,
-   "url": "https://www.apple.com/jp/shop/product/g15t3j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-macbook-air-m2-spacegray-202208?wid=800&hei=800&fmt=webp&qlt=90&.v=QkJpMElmU3Z2QTUxaWlZMkpyNUtsdExjdkZSUEY0WnZQQUR3bllVRXRvWU8vOEtqTFBxL0lBWmZtMnNNUnJCeS9tQ1R3QVM4dy9OT09SMVd0aVZzemFNU3lWazZXTWJaaitZREE4Rlh1T1drandQVDhDSVorVFpFRVpLSFg1RHk&traceId=1",
-   "category": "mac",
-   "category_name": "Mac",
-   "shipping": "24時間以内",
-   "model": "macbookair",
-   "year": "2022",
-   "capacity": "1tb",
-   "screen": "13inch",
-   "color": "space_gray",
-   "memory": "16gb",
-   "since": "2026-12-08"
-  },
-  {
    "part_number": "G15Z3J/A",
    "title": "13インチMacBook Air [整備済製品] 8コアCPUと10コアGPUを搭載したApple M2チップ - スターライト",
    "price": 224800,
@@ -3452,23 +3435,6 @@
    "color": "starlight",
    "memory": "16gb",
    "since": "2026-12-08"
-  },
-  {
-   "part_number": "G1613J/A",
-   "title": "13インチMacBook Air [整備済製品] 8コアCPUと10コアGPUを搭載したApple M2チップ -ミッドナイト",
-   "price": 224800,
-   "url": "https://www.apple.com/jp/shop/product/g1613j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-macbook-air-m2-midnight-202208?wid=800&hei=800&fmt=webp&qlt=90&.v=QkJpMElmU3Z2QTUxaWlZMkpyNUtscEh6aWY2ZWN0VmhIWTdsdGVnU0taT1Fjc0V1V21tRVp1R1h4R1VLQXRodXAxU0NpNTVPeXI2MU5LQkN5QkNQbE84Wk02UHh2VWFhMldnSE5KcVF2TkF2Rm5wai9Qanc1ek43aEI2b05NUGM&traceId=1",
-   "category": "mac",
-   "category_name": "Mac",
-   "shipping": "24時間以内",
-   "model": "macbookair",
-   "year": "2022",
-   "capacity": "1tb",
-   "screen": "13inch",
-   "color": "midnight",
-   "memory": "16gb",
-   "since": "2026-09-22"
   },
   {
    "part_number": "G1E20J/A",
