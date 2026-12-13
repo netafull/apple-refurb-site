@@ -4269,24 +4269,6 @@
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
  },
- "FN873J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-13",
-  "title": "Apple TV 4K 64GB（第3世代）Wi-Fiモデル [整備済製品]",
-  "category": "appletv",
-  "price": 29800,
-  "price_history": [
-   [
-    "2026-07-30",
-    29800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-12-11",
-  "restocked_at_at": "2026-12-11T11:12:22+09:00"
- },
  "FN893J/A": {
   "first_seen": "2026-07-30",
   "last_seen": "2026-12-13",
@@ -4320,6 +4302,24 @@
   "sold_out_at": null,
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
+ },
+ "FN873J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-13",
+  "title": "Apple TV 4K 64GB（第3世代）Wi-Fiモデル [整備済製品]",
+  "category": "appletv",
+  "price": 29800,
+  "price_history": [
+   [
+    "2026-07-30",
+    29800
+   ]
+  ],
+  "sold_out_at": "2026-12-13",
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-11",
+  "restocked_at_at": "2026-12-11T11:12:22+09:00"
  },
  "FHFJ4J/A": {
   "first_seen": "2026-07-30",
