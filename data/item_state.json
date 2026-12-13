@@ -663,28 +663,6 @@
   "sold_out_at": null,
   "baseline": null
  },
- "FD2T4J/A": {
-  "first_seen": "2026-08-19",
-  "first_seen_at": "2026-08-19T12:58:37+09:00",
-  "last_seen": "2026-12-14",
-  "title": "24インチiMac [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet - ブルー",
-  "category": "mac",
-  "price": 292800,
-  "price_history": [
-   [
-    "2026-08-19",
-    306800
-   ],
-   [
-    "2026-12-01",
-    292800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null,
-  "restocked_at": "2026-12-01",
-  "restocked_at_at": "2026-12-01T15:12:22+09:00"
- },
  "FD2U4J/A": {
   "first_seen": "2026-10-28",
   "first_seen_at": "2026-10-28T14:12:21+09:00",
@@ -4210,6 +4188,28 @@
   "sold_out_at": null,
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
+ },
+ "FD2T4J/A": {
+  "first_seen": "2026-08-19",
+  "first_seen_at": "2026-08-19T12:58:37+09:00",
+  "last_seen": "2026-12-14",
+  "title": "24インチiMac [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet - ブルー",
+  "category": "mac",
+  "price": 292800,
+  "price_history": [
+   [
+    "2026-08-19",
+    306800
+   ],
+   [
+    "2026-12-01",
+    292800
+   ]
+  ],
+  "sold_out_at": "2026-12-14",
+  "baseline": null,
+  "restocked_at": "2026-12-01",
+  "restocked_at_at": "2026-12-01T15:12:22+09:00"
  },
  "FNXD3J/A": {
   "first_seen": "2026-11-24",
