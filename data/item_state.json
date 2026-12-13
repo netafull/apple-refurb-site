@@ -59,28 +59,6 @@
   "restocked_at": "2026-12-11",
   "restocked_at_at": "2026-12-11T22:12:29+09:00"
  },
- "FWUH3J/A": {
-  "first_seen": "2026-08-19",
-  "first_seen_at": "2026-08-19T12:58:37+09:00",
-  "last_seen": "2026-12-13",
-  "title": "24インチiMac [整備済製品] 8コアCPUと8コアGPUを搭載したApple M4チップ - パープル",
-  "category": "mac",
-  "price": 197800,
-  "price_history": [
-   [
-    "2026-08-19",
-    210800
-   ],
-   [
-    "2026-12-01",
-    197800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null,
-  "restocked_at": "2026-12-11",
-  "restocked_at_at": "2026-12-11T22:12:29+09:00"
- },
  "FWUJ3J/A": {
   "first_seen": "2026-12-11",
   "first_seen_at": "2026-12-11T22:12:29+09:00",
@@ -4302,6 +4280,28 @@
   "sold_out_at": null,
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
+ },
+ "FWUH3J/A": {
+  "first_seen": "2026-08-19",
+  "first_seen_at": "2026-08-19T12:58:37+09:00",
+  "last_seen": "2026-12-13",
+  "title": "24インチiMac [整備済製品] 8コアCPUと8コアGPUを搭載したApple M4チップ - パープル",
+  "category": "mac",
+  "price": 197800,
+  "price_history": [
+   [
+    "2026-08-19",
+    210800
+   ],
+   [
+    "2026-12-01",
+    197800
+   ]
+  ],
+  "sold_out_at": "2026-12-13",
+  "baseline": null,
+  "restocked_at": "2026-12-11",
+  "restocked_at_at": "2026-12-11T22:12:29+09:00"
  },
  "FN873J/A": {
   "first_seen": "2026-07-30",
