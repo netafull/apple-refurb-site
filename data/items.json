@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T18:12:47+09:00",
- "count": 236,
+ "generated_at": "2026-12-13T19:12:25+09:00",
+ "count": 235,
  "items": [
   {
    "part_number": "FN893J/A",
@@ -3469,23 +3469,6 @@
    "color": "midnight",
    "memory": "16gb",
    "since": "2026-09-22"
-  },
-  {
-   "part_number": "G1CW0J/A",
-   "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - スターライト",
-   "price": 222800,
-   "url": "https://www.apple.com/jp/shop/product/g1cw0j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba13-m4-starlight-202503?wid=800&hei=800&fmt=webp&qlt=90&.v=WlpoUU93OHdhdkJvNmxqdWVVY1FIL1lITVpkM2ZCOENYUFlZWGs3bk1CcGVFR3BNVCtOSS9iaVo4aVVFYkF3VnlPWjFvdU5EZVdwUnRCZ2RHSDBFS3ZaQkFTR0NQQmJNbWJSbGwrYUY0MENWZWZKZEpnTUg2bTJtOU9qU1hvcWw&traceId=1",
-   "category": "mac",
-   "category_name": "Mac",
-   "shipping": "24時間以内",
-   "model": "macbookair",
-   "year": "2025",
-   "capacity": "1tb",
-   "screen": "13inch",
-   "color": "starlight",
-   "memory": "16gb",
-   "since": "2026-07-30"
   },
   {
    "part_number": "G1E20J/A",
