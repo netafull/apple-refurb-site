@@ -23393,6 +23393,14 @@
    "price": 134800
   },
   {
+   "part_number": "FWV63J/A",
+   "category": "mac",
+   "title": "24インチiMac [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet - パープル",
+   "kind": "sold_out",
+   "date": "2026-12-14",
+   "price": 231800
+  },
+  {
    "part_number": "G1FGDJ/A",
    "category": "mac",
    "title": "14インチMacBook Pro [整備済製品] 16コアCPUと40コアGPUを搭載したApple M4 Maxチップ - スペースブラック",
@@ -23405,6 +23413,14 @@
    "category": "mac",
    "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト",
    "kind": "restock",
+   "date": "2026-12-14",
+   "price": 236800
+  },
+  {
+   "part_number": "G1L61J/A",
+   "category": "mac",
+   "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト",
+   "kind": "sold_out",
    "date": "2026-12-14",
    "price": 236800
   }

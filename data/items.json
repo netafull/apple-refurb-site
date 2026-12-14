@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-14T14:12:23+09:00",
- "count": 228,
+ "generated_at": "2026-12-14T15:12:26+09:00",
+ "count": 226,
  "items": [
   {
    "part_number": "FN893J/A",
@@ -3165,23 +3165,6 @@
    "since": "2026-07-30"
   },
   {
-   "part_number": "G1L61J/A",
-   "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト",
-   "price": 236800,
-   "url": "https://www.apple.com/jp/shop/product/g1l61j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba13-m5-midnight-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=NkFvZHZ6L2RKYi9tTHovZkJ0VkVXRzRmWUN2dytQNlNRK0RPVlA1N2Y3N05PUGtsSXhYYzQzWGhCbHQ5VVJhS0ZXZzlzM2cwVmJseGdsS3RYT09za2g5TUQzL21jdWI1S2Qzb0NoYWtienArYWpGdS9XeFgvbS9ITnNYOEhYaG4&traceId=1",
-   "category": "mac",
-   "category_name": "Mac",
-   "shipping": "24時間以内",
-   "model": "macbookair",
-   "year": "2026",
-   "capacity": "512gb",
-   "screen": "13inch",
-   "color": "midnight",
-   "memory": "24gb",
-   "since": "2026-08-04"
-  },
-  {
    "part_number": "FWUU3J/A",
    "title": "24インチiMac [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet - シルバー",
    "price": 231800,
@@ -3265,23 +3248,6 @@
    "color": "pink",
    "memory": "16gb",
    "since": "2026-07-30"
-  },
-  {
-   "part_number": "FWV63J/A",
-   "title": "24インチiMac [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet - パープル",
-   "price": 231800,
-   "url": "https://www.apple.com/jp/shop/product/fwv63j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-imac-touch-id-purple-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=bkJMZndVZ3FmczBxSlhwVSsrTHZnVVM3cUlJTGRQM2xLN25jS244d3ZIcUlnUEg4RFNibTl1dHowYmhhdWtZTnZjRDZ3U3RCY3ZWM1JDUm5wVzZQNXF2b2FmbHpNQ3ZWcVhjNkV0OS9nWVhuTzk0Tk5vMEsrVjRKdHJ0bU5oVno&traceId=1",
-   "category": "mac",
-   "category_name": "Mac",
-   "shipping": "24時間以内",
-   "model": "imac",
-   "year": "2024",
-   "capacity": "256gb",
-   "screen": "24inch",
-   "color": "purple",
-   "memory": "16gb",
-   "since": "2026-12-01"
   },
   {
    "part_number": "G1E21J/A",
