@@ -1353,24 +1353,6 @@
   "restocked_at": "2026-12-04",
   "restocked_at_at": "2026-12-04T12:12:19+09:00"
  },
- "FFEL4J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-14",
-  "title": "Studio Display XDR [整備済製品] - 標準ガラス - 傾きと高さを調整できるスタンド",
-  "category": "mac",
-  "price": 465800,
-  "price_history": [
-   [
-    "2026-07-30",
-    465800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-11-24",
-  "restocked_at_at": "2026-11-24T13:12:21+09:00"
- },
  "FGDP4J/A": {
   "first_seen": "2026-07-30",
   "last_seen": "2026-12-14",
@@ -4188,6 +4170,24 @@
   "sold_out_at": null,
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
+ },
+ "FFEL4J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-14",
+  "title": "Studio Display XDR [整備済製品] - 標準ガラス - 傾きと高さを調整できるスタンド",
+  "category": "mac",
+  "price": 465800,
+  "price_history": [
+   [
+    "2026-07-30",
+    465800
+   ]
+  ],
+  "sold_out_at": "2026-12-14",
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-11-24",
+  "restocked_at_at": "2026-11-24T13:12:21+09:00"
  },
  "FD2T4J/A": {
   "first_seen": "2026-08-19",
