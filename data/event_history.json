@@ -23399,6 +23399,14 @@
    "kind": "sold_out",
    "date": "2026-12-14",
    "price": 1133800
+  },
+  {
+   "part_number": "G1L61J/A",
+   "category": "mac",
+   "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト",
+   "kind": "restock",
+   "date": "2026-12-14",
+   "price": 236800
   }
  ]
 }

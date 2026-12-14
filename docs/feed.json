@@ -3,6 +3,18 @@
   "site": "apple",
   "site_name": "林檎ポチ",
   "site_url": "https://apple.netaful.jp/",
-  "generated": "2026-12-14T13:12:28+09:00",
-  "items": []
+  "generated": "2026-12-14T14:12:23+09:00",
+  "items": [
+    {
+      "id": "apple:G1L61J/A",
+      "title": "13インチMacBook Air 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト",
+      "url": "https://apple.netaful.jp/mac/",
+      "date": "2026-12-14",
+      "note": "¥236,800",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba13-m5-midnight-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=NkFvZHZ6L2RKYi9tTHovZkJ0VkVXRzRmWUN2dytQNlNRK0RPVlA1N2Y3N05PUGtsSXhYYzQzWGhCbHQ5VVJhS0ZXZzlzM2cwVmJseGdsS3RYT09za2g5TUQzL21jdWI1S2Qzb0NoYWtienArYWpGdS9XeFgvbS9ITnNYOEhYaG4&traceId=1",
+      "source": "apple",
+      "source_name": "林檎ポチ",
+      "icon": null
+    }
+  ]
 }
