@@ -3343,6 +3343,28 @@
   "restocked_at": "2026-11-28",
   "restocked_at_at": "2026-11-28T08:12:21+09:00"
  },
+ "FTMQ3J/A": {
+  "first_seen": "2026-08-21",
+  "first_seen_at": "2026-08-21T14:46:20+09:00",
+  "last_seen": "2026-12-14",
+  "title": "iPhone 15 256GB - イエロー（SIMフリー）[整備済製品]",
+  "category": "iphone",
+  "price": 112800,
+  "price_history": [
+   [
+    "2026-08-21",
+    104800
+   ],
+   [
+    "2026-09-11",
+    112800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-14",
+  "restocked_at_at": "2026-12-14T18:12:20+09:00"
+ },
  "FTU73J/A": {
   "first_seen": "2026-07-30",
   "last_seen": "2026-12-14",
@@ -3396,6 +3418,24 @@
   "first_seen_at": "2026-07-30T12:00:00+09:00",
   "restocked_at": "2026-11-18",
   "restocked_at_at": "2026-11-18T04:12:20+09:00"
+ },
+ "FU6R3J/A": {
+  "first_seen": "2026-07-31",
+  "last_seen": "2026-12-14",
+  "title": "iPhone 15 Pro Max 256GB - ナチュラルチタニウム（SIMフリー）[整備済製品]",
+  "category": "iphone",
+  "price": 151800,
+  "price_history": [
+   [
+    "2026-07-31",
+    151800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "first_seen_at": "2026-07-31T12:00:00+09:00",
+  "restocked_at": "2026-12-14",
+  "restocked_at_at": "2026-12-14T18:12:20+09:00"
  },
  "FU6T3J/A": {
   "first_seen": "2026-07-31",
@@ -5745,28 +5785,6 @@
   "sold_out_at": "2026-12-08",
   "baseline": null
  },
- "FTMQ3J/A": {
-  "first_seen": "2026-08-21",
-  "first_seen_at": "2026-08-21T14:46:20+09:00",
-  "last_seen": "2026-12-08",
-  "title": "iPhone 15 256GB - イエロー（SIMフリー）[整備済製品]",
-  "category": "iphone",
-  "price": 112800,
-  "price_history": [
-   [
-    "2026-08-21",
-    104800
-   ],
-   [
-    "2026-09-11",
-    112800
-   ]
-  ],
-  "sold_out_at": "2026-12-08",
-  "baseline": null,
-  "restocked_at": "2026-12-08",
-  "restocked_at_at": "2026-12-08T13:12:22+09:00"
- },
  "G15SDJ/A": {
   "first_seen": "2026-12-08",
   "first_seen_at": "2026-12-08T13:12:22+09:00",
@@ -6000,24 +6018,6 @@
   "restocked_at": "2026-12-08",
   "first_seen_at": "2026-07-31T12:00:00+09:00",
   "restocked_at_at": "2026-12-08T13:12:22+09:00"
- },
- "FU6R3J/A": {
-  "first_seen": "2026-07-31",
-  "last_seen": "2026-12-08",
-  "title": "iPhone 15 Pro Max 256GB - ナチュラルチタニウム（SIMフリー）[整備済製品]",
-  "category": "iphone",
-  "price": 151800,
-  "price_history": [
-   [
-    "2026-07-31",
-    151800
-   ]
-  ],
-  "sold_out_at": "2026-12-08",
-  "baseline": null,
-  "first_seen_at": "2026-07-31T12:00:00+09:00",
-  "restocked_at": "2026-12-04",
-  "restocked_at_at": "2026-12-04T22:12:20+09:00"
  },
  "FU9D3J/A": {
   "first_seen": "2026-08-04",
