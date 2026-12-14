@@ -23393,6 +23393,14 @@
    "price": 112800
   },
   {
+   "part_number": "FTMQ3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 256GB - イエロー（SIMフリー）[整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-14",
+   "price": 112800
+  },
+  {
    "part_number": "FTUC3J/A",
    "category": "iphone",
    "title": "iPhone 15 Pro 256GB - ブラックチタニウム（SIMフリー）[整備済製品]",
@@ -23405,6 +23413,14 @@
    "category": "iphone",
    "title": "iPhone 15 Pro Max 256GB - ナチュラルチタニウム（SIMフリー）[整備済製品]",
    "kind": "restock",
+   "date": "2026-12-14",
+   "price": 151800
+  },
+  {
+   "part_number": "FU6R3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 Pro Max 256GB - ナチュラルチタニウム（SIMフリー）[整備済製品]",
+   "kind": "sold_out",
    "date": "2026-12-14",
    "price": 151800
   },
