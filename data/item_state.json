@@ -681,28 +681,6 @@
   "restocked_at": "2026-12-11",
   "restocked_at_at": "2026-12-11T22:12:29+09:00"
  },
- "FD2V4J/A": {
-  "first_seen": "2026-08-19",
-  "first_seen_at": "2026-08-19T12:58:37+09:00",
-  "last_seen": "2026-12-14",
-  "title": "24インチiMac [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet - パープル",
-  "category": "mac",
-  "price": 292800,
-  "price_history": [
-   [
-    "2026-08-19",
-    306800
-   ],
-   [
-    "2026-12-11",
-    292800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null,
-  "restocked_at": "2026-12-11",
-  "restocked_at_at": "2026-12-11T22:12:29+09:00"
- },
  "FD2W4J/A": {
   "first_seen": "2026-09-15",
   "first_seen_at": "2026-09-15T10:12:19+09:00",
@@ -3415,24 +3393,6 @@
   "restocked_at": "2026-12-08",
   "restocked_at_at": "2026-12-08T13:12:22+09:00"
  },
- "FTUC3J/A": {
-  "first_seen": "2026-08-07",
-  "first_seen_at": "2026-08-07T17:37:23+09:00",
-  "last_seen": "2026-12-14",
-  "title": "iPhone 15 Pro 256GB - ブラックチタニウム（SIMフリー）[整備済製品]",
-  "category": "iphone",
-  "price": 134800,
-  "price_history": [
-   [
-    "2026-08-07",
-    134800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null,
-  "restocked_at": "2026-12-08",
-  "restocked_at_at": "2026-12-08T13:12:22+09:00"
- },
  "FU6P3J/A": {
   "first_seen": "2026-08-01",
   "last_seen": "2026-12-14",
@@ -4170,6 +4130,46 @@
   "sold_out_at": null,
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
+ },
+ "FD2V4J/A": {
+  "first_seen": "2026-08-19",
+  "first_seen_at": "2026-08-19T12:58:37+09:00",
+  "last_seen": "2026-12-14",
+  "title": "24インチiMac [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet - パープル",
+  "category": "mac",
+  "price": 292800,
+  "price_history": [
+   [
+    "2026-08-19",
+    306800
+   ],
+   [
+    "2026-12-11",
+    292800
+   ]
+  ],
+  "sold_out_at": "2026-12-14",
+  "baseline": null,
+  "restocked_at": "2026-12-11",
+  "restocked_at_at": "2026-12-11T22:12:29+09:00"
+ },
+ "FTUC3J/A": {
+  "first_seen": "2026-08-07",
+  "first_seen_at": "2026-08-07T17:37:23+09:00",
+  "last_seen": "2026-12-14",
+  "title": "iPhone 15 Pro 256GB - ブラックチタニウム（SIMフリー）[整備済製品]",
+  "category": "iphone",
+  "price": 134800,
+  "price_history": [
+   [
+    "2026-08-07",
+    134800
+   ]
+  ],
+  "sold_out_at": "2026-12-14",
+  "baseline": null,
+  "restocked_at": "2026-12-08",
+  "restocked_at_at": "2026-12-08T13:12:22+09:00"
  },
  "FFEL4J/A": {
   "first_seen": "2026-07-30",

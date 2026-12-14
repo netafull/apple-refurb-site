@@ -23369,12 +23369,28 @@
    "price": 292800
   },
   {
+   "part_number": "FD2V4J/A",
+   "category": "mac",
+   "title": "24インチiMac [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet - パープル",
+   "kind": "sold_out",
+   "date": "2026-12-14",
+   "price": 292800
+  },
+  {
    "part_number": "FFEL4J/A",
    "category": "mac",
    "title": "Studio Display XDR [整備済製品] - 標準ガラス - 傾きと高さを調整できるスタンド",
    "kind": "sold_out",
    "date": "2026-12-14",
    "price": 465800
+  },
+  {
+   "part_number": "FTUC3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 Pro 256GB - ブラックチタニウム（SIMフリー）[整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-14",
+   "price": 134800
   }
  ]
 }
