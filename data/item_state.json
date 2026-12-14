@@ -2143,22 +2143,6 @@
   "sold_out_at": null,
   "baseline": null
  },
- "G1FGDJ/A": {
-  "first_seen": "2026-08-24",
-  "first_seen_at": "2026-08-24T12:15:28+09:00",
-  "last_seen": "2026-12-14",
-  "title": "14インチMacBook Pro [整備済製品] 16コアCPUと40コアGPUを搭載したApple M4 Maxチップ - スペースブラック",
-  "category": "mac",
-  "price": 1133800,
-  "price_history": [
-   [
-    "2026-08-24",
-    1133800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null
- },
  "G1FW2J/A": {
   "first_seen": "2026-07-30",
   "last_seen": "2026-12-14",
@@ -4130,6 +4114,22 @@
   "sold_out_at": null,
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
+ },
+ "G1FGDJ/A": {
+  "first_seen": "2026-08-24",
+  "first_seen_at": "2026-08-24T12:15:28+09:00",
+  "last_seen": "2026-12-14",
+  "title": "14インチMacBook Pro [整備済製品] 16コアCPUと40コアGPUを搭載したApple M4 Maxチップ - スペースブラック",
+  "category": "mac",
+  "price": 1133800,
+  "price_history": [
+   [
+    "2026-08-24",
+    1133800
+   ]
+  ],
+  "sold_out_at": "2026-12-14",
+  "baseline": null
  },
  "FD2V4J/A": {
   "first_seen": "2026-08-19",
