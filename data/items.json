@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T05:12:20+09:00",
- "count": 266,
+ "generated_at": "2026-12-16T06:12:30+09:00",
+ "count": 265,
  "items": [
   {
    "part_number": "FN893J/A",
@@ -3333,23 +3333,6 @@
    "color": "purple",
    "memory": "24gb",
    "since": "2026-08-19"
-  },
-  {
-   "part_number": "G1LS2J/A",
-   "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
-   "price": 331800,
-   "url": "https://www.apple.com/jp/shop/product/g1ls2j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba15-m5-silver-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=RzRDeEhDSzJOVmhSUDI1ZktlVUQ3VWttVlFCOEUrN0xiSDJ5REt1Z3lzK09wQXdCN3lGYWkxbXNwOVQ5K1pwWUR5ZVpDdUpVU08vSGU1ZXgwbmQ5Rms3Y0czSVNtZnZuMFAvNHZmM1RYd1k&traceId=1",
-   "category": "mac",
-   "category_name": "Mac",
-   "shipping": "24時間以内",
-   "model": "macbookair",
-   "year": "2026",
-   "capacity": "1tb",
-   "screen": "15inch",
-   "color": "silver",
-   "memory": "32gb",
-   "since": "2026-09-14"
   },
   {
    "part_number": "G1K24J/A",
