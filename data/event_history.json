@@ -23849,6 +23849,14 @@
    "price": 156800
   },
   {
+   "part_number": "FWUJ3J/A",
+   "category": "mac",
+   "title": "24インチiMac [整備済製品] 8コアCPUと8コアGPUを搭載したApple M4チップ - オレンジ",
+   "kind": "sold_out",
+   "date": "2026-12-15",
+   "price": 197800
+  },
+  {
    "part_number": "FXN63J/A",
    "category": "ipad",
    "title": "iPad mini（A17 Pro）Wi‑Fi 128GB - スペースグレイ [整備済製品]",
@@ -23909,6 +23917,14 @@
    "category": "iphone",
    "title": "iPhone 16 256GB - ブラック（SIMフリー）[整備済製品]",
    "kind": "restock",
+   "date": "2026-12-15",
+   "price": 126800
+  },
+  {
+   "part_number": "FYDW3J/A",
+   "category": "iphone",
+   "title": "iPhone 16 256GB - ブラック（SIMフリー）[整備済製品]",
+   "kind": "sold_out",
    "date": "2026-12-15",
    "price": 126800
   },
