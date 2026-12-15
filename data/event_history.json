@@ -23473,6 +23473,166 @@
    "price": 236800
   },
   {
+   "part_number": "FCG74J/A",
+   "category": "ipad",
+   "title": "11インチiPad Air（M3）Wi-Fi + Cellular 512GB - パープル [整備済製品]",
+   "kind": "arrival",
+   "date": "2026-12-15",
+   "price": 168800
+  },
+  {
+   "part_number": "FCJ14J/A",
+   "category": "ipad",
+   "title": "13インチiPad Air（M3）Wi-Fi + Cellular 128GB - スペースグレイ [整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 157800
+  },
+  {
+   "part_number": "FCJ24J/A",
+   "category": "ipad",
+   "title": "13インチiPad Air（M3）Wi-Fi + Cellular 128GB - ブルー [整備済製品]",
+   "kind": "arrival",
+   "date": "2026-12-15",
+   "price": 157800
+  },
+  {
+   "part_number": "FCJ44J/A",
+   "category": "ipad",
+   "title": "13インチiPad Air（M3）Wi-Fi + Cellular 128GB - パープル [整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 157800
+  },
+  {
+   "part_number": "FCJ54J/A",
+   "category": "ipad",
+   "title": "13インチiPad Air（M3）Wi-Fi + Cellular 256GB - スペースグレイ [整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 170800
+  },
+  {
+   "part_number": "FCJ64J/A",
+   "category": "ipad",
+   "title": "13インチiPad Air（M3）Wi-Fi + Cellular 256GB - ブルー [整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 170800
+  },
+  {
+   "part_number": "FCJ84J/A",
+   "category": "ipad",
+   "title": "13インチiPad Air（M3）Wi-Fi + Cellular 256GB - パープル [整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 170800
+  },
+  {
+   "part_number": "FCNH4J/A",
+   "category": "ipad",
+   "title": "13インチiPad Air（M3）Wi-Fi 128GB - スペースグレイ [整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 135800
+  },
+  {
+   "part_number": "FCNJ4J/A",
+   "category": "ipad",
+   "title": "13インチiPad Air（M3）Wi-Fi 128GB - ブルー [整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 135800
+  },
+  {
+   "part_number": "FCNK4J/A",
+   "category": "ipad",
+   "title": "13インチiPad Air（M3）Wi-Fi 128GB - スターライト [整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 135800
+  },
+  {
+   "part_number": "FCNL4J/A",
+   "category": "ipad",
+   "title": "13インチiPad Air（M3）Wi-Fi 128GB - パープル [整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 135800
+  },
+  {
+   "part_number": "FCNN4J/A",
+   "category": "ipad",
+   "title": "13インチiPad Air（M3）Wi-Fi 256GB - スペースグレイ [整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 148800
+  },
+  {
+   "part_number": "FCNP4J/A",
+   "category": "ipad",
+   "title": "13インチiPad Air（M3）Wi-Fi 256GB - ブルー [整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 148800
+  },
+  {
+   "part_number": "FCNR4J/A",
+   "category": "ipad",
+   "title": "13インチiPad Air（M3）Wi-Fi 256GB - パープル [整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 148800
+  },
+  {
+   "part_number": "FCNT4J/A",
+   "category": "ipad",
+   "title": "13インチiPad Air（M3）Wi-Fi 512GB - スペースグレイ [整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 179800
+  },
+  {
+   "part_number": "FCNW4J/A",
+   "category": "ipad",
+   "title": "13インチiPad Air（M3）Wi-Fi 512GB - ブルー [整備済製品]",
+   "kind": "arrival",
+   "date": "2026-12-15",
+   "price": 179800
+  },
+  {
+   "part_number": "FCNX4J/A",
+   "category": "ipad",
+   "title": "13インチiPad Air（M3）Wi-Fi 512GB - スターライト [整備済製品]",
+   "kind": "arrival",
+   "date": "2026-12-15",
+   "price": 179800
+  },
+  {
+   "part_number": "FCNY4J/A",
+   "category": "ipad",
+   "title": "13インチiPad Air（M3）Wi-Fi 512GB - パープル [整備済製品]",
+   "kind": "arrival",
+   "date": "2026-12-15",
+   "price": 179800
+  },
+  {
+   "part_number": "FD1X4J/A",
+   "category": "iphone",
+   "title": "iPhone 16e 512GB - ブラック（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 123800
+  },
+  {
+   "part_number": "FD7P4J/A",
+   "category": "ipad",
+   "title": "iPad（A16）Wi-Fi + Cellular 512GB - シルバー [整備済製品]",
+   "kind": "arrival",
+   "date": "2026-12-15",
+   "price": 128800
+  },
+  {
    "part_number": "FDEW4J/A",
    "category": "homepod",
    "title": "HomePod（第2世代）[整備済製品] - ミッドナイト",
@@ -23481,12 +23641,292 @@
    "price": 50800
   },
   {
+   "part_number": "FDH74J/A",
+   "category": "mac",
+   "title": "13インチMacBook Air [整備済製品] 10コアCPUと8コアGPUを搭載したApple M5チップ - シルバー",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 189800
+  },
+  {
+   "part_number": "FDHH4J/A",
+   "category": "mac",
+   "title": "13インチMacBook Air [整備済製品] 10コアCPUと8コアGPUを搭載したApple M5チップ - スカイブルー",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 189800
+  },
+  {
+   "part_number": "FDHK4J/A",
+   "category": "mac",
+   "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スカイブルー",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 267800
+  },
+  {
    "part_number": "FGDP4J/A",
    "category": "mac",
    "title": "14インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ - シルバー",
    "kind": "sold_out",
    "date": "2026-12-15",
    "price": 466800
+  },
+  {
+   "part_number": "FNXD3J/A",
+   "category": "ipad",
+   "title": "11インチiPad Pro Wi-Fi 128GB - スペースグレイ（第4世代）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 124800
+  },
+  {
+   "part_number": "FNXE3J/A",
+   "category": "ipad",
+   "title": "11インチiPad Pro Wi-Fi 128GB - シルバー（第4世代）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 124800
+  },
+  {
+   "part_number": "FNXJ3J/A",
+   "category": "ipad",
+   "title": "11インチiPad Pro Wi-Fi 512GB - シルバー（第4世代）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 168800
+  },
+  {
+   "part_number": "FNXX3J/A",
+   "category": "ipad",
+   "title": "12.9インチiPad Pro Wi-Fi 1TB - シルバー（第6世代）[整備済製品]",
+   "kind": "arrival",
+   "date": "2026-12-15",
+   "price": 275800
+  },
+  {
+   "part_number": "FTMJ3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 128GB - ピンク（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 99800
+  },
+  {
+   "part_number": "FTMK3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 128GB - イエロー（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 99800
+  },
+  {
+   "part_number": "FTML3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 128GB - ブルー（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 99800
+  },
+  {
+   "part_number": "FTMM3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 128GB - グリーン（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 99800
+  },
+  {
+   "part_number": "FTMN3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 256GB - ブラック（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 112800
+  },
+  {
+   "part_number": "FTMP3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 256GB - ピンク（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 112800
+  },
+  {
+   "part_number": "FTMQ3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 256GB - イエロー（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 112800
+  },
+  {
+   "part_number": "FTMR3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 256GB - ブルー（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 112800
+  },
+  {
+   "part_number": "FTMT3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 256GB - グリーン（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 112800
+  },
+  {
+   "part_number": "FU0A3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 Plus 128GB - イエロー（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 114800
+  },
+  {
+   "part_number": "FU0D3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 Plus 128GB - ブルー（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 114800
+  },
+  {
+   "part_number": "FU0E3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 Plus 128GB - グリーン（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 114800
+  },
+  {
+   "part_number": "FU0W3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 Plus 512GB - ブルー（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 156800
+  },
+  {
+   "part_number": "FU0X3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 Plus 512GB - グリーン（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 156800
+  },
+  {
+   "part_number": "FXN63J/A",
+   "category": "ipad",
+   "title": "iPad mini（A17 Pro）Wi‑Fi 128GB - スペースグレイ [整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 84800
+  },
+  {
+   "part_number": "FXN83J/A",
+   "category": "ipad",
+   "title": "iPad mini（A17 Pro）Wi‑Fi 128GB - スターライト [整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 84800
+  },
+  {
+   "part_number": "FXNA3J/A",
+   "category": "ipad",
+   "title": "iPad mini（A17 Pro）Wi‑Fi 256GB - スペースグレイ [整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 98800
+  },
+  {
+   "part_number": "FYDQ3J/A",
+   "category": "iphone",
+   "title": "iPhone 16 128GB - ブラック（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 114800
+  },
+  {
+   "part_number": "FYDR3J/A",
+   "category": "iphone",
+   "title": "iPhone 16 128GB - ホワイト（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 114800
+  },
+  {
+   "part_number": "FYDU3J/A",
+   "category": "iphone",
+   "title": "iPhone 16 128GB - ウルトラマリン（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 114800
+  },
+  {
+   "part_number": "FYDV3J/A",
+   "category": "iphone",
+   "title": "iPhone 16 128GB - ティール（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 114800
+  },
+  {
+   "part_number": "FYDW3J/A",
+   "category": "iphone",
+   "title": "iPhone 16 256GB - ブラック（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 126800
+  },
+  {
+   "part_number": "FYDX3J/A",
+   "category": "iphone",
+   "title": "iPhone 16 256GB - ホワイト（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 126800
+  },
+  {
+   "part_number": "FYE03J/A",
+   "category": "iphone",
+   "title": "iPhone 16 256GB - ウルトラマリン（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 126800
+  },
+  {
+   "part_number": "FYE23J/A",
+   "category": "iphone",
+   "title": "iPhone 16 512GB - ブラック（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 156800
+  },
+  {
+   "part_number": "FYE33J/A",
+   "category": "iphone",
+   "title": "iPhone 16 512GB - ホワイト（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 156800
+  },
+  {
+   "part_number": "FYE53J/A",
+   "category": "iphone",
+   "title": "iPhone 16 512GB - ウルトラマリン（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 156800
+  },
+  {
+   "part_number": "FYGY3J/A",
+   "category": "ipad",
+   "title": "iPad mini（A17 Pro）Wi‑Fi 512GB - スペースグレイ [整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-15",
+   "price": 128800
   },
   {
    "part_number": "G1LY3J/A",
