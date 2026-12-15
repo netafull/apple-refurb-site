@@ -24065,12 +24065,60 @@
    "price": 408800
   },
   {
+   "part_number": "FDV94J/A",
+   "category": "mac",
+   "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
+   "kind": "restock",
+   "date": "2026-12-16",
+   "price": 223800
+  },
+  {
+   "part_number": "FDVD4J/A",
+   "category": "mac",
+   "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト",
+   "kind": "restock",
+   "date": "2026-12-16",
+   "price": 223800
+  },
+  {
+   "part_number": "FDVF4J/A",
+   "category": "mac",
+   "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト",
+   "kind": "restock",
+   "date": "2026-12-16",
+   "price": 301800
+  },
+  {
    "part_number": "FF0J4J/A",
    "category": "watch",
    "title": "Apple Watch Ultra 3（GPS + Cellularモデル）- 49mmブラックチタニウムケースとブラックオーシャンバンド [整備済製品]",
    "kind": "sold_out",
    "date": "2026-12-16",
    "price": 106800
+  },
+  {
+   "part_number": "G1LQ0J/A",
+   "category": "mac",
+   "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
+   "kind": "restock",
+   "date": "2026-12-16",
+   "price": 253800
+  },
+  {
+   "part_number": "G1LS2J/A",
+   "category": "mac",
+   "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
+   "kind": "restock",
+   "date": "2026-12-16",
+   "price": 331800
+  },
+  {
+   "part_number": "G1LW0J/A",
+   "category": "mac",
+   "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト",
+   "kind": "restock",
+   "date": "2026-12-16",
+   "price": 253800
   }
  ]
 }
