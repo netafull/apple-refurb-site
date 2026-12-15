@@ -23625,6 +23625,14 @@
    "price": 123800
   },
   {
+   "part_number": "FD1X4J/A",
+   "category": "iphone",
+   "title": "iPhone 16e 512GB - ブラック（SIMフリー）[整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-15",
+   "price": 123800
+  },
+  {
    "part_number": "FD7P4J/A",
    "category": "ipad",
    "title": "iPad（A16）Wi-Fi + Cellular 512GB - シルバー [整備済製品]",
@@ -23649,6 +23657,14 @@
    "price": 189800
   },
   {
+   "part_number": "FDH74J/A",
+   "category": "mac",
+   "title": "13インチMacBook Air [整備済製品] 10コアCPUと8コアGPUを搭載したApple M5チップ - シルバー",
+   "kind": "sold_out",
+   "date": "2026-12-15",
+   "price": 189800
+  },
+  {
    "part_number": "FDHH4J/A",
    "category": "mac",
    "title": "13インチMacBook Air [整備済製品] 10コアCPUと8コアGPUを搭載したApple M5チップ - スカイブルー",
@@ -23657,10 +23673,26 @@
    "price": 189800
   },
   {
+   "part_number": "FDHH4J/A",
+   "category": "mac",
+   "title": "13インチMacBook Air [整備済製品] 10コアCPUと8コアGPUを搭載したApple M5チップ - スカイブルー",
+   "kind": "sold_out",
+   "date": "2026-12-15",
+   "price": 189800
+  },
+  {
    "part_number": "FDHK4J/A",
    "category": "mac",
    "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スカイブルー",
    "kind": "restock",
+   "date": "2026-12-15",
+   "price": 267800
+  },
+  {
+   "part_number": "FDHK4J/A",
+   "category": "mac",
+   "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スカイブルー",
+   "kind": "sold_out",
    "date": "2026-12-15",
    "price": 267800
   },
@@ -23909,6 +23941,14 @@
    "category": "iphone",
    "title": "iPhone 16 512GB - ホワイト（SIMフリー）[整備済製品]",
    "kind": "restock",
+   "date": "2026-12-15",
+   "price": 156800
+  },
+  {
+   "part_number": "FYE33J/A",
+   "category": "iphone",
+   "title": "iPhone 16 512GB - ホワイト（SIMフリー）[整備済製品]",
+   "kind": "sold_out",
    "date": "2026-12-15",
    "price": 156800
   },
