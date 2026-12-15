@@ -1467,10 +1467,10 @@
    "appletv": 1,
    "homepod": 1,
    "ipad": 82,
-   "iphone": 34,
-   "mac": 127,
-   "watch": 26
+   "iphone": 32,
+   "mac": 126,
+   "watch": 25
   },
-  "total": 271
+  "total": 267
  }
 }

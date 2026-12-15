@@ -81,22 +81,6 @@
   "restocked_at": "2026-12-11",
   "restocked_at_at": "2026-12-11T22:12:29+09:00"
  },
- "G15Z3J/A": {
-  "first_seen": "2026-12-08",
-  "first_seen_at": "2026-12-08T13:12:22+09:00",
-  "last_seen": "2026-12-15",
-  "title": "13インチMacBook Air [整備済製品] 8コアCPUと10コアGPUを搭載したApple M2チップ - スターライト",
-  "category": "mac",
-  "price": 224800,
-  "price_history": [
-   [
-    "2026-12-08",
-    224800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null
- },
  "G1E21J/A": {
   "first_seen": "2026-08-19",
   "first_seen_at": "2026-08-19T12:58:37+09:00",
@@ -4133,24 +4117,6 @@
   "restocked_at": "2026-12-15",
   "restocked_at_at": "2026-12-15T13:12:28+09:00"
  },
- "FYE03J/A": {
-  "first_seen": "2026-10-09",
-  "first_seen_at": "2026-10-09T18:42:40+09:00",
-  "last_seen": "2026-12-15",
-  "title": "iPhone 16 256GB - ウルトラマリン（SIMフリー）[整備済製品]",
-  "category": "iphone",
-  "price": 126800,
-  "price_history": [
-   [
-    "2026-10-09",
-    126800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null,
-  "restocked_at": "2026-12-15",
-  "restocked_at_at": "2026-12-15T13:12:28+09:00"
- },
  "FU6P3J/A": {
   "first_seen": "2026-08-01",
   "last_seen": "2026-12-15",
@@ -4254,24 +4220,6 @@
   "first_seen_at": "2026-10-09T18:42:40+09:00",
   "last_seen": "2026-12-15",
   "title": "iPhone 16 512GB - ブラック（SIMフリー）[整備済製品]",
-  "category": "iphone",
-  "price": 156800,
-  "price_history": [
-   [
-    "2026-10-09",
-    156800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null,
-  "restocked_at": "2026-12-15",
-  "restocked_at_at": "2026-12-15T13:12:28+09:00"
- },
- "FYE53J/A": {
-  "first_seen": "2026-10-09",
-  "first_seen_at": "2026-10-09T18:42:40+09:00",
-  "last_seen": "2026-12-15",
-  "title": "iPhone 16 512GB - ウルトラマリン（SIMフリー）[整備済製品]",
   "category": "iphone",
   "price": 156800,
   "price_history": [
@@ -4602,24 +4550,6 @@
    [
     "2026-08-21",
     41800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null,
-  "restocked_at": "2026-12-11",
-  "restocked_at_at": "2026-12-11T12:12:22+09:00"
- },
- "FEPH4J/A": {
-  "first_seen": "2026-08-21",
-  "first_seen_at": "2026-08-21T15:02:06+09:00",
-  "last_seen": "2026-12-15",
-  "title": "Apple Watch SE 3（GPS + Cellularモデル）- 44mmミッドナイトアルミニウムケースとS/Mミッドナイトスポーツバンド [整備済製品]",
-  "category": "watch",
-  "price": 46800,
-  "price_history": [
-   [
-    "2026-08-21",
-    46800
    ]
   ],
   "sold_out_at": null,
@@ -4968,6 +4898,76 @@
   "sold_out_at": null,
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
+ },
+ "G15Z3J/A": {
+  "first_seen": "2026-12-08",
+  "first_seen_at": "2026-12-08T13:12:22+09:00",
+  "last_seen": "2026-12-15",
+  "title": "13インチMacBook Air [整備済製品] 8コアCPUと10コアGPUを搭載したApple M2チップ - スターライト",
+  "category": "mac",
+  "price": 224800,
+  "price_history": [
+   [
+    "2026-12-08",
+    224800
+   ]
+  ],
+  "sold_out_at": "2026-12-15",
+  "baseline": null
+ },
+ "FYE03J/A": {
+  "first_seen": "2026-10-09",
+  "first_seen_at": "2026-10-09T18:42:40+09:00",
+  "last_seen": "2026-12-15",
+  "title": "iPhone 16 256GB - ウルトラマリン（SIMフリー）[整備済製品]",
+  "category": "iphone",
+  "price": 126800,
+  "price_history": [
+   [
+    "2026-10-09",
+    126800
+   ]
+  ],
+  "sold_out_at": "2026-12-15",
+  "baseline": null,
+  "restocked_at": "2026-12-15",
+  "restocked_at_at": "2026-12-15T13:12:28+09:00"
+ },
+ "FYE53J/A": {
+  "first_seen": "2026-10-09",
+  "first_seen_at": "2026-10-09T18:42:40+09:00",
+  "last_seen": "2026-12-15",
+  "title": "iPhone 16 512GB - ウルトラマリン（SIMフリー）[整備済製品]",
+  "category": "iphone",
+  "price": 156800,
+  "price_history": [
+   [
+    "2026-10-09",
+    156800
+   ]
+  ],
+  "sold_out_at": "2026-12-15",
+  "baseline": null,
+  "restocked_at": "2026-12-15",
+  "restocked_at_at": "2026-12-15T13:12:28+09:00"
+ },
+ "FEPH4J/A": {
+  "first_seen": "2026-08-21",
+  "first_seen_at": "2026-08-21T15:02:06+09:00",
+  "last_seen": "2026-12-15",
+  "title": "Apple Watch SE 3（GPS + Cellularモデル）- 44mmミッドナイトアルミニウムケースとS/Mミッドナイトスポーツバンド [整備済製品]",
+  "category": "watch",
+  "price": 46800,
+  "price_history": [
+   [
+    "2026-08-21",
+    46800
+   ]
+  ],
+  "sold_out_at": "2026-12-15",
+  "baseline": null,
+  "restocked_at": "2026-12-11",
+  "restocked_at_at": "2026-12-11T12:12:22+09:00"
  },
  "FWUJ3J/A": {
   "first_seen": "2026-12-11",
