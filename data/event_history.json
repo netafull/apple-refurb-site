@@ -24297,6 +24297,14 @@
    "price": 267800
   },
   {
+   "part_number": "G1L02J/A",
+   "category": "mac",
+   "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
+   "kind": "sold_out",
+   "date": "2026-12-16",
+   "price": 267800
+  },
+  {
    "part_number": "G1L31J/A",
    "category": "mac",
    "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト",
@@ -24337,10 +24345,26 @@
    "price": 297800
   },
   {
+   "part_number": "G1L82J/A",
+   "category": "mac",
+   "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト",
+   "kind": "sold_out",
+   "date": "2026-12-16",
+   "price": 297800
+  },
+  {
    "part_number": "G1L90J/A",
    "category": "mac",
    "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スカイブルー",
    "kind": "restock",
+   "date": "2026-12-16",
+   "price": 204800
+  },
+  {
+   "part_number": "G1L90J/A",
+   "category": "mac",
+   "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スカイブルー",
+   "kind": "sold_out",
    "date": "2026-12-16",
    "price": 204800
   },
