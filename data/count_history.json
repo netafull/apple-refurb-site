@@ -1477,11 +1477,11 @@
   "categories": {
    "appletv": 1,
    "homepod": 1,
-   "ipad": 80,
+   "ipad": 79,
    "iphone": 31,
    "mac": 126,
    "watch": 24
   },
-  "total": 263
+  "total": 262
  }
 }
