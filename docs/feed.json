@@ -3,19 +3,8 @@
   "site": "apple",
   "site_name": "林檎ポチ",
   "site_url": "https://apple.netaful.jp/",
-  "generated": "2026-12-16T12:12:20+09:00",
+  "generated": "2026-12-16T13:12:21+09:00",
   "items": [
-    {
-      "id": "apple:FDV94J/A",
-      "title": "15インチMacBook Air 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
-      "url": "https://apple.netaful.jp/mac/",
-      "date": "2026-12-16",
-      "note": "¥223,800",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba15-m5-silver-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=RzRDeEhDSzJOVmhSUDI1ZktlVUQ3VWttVlFCOEUrN0xiSDJ5REt1Z3lzK09wQXdCN3lGYWkxbXNwOVQ5K1pwWUR5ZVpDdUpVU08vSGU1ZXgwbmQ5Rms3Y0czSVNtZnZuMFAvNHZmM1RYd1k&traceId=1",
-      "source": "apple",
-      "source_name": "林檎ポチ",
-      "icon": null
-    },
     {
       "id": "apple:FDVD4J/A",
       "title": "15インチMacBook Air 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト",
@@ -221,6 +210,17 @@
       "date": "2026-12-15",
       "note": "¥148,800",
       "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-ipad-air-2nd-gen-wifi-purple-202509?wid=800&hei=800&fmt=webp&qlt=90&.v=ejFkbU9MZ3c3VG10WjJvMnd0Uit3dDdNVWJ6aEt3Z1M2TENqZmt0dEdUR21ram1tOFFoTWZoMHVjTE5qRW1zN3A3Q01DRnpZMXduYWRldHJ4dm1acksyL0ZSTzZrMWlpUU5CQlpuNHNUZzhldnRERERzWnJUTWJvdTcyMWRUNk0&traceId=1",
+      "source": "apple",
+      "source_name": "林檎ポチ",
+      "icon": null
+    },
+    {
+      "id": "apple:FCNH4J/A",
+      "title": "13インチiPad Air（M3）Wi-Fi 128GB - スペースグレイ",
+      "url": "https://apple.netaful.jp/ipad/",
+      "date": "2026-12-15",
+      "note": "¥135,800",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-ipad-air-2nd-gen-wifi-spacegray-202509?wid=800&hei=800&fmt=webp&qlt=90&.v=ejFkbU9MZ3c3VG10WjJvMnd0Uit3b0pJYjdHWnp3SEVyejBPNjljS0p1VVBvRDJ0NGwzQzB3b2hxRnZhMjdVbGpxUU1BZThoV290WnJLZlUvZm1hV0E4bm1RcmlWRWp2eDN1WHNkSjNmUlpLS3V6TDJaRUsxVG1OcG9wZ0Jjd1A&traceId=1",
       "source": "apple",
       "source_name": "林檎ポチ",
       "icon": null

@@ -24073,6 +24073,14 @@
    "price": 223800
   },
   {
+   "part_number": "FDV94J/A",
+   "category": "mac",
+   "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
+   "kind": "sold_out",
+   "date": "2026-12-16",
+   "price": 223800
+  },
+  {
    "part_number": "FDVD4J/A",
    "category": "mac",
    "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト",
@@ -24119,6 +24127,14 @@
    "kind": "sold_out",
    "date": "2026-12-16",
    "price": 98800
+  },
+  {
+   "part_number": "G1L54J/A",
+   "category": "mac",
+   "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト",
+   "kind": "sold_out",
+   "date": "2026-12-16",
+   "price": 527800
   },
   {
    "part_number": "G1LQ0J/A",
