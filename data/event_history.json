@@ -24129,6 +24129,14 @@
    "price": 267800
   },
   {
+   "part_number": "FDHG4J/A",
+   "category": "mac",
+   "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト",
+   "kind": "sold_out",
+   "date": "2026-12-16",
+   "price": 267800
+  },
+  {
    "part_number": "FDHH4J/A",
    "category": "mac",
    "title": "13インチMacBook Air [整備済製品] 10コアCPUと8コアGPUを搭載したApple M5チップ - スカイブルー",
@@ -24141,6 +24149,14 @@
    "category": "mac",
    "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スカイブルー",
    "kind": "restock",
+   "date": "2026-12-16",
+   "price": 236800
+  },
+  {
+   "part_number": "FDHJ4J/A",
+   "category": "mac",
+   "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スカイブルー",
+   "kind": "sold_out",
    "date": "2026-12-16",
    "price": 236800
   },
@@ -24241,6 +24257,14 @@
    "price": 301800
   },
   {
+   "part_number": "FDVN4J/A",
+   "category": "mac",
+   "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト",
+   "kind": "sold_out",
+   "date": "2026-12-16",
+   "price": 301800
+  },
+  {
    "part_number": "FDVQ4J/A",
    "category": "mac",
    "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スカイブルー",
@@ -24287,6 +24311,14 @@
    "kind": "sold_out",
    "date": "2026-12-16",
    "price": 168800
+  },
+  {
+   "part_number": "FTMN3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 256GB - ブラック（SIMフリー）[整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-16",
+   "price": 112800
   },
   {
    "part_number": "FTUC3J/A",
@@ -24429,6 +24461,14 @@
    "category": "mac",
    "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
    "kind": "restock",
+   "date": "2026-12-16",
+   "price": 284800
+  },
+  {
+   "part_number": "G1LQ1J/A",
+   "category": "mac",
+   "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
+   "kind": "sold_out",
    "date": "2026-12-16",
    "price": 284800
   },
