@@ -3,7 +3,7 @@
   "site": "apple",
   "site_name": "林檎ポチ",
   "site_url": "https://apple.netaful.jp/",
-  "generated": "2026-12-16T23:12:31+09:00",
+  "generated": "2026-12-17T00:12:23+09:00",
   "items": [
     {
       "id": "apple:G1MY4J/A",
@@ -12,17 +12,6 @@
       "date": "2026-12-16",
       "note": "¥805,800",
       "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp16-m5-silver-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=TGFvMzVxTG1qaGZ0MGErRmlGQ3ZpVWttVlFCOEUrN0xiSDJ5REt1Z3lzK09wQXdCN3lGYWkxbXNwOVQ5K1pwWUR5ZVpDdUpVU08vSGU1ZXgwbmQ5Rm04eUdUdmRjVUdsdUVmZzJlSDc2WVk&traceId=1",
-      "source": "apple",
-      "source_name": "林檎ポチ",
-      "icon": null
-    },
-    {
-      "id": "apple:G1N00J/A",
-      "title": "16インチMacBook Pro 18コアCPUと20コアGPUを搭載したApple M5 Proチップ、Nano-textureディスプレイ - スペースブラック",
-      "url": "https://apple.netaful.jp/mac/",
-      "date": "2026-12-16",
-      "note": "¥556,800",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp16-m5-spaceblack-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=TGFvMzVxTG1qaGZ0MGErRmlGQ3ZpYnNSbmd1eG5SQ2hJT2p2dGxDNGJlNXc3cktFeUtxVnN6Nmh5SDVyeU96Nm5ZdDMremx3N21EQS9OQlBTRXgxeUFKSGpwS2IzbW9GRnhuTmJPeUJKa0xXcXVqdkEwa1dyZWtYOGQzeVl6SUs&traceId=1",
       "source": "apple",
       "source_name": "林檎ポチ",
       "icon": null
@@ -50,34 +39,12 @@
       "icon": null
     },
     {
-      "id": "apple:G1LZ0J/A",
-      "title": "15インチMacBook Air 10コアCPUと10コアGPUを搭載したApple M5チップ - スカイブルー",
-      "url": "https://apple.netaful.jp/mac/",
-      "date": "2026-12-16",
-      "note": "¥253,800",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba15-m5-blue-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=RzRDeEhDSzJOVmhSUDI1ZktlVUQ3U2FSOUVwai9sMDN6YXBVTWUwd1VJWUdyNGVHQk1LRGMzc2hlRVpsWWhBTWk5SGhrZjlNVDEvQUJHaFZKbmlDaXlwdW0rTThNNHZVMGhTd2pTVXk3K1U&traceId=1",
-      "source": "apple",
-      "source_name": "林檎ポチ",
-      "icon": null
-    },
-    {
       "id": "apple:FDH84J/A",
       "title": "13インチMacBook Air 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
       "url": "https://apple.netaful.jp/mac/",
       "date": "2026-12-16",
       "note": "¥236,800",
       "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba13-m5-silver-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=NkFvZHZ6L2RKYi9tTHovZkJ0VkVXRWttVlFCOEUrN0xiSDJ5REt1Z3lzK09wQXdCN3lGYWkxbXNwOVQ5K1pwWUR5ZVpDdUpVU08vSGU1ZXgwbmQ5Rm5vRmR5N1k0RWNXeWI2UUNjbHVoRHc&traceId=1",
-      "source": "apple",
-      "source_name": "林檎ポチ",
-      "icon": null
-    },
-    {
-      "id": "apple:G1L31J/A",
-      "title": "13インチMacBook Air 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト",
-      "url": "https://apple.netaful.jp/mac/",
-      "date": "2026-12-16",
-      "note": "¥236,800",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba13-m5-starlight-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=NkFvZHZ6L2RKYi9tTHovZkJ0VkVXQkdDVVZSQmZhUmNkQnlYZ0RMQUJGQmVFR3BNVCtOSS9iaVo4aVVFYkF3VnlPWjFvdU5EZVdwUnRCZ2RHSDBFS2hxVzNLdGZhT0xYTkVqMGJ2Q2V0cmlIaWV5SG1KWWRSb1RMSkNqUDJYZHY&traceId=1",
       "source": "apple",
       "source_name": "林檎ポチ",
       "icon": null
@@ -221,6 +188,39 @@
       "date": "2026-12-15",
       "note": "¥170,800",
       "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-ipad-air-2nd-gen-cell-blue-202509?wid=800&hei=800&fmt=webp&qlt=90&.v=ejFkbU9MZ3c3VG10WjJvMnd0Uit3azkrMWxoOVJOZTR2YmxRYWdheU1XbCtKZVlMeDB0R05ZNm4rSm0zN044SlZEbzNiWnNBK2NFaHpzYXZPR3JUT3VKZVh6REdCb3NhUkU0K1Z6WFRtbCtBR3RwNnFwT29nb1hMZ1oxRUFpOUE&traceId=1",
+      "source": "apple",
+      "source_name": "林檎ポチ",
+      "icon": null
+    },
+    {
+      "id": "apple:FCJ84J/A",
+      "title": "13インチiPad Air（M3）Wi-Fi + Cellular 256GB - パープル",
+      "url": "https://apple.netaful.jp/ipad/",
+      "date": "2026-12-15",
+      "note": "¥170,800",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-ipad-air-2nd-gen-cell-purple-202509?wid=800&hei=800&fmt=webp&qlt=90&.v=ejFkbU9MZ3c3VG10WjJvMnd0Uit3bHVSQXdHcEkvMVJjaG9QcE9DNjdqT21ram1tOFFoTWZoMHVjTE5qRW1zN3A3Q01DRnpZMXduYWRldHJ4dm1acksyL0ZSTzZrMWlpUU5CQlpuNHNUZyt3b3QvM092eWpmd1NMekhvdjBnOFE&traceId=1",
+      "source": "apple",
+      "source_name": "林檎ポチ",
+      "icon": null
+    },
+    {
+      "id": "apple:FCG74J/A",
+      "title": "11インチiPad Air（M3）Wi-Fi + Cellular 512GB - パープル",
+      "url": "https://apple.netaful.jp/ipad/",
+      "date": "2026-12-15",
+      "note": "¥168,800",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-ipad-air-7th-gen-cell-purple-202509?wid=800&hei=800&fmt=webp&qlt=90&.v=ejFkbU9MZ3c3VG10WjJvMnd0Uit3bDIxL0thZzg2UVRVUHp5QW5FYnF4S21ram1tOFFoTWZoMHVjTE5qRW1zN3A3Q01DRnpZMXduYWRldHJ4dm1acksyL0ZSTzZrMWlpUU5CQlpuNHNUZy9RcFZxUUp3bERVb0pPZ3NKZWhZTnk&traceId=1",
+      "source": "apple",
+      "source_name": "林檎ポチ",
+      "icon": null
+    },
+    {
+      "id": "apple:FCJ14J/A",
+      "title": "13インチiPad Air（M3）Wi-Fi + Cellular 128GB - スペースグレイ",
+      "url": "https://apple.netaful.jp/ipad/",
+      "date": "2026-12-15",
+      "note": "¥157,800",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-ipad-air-2nd-gen-cell-spacegray-202509?wid=800&hei=800&fmt=webp&qlt=90&.v=ejFkbU9MZ3c3VG10WjJvMnd0Uit3cGNLSmhFT29hM3dUenNuVVdEZmVHa1BvRDJ0NGwzQzB3b2hxRnZhMjdVbGpxUU1BZThoV290WnJLZlUvZm1hV0E4bm1RcmlWRWp2eDN1WHNkSjNmUlpZNXJaYWwwQndUSEprUk1YQmJQTGg&traceId=1",
       "source": "apple",
       "source_name": "林檎ポチ",
       "icon": null
