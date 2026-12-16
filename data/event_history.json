@@ -24345,10 +24345,26 @@
    "price": 98800
   },
   {
+   "part_number": "G1K57J/A",
+   "category": "mac",
+   "title": "24インチiMac [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet、Nano-textureガラス - ブルー",
+   "kind": "sold_out",
+   "date": "2026-12-16",
+   "price": 322800
+  },
+  {
    "part_number": "G1L01J/A",
    "category": "mac",
    "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
    "kind": "restock",
+   "date": "2026-12-16",
+   "price": 236800
+  },
+  {
+   "part_number": "G1L01J/A",
+   "category": "mac",
+   "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
+   "kind": "sold_out",
    "date": "2026-12-16",
    "price": 236800
   },
@@ -24381,6 +24397,14 @@
    "category": "mac",
    "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト",
    "kind": "arrival",
+   "date": "2026-12-16",
+   "price": 267800
+  },
+  {
+   "part_number": "G1L32J/A",
+   "category": "mac",
+   "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト",
+   "kind": "sold_out",
    "date": "2026-12-16",
    "price": 267800
   },
