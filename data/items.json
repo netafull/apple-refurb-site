@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T22:12:29+09:00",
- "count": 266,
+ "generated_at": "2026-12-16T23:12:31+09:00",
+ "count": 265,
  "items": [
   {
    "part_number": "FDEY4J/A",
@@ -1480,23 +1480,6 @@
    "color": "blue",
    "memory": "",
    "since": "2026-07-31"
-  },
-  {
-   "part_number": "FU0X3J/A",
-   "title": "iPhone 15 Plus 512GB - グリーン（SIMフリー）[整備済製品]",
-   "price": 156800,
-   "url": "https://www.apple.com/jp/shop/product/fu0x3j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-iphone-15-plus-green-202412?wid=800&hei=800&fmt=webp&qlt=90&.v=dkRYUzNIZktUUlpiYVJibmhmNTFOZFJtZi9BTGZRZVBIUTQ5cEt3dHVyRkI1MGhlSDJaYkU1RXlETU05Q05ZQnZjRDZ3U3RCY3ZWM1JDUm5wVzZQNXZGWXpnbDZpK3hKWFhiME5WWmorZVJ1S1Z4dVRTWldNVTBuYnAweHF2ZEk&traceId=1",
-   "category": "iphone",
-   "category_name": "iPhone",
-   "shipping": "24時間以内",
-   "model": "iphone15plus",
-   "year": "",
-   "capacity": "512gb",
-   "screen": "",
-   "color": "green",
-   "memory": "",
-   "since": "2026-08-17"
   },
   {
    "part_number": "FYE23J/A",
