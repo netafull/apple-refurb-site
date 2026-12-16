@@ -15,11 +15,11 @@
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
  },
- "FDH74J/A": {
+ "FDHA4J/A": {
   "first_seen": "2026-08-04",
   "first_seen_at": "2026-08-04T15:39:19+09:00",
   "last_seen": "2026-12-16",
-  "title": "13インチMacBook Air [整備済製品] 10コアCPUと8コアGPUを搭載したApple M5チップ - シルバー",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと8コアGPUを搭載したApple M5チップ - スターライト",
   "category": "mac",
   "price": 189800,
   "price_history": [
@@ -33,11 +33,11 @@
   "restocked_at": "2026-12-16",
   "restocked_at_at": "2026-12-16T15:12:30+09:00"
  },
- "FDHA4J/A": {
+ "FDH74J/A": {
   "first_seen": "2026-08-04",
   "first_seen_at": "2026-08-04T15:39:19+09:00",
   "last_seen": "2026-12-16",
-  "title": "13インチMacBook Air [整備済製品] 10コアCPUと8コアGPUを搭載したApple M5チップ - スターライト",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと8コアGPUを搭載したApple M5チップ - シルバー",
   "category": "mac",
   "price": 189800,
   "price_history": [
@@ -841,24 +841,6 @@
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
  },
- "FDVE4J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-16",
-  "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト",
-  "category": "mac",
-  "price": 270800,
-  "price_history": [
-   [
-    "2026-07-30",
-    270800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-12-16",
-  "restocked_at_at": "2026-12-16T15:12:30+09:00"
- },
  "FDVK4J/A": {
   "first_seen": "2026-07-30",
   "last_seen": "2026-12-16",
@@ -1109,24 +1091,6 @@
   "first_seen": "2026-07-30",
   "last_seen": "2026-12-16",
   "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト",
-  "category": "mac",
-  "price": 301800,
-  "price_history": [
-   [
-    "2026-07-30",
-    301800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-12-16",
-  "restocked_at_at": "2026-12-16T15:12:30+09:00"
- },
- "FDVU4J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-16",
-  "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スカイブルー",
   "category": "mac",
   "price": 301800,
   "price_history": [
@@ -4491,24 +4455,6 @@
   "restocked_at": "2026-12-08",
   "restocked_at_at": "2026-12-08T13:12:22+09:00"
  },
- "FTUC3J/A": {
-  "first_seen": "2026-08-07",
-  "first_seen_at": "2026-08-07T17:37:23+09:00",
-  "last_seen": "2026-12-16",
-  "title": "iPhone 15 Pro 256GB - ブラックチタニウム（SIMフリー）[整備済製品]",
-  "category": "iphone",
-  "price": 134800,
-  "price_history": [
-   [
-    "2026-08-07",
-    134800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null,
-  "restocked_at": "2026-12-16",
-  "restocked_at_at": "2026-12-16T17:12:27+09:00"
- },
  "FU6P3J/A": {
   "first_seen": "2026-08-01",
   "last_seen": "2026-12-16",
@@ -5252,6 +5198,60 @@
   "sold_out_at": null,
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
+ },
+ "FDVE4J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-16",
+  "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト",
+  "category": "mac",
+  "price": 270800,
+  "price_history": [
+   [
+    "2026-07-30",
+    270800
+   ]
+  ],
+  "sold_out_at": "2026-12-16",
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-16",
+  "restocked_at_at": "2026-12-16T15:12:30+09:00"
+ },
+ "FDVU4J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-16",
+  "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スカイブルー",
+  "category": "mac",
+  "price": 301800,
+  "price_history": [
+   [
+    "2026-07-30",
+    301800
+   ]
+  ],
+  "sold_out_at": "2026-12-16",
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-16",
+  "restocked_at_at": "2026-12-16T15:12:30+09:00"
+ },
+ "FTUC3J/A": {
+  "first_seen": "2026-08-07",
+  "first_seen_at": "2026-08-07T17:37:23+09:00",
+  "last_seen": "2026-12-16",
+  "title": "iPhone 15 Pro 256GB - ブラックチタニウム（SIMフリー）[整備済製品]",
+  "category": "iphone",
+  "price": 134800,
+  "price_history": [
+   [
+    "2026-08-07",
+    134800
+   ]
+  ],
+  "sold_out_at": "2026-12-16",
+  "baseline": null,
+  "restocked_at": "2026-12-16",
+  "restocked_at_at": "2026-12-16T17:12:27+09:00"
  },
  "G1LQ0J/A": {
   "first_seen": "2026-07-31",
