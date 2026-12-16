@@ -3,19 +3,8 @@
   "site": "apple",
   "site_name": "林檎ポチ",
   "site_url": "https://apple.netaful.jp/",
-  "generated": "2026-12-16T13:12:21+09:00",
+  "generated": "2026-12-16T14:12:21+09:00",
   "items": [
-    {
-      "id": "apple:FDVD4J/A",
-      "title": "15インチMacBook Air 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト",
-      "url": "https://apple.netaful.jp/mac/",
-      "date": "2026-12-16",
-      "note": "¥223,800",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba15-m5-starlight-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=RzRDeEhDSzJOVmhSUDI1ZktlVUQ3UkdDVVZSQmZhUmNkQnlYZ0RMQUJGQmVFR3BNVCtOSS9iaVo4aVVFYkF3VnlPWjFvdU5EZVdwUnRCZ2RHSDBFS3NINnpIaFd1b2FVRXV6MmZ6R3RQakc1dDgvV3BhU1hoSzFPUEZjam5HQ2g&traceId=1",
-      "source": "apple",
-      "source_name": "林檎ポチ",
-      "icon": null
-    },
     {
       "id": "apple:FNXX3J/A",
       "title": "12.9インチiPad Pro Wi-Fi 1TB - シルバー（第6世代）",
@@ -221,6 +210,17 @@
       "date": "2026-12-15",
       "note": "¥135,800",
       "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-ipad-air-2nd-gen-wifi-spacegray-202509?wid=800&hei=800&fmt=webp&qlt=90&.v=ejFkbU9MZ3c3VG10WjJvMnd0Uit3b0pJYjdHWnp3SEVyejBPNjljS0p1VVBvRDJ0NGwzQzB3b2hxRnZhMjdVbGpxUU1BZThoV290WnJLZlUvZm1hV0E4bm1RcmlWRWp2eDN1WHNkSjNmUlpLS3V6TDJaRUsxVG1OcG9wZ0Jjd1A&traceId=1",
+      "source": "apple",
+      "source_name": "林檎ポチ",
+      "icon": null
+    },
+    {
+      "id": "apple:FCNJ4J/A",
+      "title": "13インチiPad Air（M3）Wi-Fi 128GB - ブルー",
+      "url": "https://apple.netaful.jp/ipad/",
+      "date": "2026-12-15",
+      "note": "¥135,800",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-ipad-air-2nd-gen-wifi-blue-202509?wid=800&hei=800&fmt=webp&qlt=90&.v=ejFkbU9MZ3c3VG10WjJvMnd0Uit3aThIZ0o0WGZWK1hhcFBpamhBNVlSQitKZVlMeDB0R05ZNm4rSm0zN044SlZEbzNiWnNBK2NFaHpzYXZPR3JUT3VKZVh6REdCb3NhUkU0K1Z6WFRtbDlZYmpoU09hbjJIQjI3VmlDbmFjR00&traceId=1",
       "source": "apple",
       "source_name": "林檎ポチ",
       "icon": null
