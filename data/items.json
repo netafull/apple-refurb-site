@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T10:12:24+09:00",
- "count": 258,
+ "generated_at": "2026-12-17T11:12:19+09:00",
+ "count": 257,
  "items": [
   {
    "part_number": "FDEY4J/A",
@@ -1157,23 +1157,6 @@
    "color": "blue",
    "memory": "",
    "since": "2026-08-25"
-  },
-  {
-   "part_number": "FCNR4J/A",
-   "title": "13インチiPad Air（M3）Wi-Fi 256GB - パープル [整備済製品]",
-   "price": 148800,
-   "url": "https://www.apple.com/jp/shop/product/fcnr4j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-ipad-air-2nd-gen-wifi-purple-202509?wid=800&hei=800&fmt=webp&qlt=90&.v=ejFkbU9MZ3c3VG10WjJvMnd0Uit3dDdNVWJ6aEt3Z1M2TENqZmt0dEdUR21ram1tOFFoTWZoMHVjTE5qRW1zN3A3Q01DRnpZMXduYWRldHJ4dm1acksyL0ZSTzZrMWlpUU5CQlpuNHNUZzhldnRERERzWnJUTWJvdTcyMWRUNk0&traceId=1",
-   "category": "ipad",
-   "category_name": "iPad",
-   "shipping": "24時間以内",
-   "model": "ipadair_13",
-   "year": "2025",
-   "capacity": "256gb",
-   "screen": "13inch",
-   "color": "purple",
-   "memory": "",
-   "since": "2026-10-28"
   },
   {
    "part_number": "FNYC3J/A",
