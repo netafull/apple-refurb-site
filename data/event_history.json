@@ -24665,6 +24665,14 @@
    "price": 693800
   },
   {
+   "part_number": "FCNP4J/A",
+   "category": "ipad",
+   "title": "13インチiPad Air（M3）Wi-Fi 256GB - ブルー [整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-17",
+   "price": 148800
+  },
+  {
    "part_number": "FCNR4J/A",
    "category": "ipad",
    "title": "13インチiPad Air（M3）Wi-Fi 256GB - パープル [整備済製品]",
@@ -24745,6 +24753,14 @@
    "price": 223800
   },
   {
+   "part_number": "FDVH4J/A",
+   "category": "mac",
+   "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト",
+   "kind": "sold_out",
+   "date": "2026-12-17",
+   "price": 223800
+  },
+  {
    "part_number": "FDVK4J/A",
    "category": "mac",
    "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト",
@@ -24797,6 +24813,14 @@
    "category": "iphone",
    "title": "iPhone 15 Pro 256GB - ブラックチタニウム（SIMフリー）[整備済製品]",
    "kind": "restock",
+   "date": "2026-12-17",
+   "price": 134800
+  },
+  {
+   "part_number": "FTUC3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 Pro 256GB - ブラックチタニウム（SIMフリー）[整備済製品]",
+   "kind": "sold_out",
    "date": "2026-12-17",
    "price": 134800
   },
@@ -24865,6 +24889,14 @@
    "price": 419800
   },
   {
+   "part_number": "G1CD0J/A",
+   "category": "mac",
+   "title": "Mac Studio [整備済製品] 16コアCPUと40コアGPUを搭載したApple M4 Maxチップ",
+   "kind": "sold_out",
+   "date": "2026-12-17",
+   "price": 419800
+  },
+  {
    "part_number": "G1CEMJ/A",
    "category": "mac",
    "title": "Mac Studio [整備済製品] 32コアCPUと80コアGPUを搭載したApple M3 Ultraチップ",
@@ -24901,6 +24933,14 @@
    "category": "mac",
    "title": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet",
    "kind": "restock",
+   "date": "2026-12-17",
+   "price": 144800
+  },
+  {
+   "part_number": "G1CF9J/A",
+   "category": "mac",
+   "title": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet",
+   "kind": "sold_out",
    "date": "2026-12-17",
    "price": 144800
   },
