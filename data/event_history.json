@@ -24689,6 +24689,14 @@
    "price": 237800
   },
   {
+   "part_number": "FCX44J/A",
+   "category": "mac",
+   "title": "Mac mini [整備済製品] 12コアCPUと16コアGPUを搭載したApple M4 Proチップ、ギガビットEthernet",
+   "kind": "sold_out",
+   "date": "2026-12-17",
+   "price": 237800
+  },
+  {
    "part_number": "FCYT4J/A",
    "category": "mac",
    "title": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet",
@@ -24745,6 +24753,14 @@
    "price": 267800
   },
   {
+   "part_number": "FDV94J/A",
+   "category": "mac",
+   "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
+   "kind": "sold_out",
+   "date": "2026-12-17",
+   "price": 223800
+  },
+  {
    "part_number": "FDVD4J/A",
    "category": "mac",
    "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト",
@@ -24767,6 +24783,14 @@
    "kind": "sold_out",
    "date": "2026-12-17",
    "price": 270800
+  },
+  {
+   "part_number": "FDVQ4J/A",
+   "category": "mac",
+   "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スカイブルー",
+   "kind": "sold_out",
+   "date": "2026-12-17",
+   "price": 223800
   },
   {
    "part_number": "FEH94J/A",
@@ -24817,6 +24841,14 @@
    "price": 73800
   },
   {
+   "part_number": "FTMP3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 256GB - ピンク（SIMフリー）[整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-17",
+   "price": 112800
+  },
+  {
    "part_number": "FTUC3J/A",
    "category": "iphone",
    "title": "iPhone 15 Pro 256GB - ブラックチタニウム（SIMフリー）[整備済製品]",
@@ -24839,6 +24871,14 @@
    "kind": "restock",
    "date": "2026-12-17",
    "price": 156800
+  },
+  {
+   "part_number": "FU6R3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 Pro Max 256GB - ナチュラルチタニウム（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-17",
+   "price": 151800
   },
   {
    "part_number": "FU9D3J/A",
@@ -25077,6 +25117,14 @@
    "category": "mac",
    "title": "Mac mini [整備済製品] 14コアCPUと20コアGPUを搭載したApple M4 Proチップ、ギガビットEthernet",
    "kind": "restock",
+   "date": "2026-12-17",
+   "price": 359800
+  },
+  {
+   "part_number": "G1KZCJ/A",
+   "category": "mac",
+   "title": "Mac mini [整備済製品] 14コアCPUと20コアGPUを搭載したApple M4 Proチップ、ギガビットEthernet",
+   "kind": "sold_out",
    "date": "2026-12-17",
    "price": 359800
   },

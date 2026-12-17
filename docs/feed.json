@@ -3,8 +3,19 @@
   "site": "apple",
   "site_name": "林檎ポチ",
   "site_url": "https://apple.netaful.jp/",
-  "generated": "2026-12-17T21:12:27+09:00",
+  "generated": "2026-12-17T22:12:21+09:00",
   "items": [
+    {
+      "id": "apple:FU6R3J/A",
+      "title": "iPhone 15 Pro Max 256GB - ナチュラルチタニウム（SIMフリー）",
+      "url": "https://apple.netaful.jp/iphone/",
+      "date": "2026-12-17",
+      "note": "¥151,800",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-iphone-15-pro-max-naturaltitanium-202412?wid=800&hei=800&fmt=webp&qlt=90&.v=dkRYUzNIZktUUlpiYVJibmhmNTFOVUpNZ1R1L2lwTjc3NlN5K2tqbmltS2wzZ2l0Q2Y3RXpnREt1U2lXUUgvWXpUajVKU01WM09OMTRRWmJmVkVXaWhWb1BiTjRORlc1Y1lKU3JWempySkppWDFmWWZxbEJxaThCbHhMT0JIcnJmbW94YnYxc1YvNXZ4emJGL0IxNFp3&traceId=1",
+      "source": "apple",
+      "source_name": "林檎ポチ",
+      "icon": null
+    },
     {
       "id": "apple:G1CF4J/A",
       "title": "Mac mini 10コアCPUと10コアGPUを搭載したApple M4チップ、10Gb Ethernet",
@@ -94,33 +105,11 @@
       "icon": null
     },
     {
-      "id": "apple:G1KZCJ/A",
-      "title": "Mac mini 14コアCPUと20コアGPUを搭載したApple M4 Proチップ、ギガビットEthernet",
-      "url": "https://apple.netaful.jp/mac/",
-      "date": "2026-12-17",
-      "note": "¥359,800",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mac-mini-pro-202501?wid=800&hei=800&fmt=webp&qlt=90&.v=MUZqZ3JUM0g1Wk9tcDV3bml3ODVUYU1ZTzY4RFpJSTBEWE10WnU3Y0lFS25zSXdJWE5qWENkcDE2MnZHK1ptc3JiOFZFN3FUV0tKQTBFRm1maXhPRDlwdnRJditNRFBWdkM0dkhYaTY4MUU&traceId=1",
-      "source": "apple",
-      "source_name": "林檎ポチ",
-      "icon": null
-    },
-    {
       "id": "apple:G1KZQJ/A",
       "title": "Mac mini 14コアCPUと20コアGPUを搭載したApple M4 Proチップ、ギガビットEthernet",
       "url": "https://apple.netaful.jp/mac/",
       "date": "2026-12-17",
       "note": "¥267,800",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mac-mini-pro-202501?wid=800&hei=800&fmt=webp&qlt=90&.v=MUZqZ3JUM0g1Wk9tcDV3bml3ODVUYU1ZTzY4RFpJSTBEWE10WnU3Y0lFS25zSXdJWE5qWENkcDE2MnZHK1ptc3JiOFZFN3FUV0tKQTBFRm1maXhPRDlwdnRJditNRFBWdkM0dkhYaTY4MUU&traceId=1",
-      "source": "apple",
-      "source_name": "林檎ポチ",
-      "icon": null
-    },
-    {
-      "id": "apple:FCX44J/A",
-      "title": "Mac mini 12コアCPUと16コアGPUを搭載したApple M4 Proチップ、ギガビットEthernet",
-      "url": "https://apple.netaful.jp/mac/",
-      "date": "2026-12-17",
-      "note": "¥237,800",
       "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mac-mini-pro-202501?wid=800&hei=800&fmt=webp&qlt=90&.v=MUZqZ3JUM0g1Wk9tcDV3bml3ODVUYU1ZTzY4RFpJSTBEWE10WnU3Y0lFS25zSXdJWE5qWENkcDE2MnZHK1ptc3JiOFZFN3FUV0tKQTBFRm1maXhPRDlwdnRJditNRFBWdkM0dkhYaTY4MUU&traceId=1",
       "source": "apple",
       "source_name": "林檎ポチ",
@@ -221,6 +210,17 @@
       "date": "2026-12-17",
       "note": "¥53,800",
       "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-42-s11-alum-space-sport-band-black?wid=800&hei=800&fmt=webp&qlt=90&.v=T3BNQWdRRzNGWE1xcVgzeFJ6b29jMlRiL3FZQ2VjR2J1bjRsZWxnYW9hOGd1NWh5QTdDMVBXeW04TTZpV0xYT25nLzhpUi9PcFZvN2RpQjBpWldFT25vZnRHRWtVMklsSVA1ZForLzQxMEw4eXZDL2Q1M1lrMGpKb2pYL1hFcEo&traceId=1",
+      "source": "apple",
+      "source_name": "林檎ポチ",
+      "icon": null
+    },
+    {
+      "id": "apple:FUWA3ZA/A",
+      "title": "Apple Pencil（USB-C）",
+      "url": "https://apple.netaful.jp/ipad/",
+      "date": "2026-12-17",
+      "note": "¥12,800",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-apple-pencil-usb-c?wid=800&hei=800&fmt=webp&qlt=90&.v=YjVWTjEyaWRNZ3BxOFBLOGNNLzlqUHJRZTFuZTRxb0dzOWZHZDhLVmpOMmVEL3lKSDg2bFdqdDJJSFNKbFlRNldGNWdLSCtaOGlPbUxiVHlFWlFtaGhySFg1MlprSWF0STdiLzVlYWNPVGs&traceId=1",
       "source": "apple",
       "source_name": "林檎ポチ",
       "icon": null

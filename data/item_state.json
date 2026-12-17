@@ -153,42 +153,6 @@
   "restocked_at": "2026-12-11",
   "restocked_at_at": "2026-12-11T22:12:29+09:00"
  },
- "FDV94J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-17",
-  "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
-  "category": "mac",
-  "price": 223800,
-  "price_history": [
-   [
-    "2026-07-30",
-    223800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-12-16",
-  "restocked_at_at": "2026-12-16T15:12:30+09:00"
- },
- "FDVQ4J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-17",
-  "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スカイブルー",
-  "category": "mac",
-  "price": 223800,
-  "price_history": [
-   [
-    "2026-07-30",
-    223800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-12-16",
-  "restocked_at_at": "2026-12-16T15:12:30+09:00"
- },
  "G1E21J/A": {
   "first_seen": "2026-08-19",
   "first_seen_at": "2026-08-19T12:58:37+09:00",
@@ -352,24 +316,6 @@
   "sold_out_at": null,
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
- },
- "FCX44J/A": {
-  "first_seen": "2026-08-26",
-  "first_seen_at": "2026-08-26T10:56:52+09:00",
-  "last_seen": "2026-12-17",
-  "title": "Mac mini [整備済製品] 12コアCPUと16コアGPUを搭載したApple M4 Proチップ、ギガビットEthernet",
-  "category": "mac",
-  "price": 237800,
-  "price_history": [
-   [
-    "2026-08-26",
-    237800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null,
-  "restocked_at": "2026-12-17",
-  "restocked_at_at": "2026-12-17T16:12:20+09:00"
  },
  "G1DF0J/A": {
   "first_seen": "2026-07-30",
@@ -1006,24 +952,6 @@
   "baseline": null,
   "restocked_at": "2026-12-01",
   "restocked_at_at": "2026-12-01T15:12:22+09:00"
- },
- "G1KZCJ/A": {
-  "first_seen": "2026-08-26",
-  "first_seen_at": "2026-08-26T10:56:52+09:00",
-  "last_seen": "2026-12-17",
-  "title": "Mac mini [整備済製品] 14コアCPUと20コアGPUを搭載したApple M4 Proチップ、ギガビットEthernet",
-  "category": "mac",
-  "price": 359800,
-  "price_history": [
-   [
-    "2026-08-26",
-    359800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null,
-  "restocked_at": "2026-12-17",
-  "restocked_at_at": "2026-12-17T16:12:20+09:00"
  },
  "G1K15J/A": {
   "first_seen": "2026-08-19",
@@ -3869,28 +3797,6 @@
   "restocked_at": "2026-12-15",
   "restocked_at_at": "2026-12-15T13:12:28+09:00"
  },
- "FTMP3J/A": {
-  "first_seen": "2026-08-13",
-  "first_seen_at": "2026-08-13T19:20:39+09:00",
-  "last_seen": "2026-12-17",
-  "title": "iPhone 15 256GB - ピンク（SIMフリー）[整備済製品]",
-  "category": "iphone",
-  "price": 112800,
-  "price_history": [
-   [
-    "2026-08-13",
-    104800
-   ],
-   [
-    "2026-09-11",
-    112800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null,
-  "restocked_at": "2026-12-15",
-  "restocked_at_at": "2026-12-15T13:12:28+09:00"
- },
  "FTMQ3J/A": {
   "first_seen": "2026-08-21",
   "first_seen_at": "2026-08-21T14:46:20+09:00",
@@ -4142,6 +4048,24 @@
   "first_seen_at": "2026-07-30T12:00:00+09:00",
   "restocked_at": "2026-11-18",
   "restocked_at_at": "2026-11-18T04:12:20+09:00"
+ },
+ "FU6R3J/A": {
+  "first_seen": "2026-07-31",
+  "last_seen": "2026-12-17",
+  "title": "iPhone 15 Pro Max 256GB - ナチュラルチタニウム（SIMフリー）[整備済製品]",
+  "category": "iphone",
+  "price": 151800,
+  "price_history": [
+   [
+    "2026-07-31",
+    151800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "first_seen_at": "2026-07-31T12:00:00+09:00",
+  "restocked_at": "2026-12-17",
+  "restocked_at_at": "2026-12-17T22:12:21+09:00"
  },
  "FU6T3J/A": {
   "first_seen": "2026-07-31",
@@ -4942,6 +4866,100 @@
   "sold_out_at": null,
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
+ },
+ "FDV94J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-17",
+  "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
+  "category": "mac",
+  "price": 223800,
+  "price_history": [
+   [
+    "2026-07-30",
+    223800
+   ]
+  ],
+  "sold_out_at": "2026-12-17",
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-16",
+  "restocked_at_at": "2026-12-16T15:12:30+09:00"
+ },
+ "FDVQ4J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-17",
+  "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スカイブルー",
+  "category": "mac",
+  "price": 223800,
+  "price_history": [
+   [
+    "2026-07-30",
+    223800
+   ]
+  ],
+  "sold_out_at": "2026-12-17",
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-16",
+  "restocked_at_at": "2026-12-16T15:12:30+09:00"
+ },
+ "FCX44J/A": {
+  "first_seen": "2026-08-26",
+  "first_seen_at": "2026-08-26T10:56:52+09:00",
+  "last_seen": "2026-12-17",
+  "title": "Mac mini [整備済製品] 12コアCPUと16コアGPUを搭載したApple M4 Proチップ、ギガビットEthernet",
+  "category": "mac",
+  "price": 237800,
+  "price_history": [
+   [
+    "2026-08-26",
+    237800
+   ]
+  ],
+  "sold_out_at": "2026-12-17",
+  "baseline": null,
+  "restocked_at": "2026-12-17",
+  "restocked_at_at": "2026-12-17T16:12:20+09:00"
+ },
+ "G1KZCJ/A": {
+  "first_seen": "2026-08-26",
+  "first_seen_at": "2026-08-26T10:56:52+09:00",
+  "last_seen": "2026-12-17",
+  "title": "Mac mini [整備済製品] 14コアCPUと20コアGPUを搭載したApple M4 Proチップ、ギガビットEthernet",
+  "category": "mac",
+  "price": 359800,
+  "price_history": [
+   [
+    "2026-08-26",
+    359800
+   ]
+  ],
+  "sold_out_at": "2026-12-17",
+  "baseline": null,
+  "restocked_at": "2026-12-17",
+  "restocked_at_at": "2026-12-17T16:12:20+09:00"
+ },
+ "FTMP3J/A": {
+  "first_seen": "2026-08-13",
+  "first_seen_at": "2026-08-13T19:20:39+09:00",
+  "last_seen": "2026-12-17",
+  "title": "iPhone 15 256GB - ピンク（SIMフリー）[整備済製品]",
+  "category": "iphone",
+  "price": 112800,
+  "price_history": [
+   [
+    "2026-08-13",
+    104800
+   ],
+   [
+    "2026-09-11",
+    112800
+   ]
+  ],
+  "sold_out_at": "2026-12-17",
+  "baseline": null,
+  "restocked_at": "2026-12-15",
+  "restocked_at_at": "2026-12-15T13:12:28+09:00"
  },
  "FU9D3J/A": {
   "first_seen": "2026-08-04",
@@ -6368,24 +6386,6 @@
   "baseline": null,
   "restocked_at": "2026-12-11",
   "restocked_at_at": "2026-12-11T22:12:29+09:00"
- },
- "FU6R3J/A": {
-  "first_seen": "2026-07-31",
-  "last_seen": "2026-12-14",
-  "title": "iPhone 15 Pro Max 256GB - ナチュラルチタニウム（SIMフリー）[整備済製品]",
-  "category": "iphone",
-  "price": 151800,
-  "price_history": [
-   [
-    "2026-07-31",
-    151800
-   ]
-  ],
-  "sold_out_at": "2026-12-14",
-  "baseline": null,
-  "first_seen_at": "2026-07-31T12:00:00+09:00",
-  "restocked_at": "2026-12-14",
-  "restocked_at_at": "2026-12-14T18:12:20+09:00"
  },
  "FWV63J/A": {
   "first_seen": "2026-12-01",
