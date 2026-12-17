@@ -23,9 +23,7 @@
  },
  "2026-12-18": {
   "mac": {
-   "attempts": 1,
-   "failed": true,
-   "failure_notified": true
+   "post_id": 219504
   }
  }
 }
