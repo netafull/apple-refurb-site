@@ -1,15 +1,4 @@
 {
- "2026-12-15": {
-  "ipad": {
-   "post_id": 219248
-  },
-  "iphone": {
-   "post_id": 219251
-  },
-  "mac": {
-   "post_id": 219245
-  }
- },
  "2026-12-16": {
   "iphone": {
    "post_id": 219381
@@ -30,6 +19,13 @@
   },
   "watch": {
    "post_id": 219481
+  }
+ },
+ "2026-12-18": {
+  "mac": {
+   "attempts": 1,
+   "failed": true,
+   "failure_notified": true
   }
  }
 }
