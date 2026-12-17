@@ -2621,22 +2621,6 @@
   "restocked_at": "2026-11-28",
   "restocked_at_at": "2026-11-28T08:12:21+09:00"
  },
- "FCG74J/A": {
-  "first_seen": "2026-12-15",
-  "first_seen_at": "2026-12-15T13:12:28+09:00",
-  "last_seen": "2026-12-18",
-  "title": "11インチiPad Air（M3）Wi-Fi + Cellular 512GB - パープル [整備済製品]",
-  "category": "ipad",
-  "price": 168800,
-  "price_history": [
-   [
-    "2026-12-15",
-    168800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null
- },
  "FCJ54J/A": {
   "first_seen": "2026-07-30",
   "last_seen": "2026-12-18",
@@ -3691,28 +3675,6 @@
   "restocked_at": "2026-11-28",
   "restocked_at_at": "2026-11-28T08:12:21+09:00"
  },
- "FTML3J/A": {
-  "first_seen": "2026-08-06",
-  "first_seen_at": "2026-08-06T13:48:17+09:00",
-  "last_seen": "2026-12-18",
-  "title": "iPhone 15 128GB - ブルー（SIMフリー）[整備済製品]",
-  "category": "iphone",
-  "price": 99800,
-  "price_history": [
-   [
-    "2026-08-06",
-    90800
-   ],
-   [
-    "2026-09-11",
-    99800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null,
-  "restocked_at": "2026-12-15",
-  "restocked_at_at": "2026-12-15T13:12:28+09:00"
- },
  "FTMJ3J/A": {
   "first_seen": "2026-07-31",
   "last_seen": "2026-12-18",
@@ -3754,6 +3716,28 @@
   "sold_out_at": null,
   "baseline": null,
   "first_seen_at": "2026-07-31T12:00:00+09:00",
+  "restocked_at": "2026-12-15",
+  "restocked_at_at": "2026-12-15T13:12:28+09:00"
+ },
+ "FTML3J/A": {
+  "first_seen": "2026-08-06",
+  "first_seen_at": "2026-08-06T13:48:17+09:00",
+  "last_seen": "2026-12-18",
+  "title": "iPhone 15 128GB - ブルー（SIMフリー）[整備済製品]",
+  "category": "iphone",
+  "price": 99800,
+  "price_history": [
+   [
+    "2026-08-06",
+    90800
+   ],
+   [
+    "2026-09-11",
+    99800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
   "restocked_at": "2026-12-15",
   "restocked_at_at": "2026-12-15T13:12:28+09:00"
  },
@@ -4830,6 +4814,22 @@
   "sold_out_at": null,
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
+ },
+ "FCG74J/A": {
+  "first_seen": "2026-12-15",
+  "first_seen_at": "2026-12-15T13:12:28+09:00",
+  "last_seen": "2026-12-18",
+  "title": "11インチiPad Air（M3）Wi-Fi + Cellular 512GB - パープル [整備済製品]",
+  "category": "ipad",
+  "price": 168800,
+  "price_history": [
+   [
+    "2026-12-15",
+    168800
+   ]
+  ],
+  "sold_out_at": "2026-12-18",
+  "baseline": null
  },
  "G1CD5J/A": {
   "first_seen": "2026-08-04",
