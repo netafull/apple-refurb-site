@@ -24673,6 +24673,22 @@
    "price": 148800
   },
   {
+   "part_number": "FCX44J/A",
+   "category": "mac",
+   "title": "Mac mini [整備済製品] 12コアCPUと16コアGPUを搭載したApple M4 Proチップ、ギガビットEthernet",
+   "kind": "restock",
+   "date": "2026-12-17",
+   "price": 237800
+  },
+  {
+   "part_number": "FCYT4J/A",
+   "category": "mac",
+   "title": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet",
+   "kind": "restock",
+   "date": "2026-12-17",
+   "price": 175800
+  },
+  {
    "part_number": "FDEW4J/A",
    "category": "homepod",
    "title": "HomePod（第2世代）[整備済製品] - ミッドナイト",
@@ -24777,6 +24793,22 @@
    "price": 73800
   },
   {
+   "part_number": "FU9D3J/A",
+   "category": "mac",
+   "title": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet",
+   "kind": "restock",
+   "date": "2026-12-17",
+   "price": 114800
+  },
+  {
+   "part_number": "FU9E3J/A",
+   "category": "mac",
+   "title": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet",
+   "kind": "restock",
+   "date": "2026-12-17",
+   "price": 144800
+  },
+  {
    "part_number": "FUWA3ZA/A",
    "category": "ipad",
    "title": "Apple Pencil（USB-C）[整備済製品]",
@@ -24793,12 +24825,164 @@
    "price": 19800
   },
   {
+   "part_number": "FX2D3ZA/A",
+   "category": "ipad",
+   "title": "Apple Pencil Pro [整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-17",
+   "price": 19800
+  },
+  {
    "part_number": "FX4P3J/A",
    "category": "watch",
    "title": "Apple Watch Ultra 2（GPS + Cellularモデル）- 49mmブラックチタニウムケースとブラックオーシャンバンド [整備済製品]",
    "kind": "restock",
    "date": "2026-12-17",
    "price": 90800
+  },
+  {
+   "part_number": "G1CD0J/A",
+   "category": "mac",
+   "title": "Mac Studio [整備済製品] 16コアCPUと40コアGPUを搭載したApple M4 Maxチップ",
+   "kind": "restock",
+   "date": "2026-12-17",
+   "price": 419800
+  },
+  {
+   "part_number": "G1CEMJ/A",
+   "category": "mac",
+   "title": "Mac Studio [整備済製品] 32コアCPUと80コアGPUを搭載したApple M3 Ultraチップ",
+   "kind": "restock",
+   "date": "2026-12-17",
+   "price": 2124800
+  },
+  {
+   "part_number": "G1CF1J/A",
+   "category": "mac",
+   "title": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、10Gb Ethernet",
+   "kind": "restock",
+   "date": "2026-12-17",
+   "price": 190800
+  },
+  {
+   "part_number": "G1CF4J/A",
+   "category": "mac",
+   "title": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、10Gb Ethernet",
+   "kind": "restock",
+   "date": "2026-12-17",
+   "price": 129800
+  },
+  {
+   "part_number": "G1CF7J/A",
+   "category": "mac",
+   "title": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet",
+   "kind": "restock",
+   "date": "2026-12-17",
+   "price": 190800
+  },
+  {
+   "part_number": "G1CF9J/A",
+   "category": "mac",
+   "title": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet",
+   "kind": "restock",
+   "date": "2026-12-17",
+   "price": 144800
+  },
+  {
+   "part_number": "G1CG1J/A",
+   "category": "mac",
+   "title": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet",
+   "kind": "restock",
+   "date": "2026-12-17",
+   "price": 221800
+  },
+  {
+   "part_number": "G1JV1J/A",
+   "category": "mac",
+   "title": "Mac mini [整備済製品] 12コアCPUと16コアGPUを搭載したApple M4 Proチップ、ギガビットEthernet",
+   "kind": "restock",
+   "date": "2026-12-17",
+   "price": 375800
+  },
+  {
+   "part_number": "G1JV7J/A",
+   "category": "mac",
+   "title": "Mac mini [整備済製品] 14コアCPUと20コアGPUを搭載したApple M4 Proチップ、ギガビットEthernet",
+   "kind": "restock",
+   "date": "2026-12-17",
+   "price": 405800
+  },
+  {
+   "part_number": "G1JV8J/A",
+   "category": "mac",
+   "title": "Mac mini [整備済製品] 14コアCPUと20コアGPUを搭載したApple M4 Proチップ、10Gb Ethernet",
+   "kind": "restock",
+   "date": "2026-12-17",
+   "price": 420800
+  },
+  {
+   "part_number": "G1JVJJ/A",
+   "category": "mac",
+   "title": "Mac mini [整備済製品] 14コアCPUと20コアGPUを搭載したApple M4 Proチップ、ギガビットEthernet",
+   "kind": "restock",
+   "date": "2026-12-17",
+   "price": 482800
+  },
+  {
+   "part_number": "G1JVYJ/A",
+   "category": "mac",
+   "title": "Mac mini [整備済製品] 14コアCPUと20コアGPUを搭載したApple M4 Proチップ、10Gb Ethernet",
+   "kind": "restock",
+   "date": "2026-12-17",
+   "price": 711800
+  },
+  {
+   "part_number": "G1JX1J/A",
+   "category": "mac",
+   "title": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet",
+   "kind": "restock",
+   "date": "2026-12-17",
+   "price": 251800
+  },
+  {
+   "part_number": "G1KZCJ/A",
+   "category": "mac",
+   "title": "Mac mini [整備済製品] 14コアCPUと20コアGPUを搭載したApple M4 Proチップ、ギガビットEthernet",
+   "kind": "restock",
+   "date": "2026-12-17",
+   "price": 359800
+  },
+  {
+   "part_number": "G1KZDJ/A",
+   "category": "mac",
+   "title": "Mac mini [整備済製品] 14コアCPUと20コアGPUを搭載したApple M4 Proチップ、10Gb Ethernet",
+   "kind": "restock",
+   "date": "2026-12-17",
+   "price": 375800
+  },
+  {
+   "part_number": "G1KZLJ/A",
+   "category": "mac",
+   "title": "Mac mini [整備済製品] 12コアCPUと16コアGPUを搭載したApple M4 Proチップ、ギガビットEthernet",
+   "kind": "restock",
+   "date": "2026-12-17",
+   "price": 329800
+  },
+  {
+   "part_number": "G1KZNJ/A",
+   "category": "mac",
+   "title": "Mac mini [整備済製品] 12コアCPUと16コアGPUを搭載したApple M4 Proチップ、ギガビットEthernet",
+   "kind": "arrival",
+   "date": "2026-12-17",
+   "price": 390800
+  },
+  {
+   "part_number": "G1KZQJ/A",
+   "category": "mac",
+   "title": "Mac mini [整備済製品] 14コアCPUと20コアGPUを搭載したApple M4 Proチップ、ギガビットEthernet",
+   "kind": "restock",
+   "date": "2026-12-17",
+   "price": 267800
   },
   {
    "part_number": "G1L31J/A",
