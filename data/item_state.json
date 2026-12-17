@@ -299,24 +299,6 @@
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
  },
- "FDH84J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-17",
-  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
-  "category": "mac",
-  "price": 236800,
-  "price_history": [
-   [
-    "2026-07-30",
-    236800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-12-16",
-  "restocked_at_at": "2026-12-16T15:12:30+09:00"
- },
  "G1DF0J/A": {
   "first_seen": "2026-07-30",
   "last_seen": "2026-12-17",
@@ -2296,6 +2278,42 @@
   "sold_out_at": null,
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
+ },
+ "FUWA3ZA/A": {
+  "first_seen": "2026-07-31",
+  "last_seen": "2026-12-17",
+  "title": "Apple Pencil（USB-C）[整備済製品]",
+  "category": "ipad",
+  "price": 12800,
+  "price_history": [
+   [
+    "2026-07-31",
+    12800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "first_seen_at": "2026-07-31T12:00:00+09:00",
+  "restocked_at": "2026-12-17",
+  "restocked_at_at": "2026-12-17T12:12:21+09:00"
+ },
+ "FX2D3ZA/A": {
+  "first_seen": "2026-08-07",
+  "first_seen_at": "2026-08-07T14:20:27+09:00",
+  "last_seen": "2026-12-17",
+  "title": "Apple Pencil Pro [整備済製品]",
+  "category": "ipad",
+  "price": 19800,
+  "price_history": [
+   [
+    "2026-08-07",
+    19800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-17",
+  "restocked_at_at": "2026-12-17T12:12:21+09:00"
  },
  "FNXD3J/A": {
   "first_seen": "2026-11-24",
@@ -4395,6 +4413,46 @@
   "restocked_at": "2026-12-11",
   "restocked_at_at": "2026-12-11T12:12:22+09:00"
  },
+ "FEQU4J/A": {
+  "first_seen": "2026-08-14",
+  "first_seen_at": "2026-08-14T13:59:18+09:00",
+  "last_seen": "2026-12-17",
+  "title": "Apple Watch Series 11（GPSモデル）- 42mmジェットブラックアルミニウムケースとM/Lブラックスポーツバンド [整備済製品]",
+  "category": "watch",
+  "price": 53800,
+  "price_history": [
+   [
+    "2026-08-14",
+    60800
+   ],
+   [
+    "2026-11-20",
+    53800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-17",
+  "restocked_at_at": "2026-12-17T12:12:21+09:00"
+ },
+ "FEQW4J/A": {
+  "first_seen": "2026-11-20",
+  "first_seen_at": "2026-11-20T13:12:19+09:00",
+  "last_seen": "2026-12-17",
+  "title": "Apple Watch Series 11（GPSモデル）- 42mmスペースグレイアルミニウムケースとS/Mブラックスポーツバンド [整備済製品]",
+  "category": "watch",
+  "price": 53800,
+  "price_history": [
+   [
+    "2026-11-20",
+    53800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-17",
+  "restocked_at_at": "2026-12-17T12:12:21+09:00"
+ },
  "FF834J/A": {
   "first_seen": "2026-08-14",
   "first_seen_at": "2026-08-14T13:59:18+09:00",
@@ -4499,6 +4557,28 @@
   "restocked_at": "2026-11-20",
   "restocked_at_at": "2026-11-20T13:12:19+09:00"
  },
+ "FFC24J/A": {
+  "first_seen": "2026-08-14",
+  "first_seen_at": "2026-08-14T13:59:18+09:00",
+  "last_seen": "2026-12-17",
+  "title": "Apple Watch Series 11（GPS + Cellularモデル）- 46mmジェットブラックアルミニウムケースとS/Mブラックスポーツバンド [整備済製品]",
+  "category": "watch",
+  "price": 73800,
+  "price_history": [
+   [
+    "2026-08-14",
+    79800
+   ],
+   [
+    "2026-09-10",
+    73800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-17",
+  "restocked_at_at": "2026-12-17T12:12:21+09:00"
+ },
  "FFC94J/A": {
   "first_seen": "2026-10-30",
   "first_seen_at": "2026-10-30T13:12:19+09:00",
@@ -4578,6 +4658,28 @@
   "baseline": null,
   "restocked_at": "2026-11-20",
   "restocked_at_at": "2026-11-20T13:12:19+09:00"
+ },
+ "FF8T4J/A": {
+  "first_seen": "2026-08-14",
+  "first_seen_at": "2026-08-14T13:59:18+09:00",
+  "last_seen": "2026-12-17",
+  "title": "Apple Watch Series 11（GPS + Cellularモデル）- 42mmスレートチタニウムケースとM/Lブラックスポーツバンド [整備済製品]",
+  "category": "watch",
+  "price": 91800,
+  "price_history": [
+   [
+    "2026-08-14",
+    105800
+   ],
+   [
+    "2026-09-10",
+    91800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-17",
+  "restocked_at_at": "2026-12-17T12:12:21+09:00"
  },
  "FFCW4J/A": {
   "first_seen": "2026-08-14",
@@ -4683,6 +4785,28 @@
   "sold_out_at": null,
   "baseline": null
  },
+ "FF0J4J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-17",
+  "title": "Apple Watch Ultra 3（GPS + Cellularモデル）- 49mmブラックチタニウムケースとブラックオーシャンバンド [整備済製品]",
+  "category": "watch",
+  "price": 106800,
+  "price_history": [
+   [
+    "2026-07-30",
+    120800
+   ],
+   [
+    "2026-09-10",
+    106800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-17",
+  "restocked_at_at": "2026-12-17T12:12:21+09:00"
+ },
  "FDEY4J/A": {
   "first_seen": "2026-07-30",
   "last_seen": "2026-12-17",
@@ -4698,6 +4822,24 @@
   "sold_out_at": null,
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
+ },
+ "FDH84J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-17",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
+  "category": "mac",
+  "price": 236800,
+  "price_history": [
+   [
+    "2026-07-30",
+    236800
+   ]
+  ],
+  "sold_out_at": "2026-12-17",
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-16",
+  "restocked_at_at": "2026-12-16T15:12:30+09:00"
  },
  "FCNR4J/A": {
   "first_seen": "2026-10-28",
@@ -5466,26 +5608,6 @@
   "first_seen_at": "2026-07-30T12:00:00+09:00",
   "restocked_at": "2026-12-16",
   "restocked_at_at": "2026-12-16T03:12:29+09:00"
- },
- "FF0J4J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-16",
-  "title": "Apple Watch Ultra 3（GPS + Cellularモデル）- 49mmブラックチタニウムケースとブラックオーシャンバンド [整備済製品]",
-  "category": "watch",
-  "price": 106800,
-  "price_history": [
-   [
-    "2026-07-30",
-    120800
-   ],
-   [
-    "2026-09-10",
-    106800
-   ]
-  ],
-  "sold_out_at": "2026-12-16",
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00"
  },
  "FXN63J/A": {
   "first_seen": "2026-08-28",
@@ -7189,24 +7311,6 @@
   "restocked_at": "2026-12-04",
   "restocked_at_at": "2026-12-04T22:12:20+09:00"
  },
- "FUWA3ZA/A": {
-  "first_seen": "2026-07-31",
-  "last_seen": "2026-12-05",
-  "title": "Apple Pencil（USB-C）[整備済製品]",
-  "category": "ipad",
-  "price": 12800,
-  "price_history": [
-   [
-    "2026-07-31",
-    12800
-   ]
-  ],
-  "sold_out_at": "2026-12-05",
-  "baseline": null,
-  "first_seen_at": "2026-07-31T12:00:00+09:00",
-  "restocked_at": "2026-12-05",
-  "restocked_at_at": "2026-12-05T17:12:25+09:00"
- },
  "FVX43J/A": {
   "first_seen": "2026-08-04",
   "first_seen_at": "2026-08-04T15:39:19+09:00",
@@ -7300,24 +7404,6 @@
   "baseline": null,
   "restocked_at": "2026-11-20",
   "restocked_at_at": "2026-11-20T13:12:19+09:00"
- },
- "FX2D3ZA/A": {
-  "first_seen": "2026-08-07",
-  "first_seen_at": "2026-08-07T14:20:27+09:00",
-  "last_seen": "2026-12-05",
-  "title": "Apple Pencil Pro [整備済製品]",
-  "category": "ipad",
-  "price": 19800,
-  "price_history": [
-   [
-    "2026-08-07",
-    19800
-   ]
-  ],
-  "sold_out_at": "2026-12-05",
-  "baseline": null,
-  "restocked_at": "2026-12-04",
-  "restocked_at_at": "2026-12-04T12:12:19+09:00"
  },
  "G1K14J/A": {
   "first_seen": "2026-11-24",
@@ -7999,28 +8085,6 @@
   "restocked_at": "2026-11-30",
   "restocked_at_at": "2026-11-30T19:12:26+09:00"
  },
- "FFC24J/A": {
-  "first_seen": "2026-08-14",
-  "first_seen_at": "2026-08-14T13:59:18+09:00",
-  "last_seen": "2026-11-30",
-  "title": "Apple Watch Series 11（GPS + Cellularモデル）- 46mmジェットブラックアルミニウムケースとS/Mブラックスポーツバンド [整備済製品]",
-  "category": "watch",
-  "price": 73800,
-  "price_history": [
-   [
-    "2026-08-14",
-    79800
-   ],
-   [
-    "2026-09-10",
-    73800
-   ]
-  ],
-  "sold_out_at": "2026-11-30",
-  "baseline": null,
-  "restocked_at": "2026-11-03",
-  "restocked_at_at": "2026-11-03T18:12:21+09:00"
- },
  "FXN93J/A": {
   "first_seen": "2026-08-28",
   "first_seen_at": "2026-08-28T13:12:50+09:00",
@@ -8187,22 +8251,6 @@
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
  },
- "FEQW4J/A": {
-  "first_seen": "2026-11-20",
-  "first_seen_at": "2026-11-20T13:12:19+09:00",
-  "last_seen": "2026-11-28",
-  "title": "Apple Watch Series 11（GPSモデル）- 42mmスペースグレイアルミニウムケースとS/Mブラックスポーツバンド [整備済製品]",
-  "category": "watch",
-  "price": 53800,
-  "price_history": [
-   [
-    "2026-11-20",
-    53800
-   ]
-  ],
-  "sold_out_at": "2026-11-28",
-  "baseline": null
- },
  "FYH13J/A": {
   "first_seen": "2026-11-24",
   "first_seen_at": "2026-11-24T17:12:27+09:00",
@@ -8316,28 +8364,6 @@
   "baseline": null,
   "restocked_at": "2026-11-25",
   "restocked_at_at": "2026-11-25T15:12:20+09:00"
- },
- "FEQU4J/A": {
-  "first_seen": "2026-08-14",
-  "first_seen_at": "2026-08-14T13:59:18+09:00",
-  "last_seen": "2026-11-27",
-  "title": "Apple Watch Series 11（GPSモデル）- 42mmジェットブラックアルミニウムケースとM/Lブラックスポーツバンド [整備済製品]",
-  "category": "watch",
-  "price": 53800,
-  "price_history": [
-   [
-    "2026-08-14",
-    60800
-   ],
-   [
-    "2026-11-20",
-    53800
-   ]
-  ],
-  "sold_out_at": "2026-11-27",
-  "baseline": null,
-  "restocked_at": "2026-11-20",
-  "restocked_at_at": "2026-11-20T13:12:19+09:00"
  },
  "FCFV4J/A": {
   "first_seen": "2026-08-25",
@@ -14502,26 +14528,6 @@
   "baseline": null,
   "restocked_at": "2026-09-10",
   "restocked_at_at": "2026-09-10T08:12:20+09:00"
- },
- "FF8T4J/A": {
-  "first_seen": "2026-08-14",
-  "first_seen_at": "2026-08-14T13:59:18+09:00",
-  "last_seen": "2026-09-12",
-  "title": "Apple Watch Series 11（GPS + Cellularモデル）- 42mmスレートチタニウムケースとM/Lブラックスポーツバンド [整備済製品]",
-  "category": "watch",
-  "price": 91800,
-  "price_history": [
-   [
-    "2026-08-14",
-    105800
-   ],
-   [
-    "2026-09-10",
-    91800
-   ]
-  ],
-  "sold_out_at": "2026-09-12",
-  "baseline": null
  },
  "FFCG4J/A": {
   "first_seen": "2026-08-14",

@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T11:12:19+09:00",
- "count": 257,
+ "generated_at": "2026-12-17T12:12:21+09:00",
+ "count": 263,
  "items": [
   {
    "part_number": "FDEY4J/A",
@@ -1310,6 +1310,40 @@
    "color": "space_gray",
    "memory": "",
    "since": "2026-11-24"
+  },
+  {
+   "part_number": "FX2D3ZA/A",
+   "title": "Apple Pencil Pro [整備済製品]",
+   "price": 19800,
+   "url": "https://www.apple.com/jp/shop/product/fx2d3za/a",
+   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-apple-pencil-pro?wid=800&hei=800&fmt=webp&qlt=90&.v=YjVWTjEyaWRNZ3BxOFBLOGNNLzlqR0UrUUN5NURobTNVYnZlMXBJTTV6NFh1bEh3ZW9GdTdOcG0yazZNaDdaK2VBcUJqNzBSNmF5RUlzRnhMTW41aHZGb1lhSDQweVg0c1BQSUt0WEI3Z1U&traceId=1",
+   "category": "ipad",
+   "category_name": "iPad",
+   "shipping": "24時間以内",
+   "model": "ipadaccessories",
+   "year": "",
+   "capacity": "",
+   "screen": "",
+   "color": "",
+   "memory": "",
+   "since": "2026-08-07"
+  },
+  {
+   "part_number": "FUWA3ZA/A",
+   "title": "Apple Pencil（USB-C）[整備済製品]",
+   "price": 12800,
+   "url": "https://www.apple.com/jp/shop/product/fuwa3za/a",
+   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-apple-pencil-usb-c?wid=800&hei=800&fmt=webp&qlt=90&.v=YjVWTjEyaWRNZ3BxOFBLOGNNLzlqUHJRZTFuZTRxb0dzOWZHZDhLVmpOMmVEL3lKSDg2bFdqdDJJSFNKbFlRNldGNWdLSCtaOGlPbUxiVHlFWlFtaGhySFg1MlprSWF0STdiLzVlYWNPVGs&traceId=1",
+   "category": "ipad",
+   "category_name": "iPad",
+   "shipping": "24時間以内",
+   "model": "ipadaccessories",
+   "year": "",
+   "capacity": "",
+   "screen": "",
+   "color": "",
+   "memory": "",
+   "since": "2026-07-31"
   },
   {
    "part_number": "FU6Y3J/A",
@@ -3692,23 +3726,6 @@
    "since": "2026-07-30"
   },
   {
-   "part_number": "FDH84J/A",
-   "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
-   "price": 236800,
-   "url": "https://www.apple.com/jp/shop/product/fdh84j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba13-m5-silver-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=NkFvZHZ6L2RKYi9tTHovZkJ0VkVXRWttVlFCOEUrN0xiSDJ5REt1Z3lzK09wQXdCN3lGYWkxbXNwOVQ5K1pwWUR5ZVpDdUpVU08vSGU1ZXgwbmQ5Rm5vRmR5N1k0RWNXeWI2UUNjbHVoRHc&traceId=1",
-   "category": "mac",
-   "category_name": "Mac",
-   "shipping": "24時間以内",
-   "model": "macbookair",
-   "year": "2026",
-   "capacity": "1tb",
-   "screen": "13inch",
-   "color": "silver",
-   "memory": "16gb",
-   "since": "2026-07-30"
-  },
-  {
    "part_number": "FWUU3J/A",
    "title": "24インチiMac [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet - シルバー",
    "price": 231800,
@@ -3981,6 +3998,23 @@
    "since": "2026-08-21"
   },
   {
+   "part_number": "FF0J4J/A",
+   "title": "Apple Watch Ultra 3（GPS + Cellularモデル）- 49mmブラックチタニウムケースとブラックオーシャンバンド [整備済製品]",
+   "price": 106800,
+   "url": "https://www.apple.com/jp/shop/product/ff0j4j/a",
+   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-49-ultra-black-titanium-black?wid=800&hei=800&fmt=webp&qlt=90&.v=bitFVUV1Z1hacHJKWmJSdUtzam1XUXNzUVRVckVUQis5MFN4aERPM2ltTzU3eHA3ZWZzS2ZwVi9qbkc2alZ6cUl3b0s2NGZJaTNFMHFCa1lhUnljaEtLbjNLRFNZRFNOdlJBUFRueDJIYldmNzFrRVBoZEZWTnRlbC9NeXVqUnE&traceId=1",
+   "category": "watch",
+   "category_name": "Apple Watch",
+   "shipping": "24時間以内",
+   "model": "watchultra3",
+   "year": "",
+   "capacity": "",
+   "screen": "",
+   "color": "",
+   "memory": "",
+   "since": "2026-07-30"
+  },
+  {
    "part_number": "FFCW4J/A",
    "title": "Apple Watch Series 11（GPS + Cellularモデル）- 46mmナチュラルチタニウムケースとS/Mストーングレイスポーツバンド [整備済製品]",
    "price": 98800,
@@ -4066,6 +4100,23 @@
    "since": "2026-08-28"
   },
   {
+   "part_number": "FF8T4J/A",
+   "title": "Apple Watch Series 11（GPS + Cellularモデル）- 42mmスレートチタニウムケースとM/Lブラックスポーツバンド [整備済製品]",
+   "price": 91800,
+   "url": "https://www.apple.com/jp/shop/product/ff8t4j/a",
+   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-42-s11-titanium-slate-sport-band-black?wid=800&hei=800&fmt=webp&qlt=90&.v=NzVha2V6YWNaaHFoVzJsQWNOZ05KWTZwOGFiQ1NXWDNOWkJxemJMdGVCa2NrUTZaU1hROHVrdS9MNG5rTy9nRGpxUU1BZThoV290WnJLZlUvZm1hV0E4bm1RcmlWRWp2eDN1WHNkSjNmUmFXTkF2MnVzS2NVMWtXSXJhTEZqQW0&traceId=1",
+   "category": "watch",
+   "category_name": "Apple Watch",
+   "shipping": "24時間以内",
+   "model": "watchseries11",
+   "year": "",
+   "capacity": "",
+   "screen": "",
+   "color": "",
+   "memory": "",
+   "since": "2026-08-14"
+  },
+  {
    "part_number": "FX4D3J/A",
    "title": "Apple Watch Ultra 2（GPS + Cellularモデル）- 49mmナチュラルチタニウムケースとネイビーオーシャンバンド [整備済製品]",
    "price": 90800,
@@ -4081,6 +4132,23 @@
    "color": "",
    "memory": "",
    "since": "2026-07-30"
+  },
+  {
+   "part_number": "FFC24J/A",
+   "title": "Apple Watch Series 11（GPS + Cellularモデル）- 46mmジェットブラックアルミニウムケースとS/Mブラックスポーツバンド [整備済製品]",
+   "price": 73800,
+   "url": "https://www.apple.com/jp/shop/product/ffc24j/a",
+   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-46-s11-alum-jet-sport-band-black?wid=800&hei=800&fmt=webp&qlt=90&.v=Q2hsSWF4YmFoait0ZmZ1WHI5SkpKTTIrb0FJM2hvRXB1b3gvSERZUVQ2UVMwQSs0cWdQTzI1T0ZSTmY3R0MvaUY3cFI4SHFCYnV6YVp0cE9qSWUyZm9Fc3FPdm9zdnlHbVlONW9hcU1heEdnSFdCcWl1VWRCTlluNldPL3cxTGQ&traceId=1",
+   "category": "watch",
+   "category_name": "Apple Watch",
+   "shipping": "24時間以内",
+   "model": "watchseries11",
+   "year": "",
+   "capacity": "",
+   "screen": "",
+   "color": "",
+   "memory": "",
+   "since": "2026-08-14"
   },
   {
    "part_number": "FFC94J/A",
@@ -4200,6 +4268,40 @@
    "color": "",
    "memory": "",
    "since": "2026-08-14"
+  },
+  {
+   "part_number": "FEQU4J/A",
+   "title": "Apple Watch Series 11（GPSモデル）- 42mmジェットブラックアルミニウムケースとM/Lブラックスポーツバンド [整備済製品]",
+   "price": 53800,
+   "url": "https://www.apple.com/jp/shop/product/fequ4j/a",
+   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-42-s11-alum-jet-sport-band-black?wid=800&hei=800&fmt=webp&qlt=90&.v=T3BNQWdRRzNGWE1xcVgzeFJ6b29jODIrb0FJM2hvRXB1b3gvSERZUVQ2UVMwQSs0cWdQTzI1T0ZSTmY3R0MvaUY3cFI4SHFCYnV6YVp0cE9qSWUyZm9Fc3FPdm9zdnlHbVlONW9hcU1heEhKLzRKeUdoU21nNzllNHZwa2M3N3Q&traceId=1",
+   "category": "watch",
+   "category_name": "Apple Watch",
+   "shipping": "24時間以内",
+   "model": "watchseries11",
+   "year": "",
+   "capacity": "",
+   "screen": "",
+   "color": "",
+   "memory": "",
+   "since": "2026-08-14"
+  },
+  {
+   "part_number": "FEQW4J/A",
+   "title": "Apple Watch Series 11（GPSモデル）- 42mmスペースグレイアルミニウムケースとS/Mブラックスポーツバンド [整備済製品]",
+   "price": 53800,
+   "url": "https://www.apple.com/jp/shop/product/feqw4j/a",
+   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-42-s11-alum-space-sport-band-black?wid=800&hei=800&fmt=webp&qlt=90&.v=T3BNQWdRRzNGWE1xcVgzeFJ6b29jMlRiL3FZQ2VjR2J1bjRsZWxnYW9hOGd1NWh5QTdDMVBXeW04TTZpV0xYT25nLzhpUi9PcFZvN2RpQjBpWldFT25vZnRHRWtVMklsSVA1ZForLzQxMEw4eXZDL2Q1M1lrMGpKb2pYL1hFcEo&traceId=1",
+   "category": "watch",
+   "category_name": "Apple Watch",
+   "shipping": "24時間以内",
+   "model": "watchseries11",
+   "year": "",
+   "capacity": "",
+   "screen": "",
+   "color": "",
+   "memory": "",
+   "since": "2026-11-20"
   },
   {
    "part_number": "FEP64J/A",

@@ -1486,11 +1486,11 @@
  "2026-12-17": {
   "categories": {
    "homepod": 1,
-   "ipad": 76,
+   "ipad": 78,
    "iphone": 28,
-   "mac": 128,
-   "watch": 24
+   "mac": 127,
+   "watch": 29
   },
-  "total": 257
+  "total": 263
  }
 }
