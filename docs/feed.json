@@ -3,26 +3,15 @@
   "site": "apple",
   "site_name": "林檎ポチ",
   "site_url": "https://apple.netaful.jp/",
-  "generated": "2026-12-17T22:12:21+09:00",
+  "generated": "2026-12-17T23:12:29+09:00",
   "items": [
     {
-      "id": "apple:FU6R3J/A",
-      "title": "iPhone 15 Pro Max 256GB - ナチュラルチタニウム（SIMフリー）",
-      "url": "https://apple.netaful.jp/iphone/",
-      "date": "2026-12-17",
-      "note": "¥151,800",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-iphone-15-pro-max-naturaltitanium-202412?wid=800&hei=800&fmt=webp&qlt=90&.v=dkRYUzNIZktUUlpiYVJibmhmNTFOVUpNZ1R1L2lwTjc3NlN5K2tqbmltS2wzZ2l0Q2Y3RXpnREt1U2lXUUgvWXpUajVKU01WM09OMTRRWmJmVkVXaWhWb1BiTjRORlc1Y1lKU3JWempySkppWDFmWWZxbEJxaThCbHhMT0JIcnJmbW94YnYxc1YvNXZ4emJGL0IxNFp3&traceId=1",
-      "source": "apple",
-      "source_name": "林檎ポチ",
-      "icon": null
-    },
-    {
-      "id": "apple:G1CF4J/A",
-      "title": "Mac mini 10コアCPUと10コアGPUを搭載したApple M4チップ、10Gb Ethernet",
+      "id": "apple:G1CD5J/A",
+      "title": "Mac Studio 16コアCPUと40コアGPUを搭載したApple M4 Maxチップ",
       "url": "https://apple.netaful.jp/mac/",
       "date": "2026-12-17",
-      "note": "¥129,800",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mac-mini-202501?wid=800&hei=800&fmt=webp&qlt=90&.v=MUZqZ3JUM0g1Wk9tcDV3bml3ODVUVWwrTUt5M1dvbStMc2JKRWpJS0ZoMytZSlBBQkx6RDgwNDVIVmEySld6Tm0yRkkrVHUrOGtna0dDMk1MQVpsNjY1RDRKeWZrK3psTHgvVFlCTUF0dUU&traceId=1",
+      "note": "¥526,800",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mac-studio-202503?wid=800&hei=800&fmt=webp&qlt=90&.v=SHNkQVBCNFdPWW5Id3MyYjJjL2FJblVYUldZVGpRdm9BNTE3QzhtQTZabFVPamR0bXdENXdTSE94cTg0YXRNNktIUVAzR1RRbGMzNGFpcU5zWkpRNnZSMkhFYVFnRWh2ZTdTcGVQWVRHTTA&traceId=1",
       "source": "apple",
       "source_name": "林檎ポチ",
       "icon": null
@@ -221,6 +210,17 @@
       "date": "2026-12-17",
       "note": "¥12,800",
       "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-apple-pencil-usb-c?wid=800&hei=800&fmt=webp&qlt=90&.v=YjVWTjEyaWRNZ3BxOFBLOGNNLzlqUHJRZTFuZTRxb0dzOWZHZDhLVmpOMmVEL3lKSDg2bFdqdDJJSFNKbFlRNldGNWdLSCtaOGlPbUxiVHlFWlFtaGhySFg1MlprSWF0STdiLzVlYWNPVGs&traceId=1",
+      "source": "apple",
+      "source_name": "林檎ポチ",
+      "icon": null
+    },
+    {
+      "id": "apple:G1MY4J/A",
+      "title": "16インチMacBook Pro 18コアCPUと40コアGPUを搭載したApple M5 Maxチップ、Nano-textureディスプレイ - シルバー",
+      "url": "https://apple.netaful.jp/mac/",
+      "date": "2026-12-16",
+      "note": "¥805,800",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp16-m5-silver-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=TGFvMzVxTG1qaGZ0MGErRmlGQ3ZpVWttVlFCOEUrN0xiSDJ5REt1Z3lzK09wQXdCN3lGYWkxbXNwOVQ5K1pwWUR5ZVpDdUpVU08vSGU1ZXgwbmQ5Rm04eUdUdmRjVUdsdUVmZzJlSDc2WVk&traceId=1",
       "source": "apple",
       "source_name": "林檎ポチ",
       "icon": null

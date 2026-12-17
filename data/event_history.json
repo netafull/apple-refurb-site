@@ -24881,6 +24881,14 @@
    "price": 151800
   },
   {
+   "part_number": "FU6R3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 Pro Max 256GB - ナチュラルチタニウム（SIMフリー）[整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-17",
+   "price": 151800
+  },
+  {
    "part_number": "FU9D3J/A",
    "category": "mac",
    "title": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet",
@@ -24959,6 +24967,14 @@
    "kind": "sold_out",
    "date": "2026-12-17",
    "price": 419800
+  },
+  {
+   "part_number": "G1CD5J/A",
+   "category": "mac",
+   "title": "Mac Studio [整備済製品] 16コアCPUと40コアGPUを搭載したApple M4 Maxチップ",
+   "kind": "restock",
+   "date": "2026-12-17",
+   "price": 526800
   },
   {
    "part_number": "G1CEMJ/A",

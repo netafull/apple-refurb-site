@@ -15,24 +15,6 @@
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
  },
- "G1CF4J/A": {
-  "first_seen": "2026-11-07",
-  "first_seen_at": "2026-11-07T13:12:22+09:00",
-  "last_seen": "2026-12-17",
-  "title": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、10Gb Ethernet",
-  "category": "mac",
-  "price": 129800,
-  "price_history": [
-   [
-    "2026-11-07",
-    129800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null,
-  "restocked_at": "2026-12-17",
-  "restocked_at_at": "2026-12-17T21:12:27+09:00"
- },
  "FU9E3J/A": {
   "first_seen": "2026-08-04",
   "first_seen_at": "2026-08-04T12:52:56+09:00",
@@ -1446,6 +1428,28 @@
   "baseline": null,
   "restocked_at": "2026-12-17",
   "restocked_at_at": "2026-12-17T16:12:20+09:00"
+ },
+ "G1CD5J/A": {
+  "first_seen": "2026-08-04",
+  "first_seen_at": "2026-08-04T12:52:56+09:00",
+  "last_seen": "2026-12-17",
+  "title": "Mac Studio [整備済製品] 16コアCPUと40コアGPUを搭載したApple M4 Maxチップ",
+  "category": "mac",
+  "price": 526800,
+  "price_history": [
+   [
+    "2026-08-04",
+    554800
+   ],
+   [
+    "2026-08-26",
+    526800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-17",
+  "restocked_at_at": "2026-12-17T23:12:29+09:00"
  },
  "FGE64J/A": {
   "first_seen": "2026-07-30",
@@ -3709,28 +3713,6 @@
   "restocked_at": "2026-11-28",
   "restocked_at_at": "2026-11-28T08:12:21+09:00"
  },
- "FTML3J/A": {
-  "first_seen": "2026-08-06",
-  "first_seen_at": "2026-08-06T13:48:17+09:00",
-  "last_seen": "2026-12-17",
-  "title": "iPhone 15 128GB - ブルー（SIMフリー）[整備済製品]",
-  "category": "iphone",
-  "price": 99800,
-  "price_history": [
-   [
-    "2026-08-06",
-    90800
-   ],
-   [
-    "2026-09-11",
-    99800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null,
-  "restocked_at": "2026-12-15",
-  "restocked_at_at": "2026-12-15T13:12:28+09:00"
- },
  "FTMJ3J/A": {
   "first_seen": "2026-07-31",
   "last_seen": "2026-12-17",
@@ -3772,6 +3754,28 @@
   "sold_out_at": null,
   "baseline": null,
   "first_seen_at": "2026-07-31T12:00:00+09:00",
+  "restocked_at": "2026-12-15",
+  "restocked_at_at": "2026-12-15T13:12:28+09:00"
+ },
+ "FTML3J/A": {
+  "first_seen": "2026-08-06",
+  "first_seen_at": "2026-08-06T13:48:17+09:00",
+  "last_seen": "2026-12-17",
+  "title": "iPhone 15 128GB - ブルー（SIMフリー）[整備済製品]",
+  "category": "iphone",
+  "price": 99800,
+  "price_history": [
+   [
+    "2026-08-06",
+    90800
+   ],
+   [
+    "2026-09-11",
+    99800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
   "restocked_at": "2026-12-15",
   "restocked_at_at": "2026-12-15T13:12:28+09:00"
  },
@@ -4048,24 +4052,6 @@
   "first_seen_at": "2026-07-30T12:00:00+09:00",
   "restocked_at": "2026-11-18",
   "restocked_at_at": "2026-11-18T04:12:20+09:00"
- },
- "FU6R3J/A": {
-  "first_seen": "2026-07-31",
-  "last_seen": "2026-12-17",
-  "title": "iPhone 15 Pro Max 256GB - ナチュラルチタニウム（SIMフリー）[整備済製品]",
-  "category": "iphone",
-  "price": 151800,
-  "price_history": [
-   [
-    "2026-07-31",
-    151800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null,
-  "first_seen_at": "2026-07-31T12:00:00+09:00",
-  "restocked_at": "2026-12-17",
-  "restocked_at_at": "2026-12-17T22:12:21+09:00"
  },
  "FU6T3J/A": {
   "first_seen": "2026-07-31",
@@ -4866,6 +4852,42 @@
   "sold_out_at": null,
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
+ },
+ "G1CF4J/A": {
+  "first_seen": "2026-11-07",
+  "first_seen_at": "2026-11-07T13:12:22+09:00",
+  "last_seen": "2026-12-17",
+  "title": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、10Gb Ethernet",
+  "category": "mac",
+  "price": 129800,
+  "price_history": [
+   [
+    "2026-11-07",
+    129800
+   ]
+  ],
+  "sold_out_at": "2026-12-17",
+  "baseline": null,
+  "restocked_at": "2026-12-17",
+  "restocked_at_at": "2026-12-17T21:12:27+09:00"
+ },
+ "FU6R3J/A": {
+  "first_seen": "2026-07-31",
+  "last_seen": "2026-12-17",
+  "title": "iPhone 15 Pro Max 256GB - ナチュラルチタニウム（SIMフリー）[整備済製品]",
+  "category": "iphone",
+  "price": 151800,
+  "price_history": [
+   [
+    "2026-07-31",
+    151800
+   ]
+  ],
+  "sold_out_at": "2026-12-17",
+  "baseline": null,
+  "first_seen_at": "2026-07-31T12:00:00+09:00",
+  "restocked_at": "2026-12-17",
+  "restocked_at_at": "2026-12-17T22:12:21+09:00"
  },
  "FDV94J/A": {
   "first_seen": "2026-07-30",
@@ -9756,28 +9778,6 @@
   "baseline": null,
   "restocked_at": "2026-11-15",
   "restocked_at_at": "2026-11-15T11:12:22+09:00"
- },
- "G1CD5J/A": {
-  "first_seen": "2026-08-04",
-  "first_seen_at": "2026-08-04T12:52:56+09:00",
-  "last_seen": "2026-11-17",
-  "title": "Mac Studio [整備済製品] 16コアCPUと40コアGPUを搭載したApple M4 Maxチップ",
-  "category": "mac",
-  "price": 526800,
-  "price_history": [
-   [
-    "2026-08-04",
-    554800
-   ],
-   [
-    "2026-08-26",
-    526800
-   ]
-  ],
-  "sold_out_at": "2026-11-17",
-  "baseline": null,
-  "restocked_at": "2026-11-17",
-  "restocked_at_at": "2026-11-17T12:12:20+09:00"
  },
  "FU973J/A": {
   "first_seen": "2026-08-04",
