@@ -24681,6 +24681,14 @@
    "price": 50800
   },
   {
+   "part_number": "FDEW4J/A",
+   "category": "homepod",
+   "title": "HomePod（第2世代）[整備済製品] - ミッドナイト",
+   "kind": "sold_out",
+   "date": "2026-12-17",
+   "price": 50800
+  },
+  {
    "part_number": "FDH84J/A",
    "category": "mac",
    "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
@@ -24719,6 +24727,14 @@
    "kind": "sold_out",
    "date": "2026-12-17",
    "price": 223800
+  },
+  {
+   "part_number": "FDVK4J/A",
+   "category": "mac",
+   "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト",
+   "kind": "sold_out",
+   "date": "2026-12-17",
+   "price": 270800
   },
   {
    "part_number": "FEQU4J/A",
@@ -24815,6 +24831,14 @@
    "kind": "sold_out",
    "date": "2026-12-17",
    "price": 253800
+  },
+  {
+   "part_number": "G1MW0J/A",
+   "category": "mac",
+   "title": "16インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ、Nano-textureディスプレイ - シルバー",
+   "kind": "sold_out",
+   "date": "2026-12-17",
+   "price": 556800
   },
   {
    "part_number": "G1N00J/A",

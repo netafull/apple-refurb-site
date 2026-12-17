@@ -537,24 +537,6 @@
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
  },
- "FDVK4J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-17",
-  "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト",
-  "category": "mac",
-  "price": 270800,
-  "price_history": [
-   [
-    "2026-07-30",
-    270800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-12-16",
-  "restocked_at_at": "2026-12-16T15:12:30+09:00"
- },
  "FDVT4J/A": {
   "first_seen": "2026-07-30",
   "last_seen": "2026-12-17",
@@ -1446,22 +1428,6 @@
   "first_seen_at": "2026-07-30T12:00:00+09:00",
   "restocked_at": "2026-08-18",
   "restocked_at_at": "2026-08-18T01:44:24+09:00"
- },
- "G1MW0J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-17",
-  "title": "16インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ、Nano-textureディスプレイ - シルバー",
-  "category": "mac",
-  "price": 556800,
-  "price_history": [
-   [
-    "2026-07-30",
-    556800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00"
  },
  "G1KK4J/A": {
   "first_seen": "2026-08-25",
@@ -4829,24 +4795,6 @@
   "restocked_at": "2026-12-17",
   "restocked_at_at": "2026-12-17T12:12:21+09:00"
  },
- "FDEW4J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-17",
-  "title": "HomePod（第2世代）[整備済製品] - ミッドナイト",
-  "category": "homepod",
-  "price": 50800,
-  "price_history": [
-   [
-    "2026-07-30",
-    50800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-12-17",
-  "restocked_at_at": "2026-12-17T13:12:20+09:00"
- },
  "FDEY4J/A": {
   "first_seen": "2026-07-30",
   "last_seen": "2026-12-17",
@@ -4862,6 +4810,58 @@
   "sold_out_at": null,
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
+ },
+ "FDVK4J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-17",
+  "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト",
+  "category": "mac",
+  "price": 270800,
+  "price_history": [
+   [
+    "2026-07-30",
+    270800
+   ]
+  ],
+  "sold_out_at": "2026-12-17",
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-16",
+  "restocked_at_at": "2026-12-16T15:12:30+09:00"
+ },
+ "G1MW0J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-17",
+  "title": "16インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ、Nano-textureディスプレイ - シルバー",
+  "category": "mac",
+  "price": 556800,
+  "price_history": [
+   [
+    "2026-07-30",
+    556800
+   ]
+  ],
+  "sold_out_at": "2026-12-17",
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00"
+ },
+ "FDEW4J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-17",
+  "title": "HomePod（第2世代）[整備済製品] - ミッドナイト",
+  "category": "homepod",
+  "price": 50800,
+  "price_history": [
+   [
+    "2026-07-30",
+    50800
+   ]
+  ],
+  "sold_out_at": "2026-12-17",
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-17",
+  "restocked_at_at": "2026-12-17T13:12:20+09:00"
  },
  "FDH84J/A": {
   "first_seen": "2026-07-30",

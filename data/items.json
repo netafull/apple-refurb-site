@@ -1,24 +1,7 @@
 {
- "generated_at": "2026-12-17T13:12:20+09:00",
- "count": 265,
+ "generated_at": "2026-12-17T14:12:22+09:00",
+ "count": 262,
  "items": [
-  {
-   "part_number": "FDEW4J/A",
-   "title": "HomePod（第2世代）[整備済製品] - ミッドナイト",
-   "price": 50800,
-   "url": "https://www.apple.com/jp/shop/product/fdew4j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-homepod-midnight-202305?wid=800&hei=800&fmt=webp&qlt=90&.v=cmFobXVvclUvREQ5SHMrcFIwLzBvM2o3RDBnMGN4NXM2L0VLS3VPK2UyUnNOODhnSjhaWkRCNnpWVzlJdWpGdjl4VGJTa0Z6K25XajlIZ3dxUWxxaFk0THErenZpejRFN0FLVEdjWEFsdmc&traceId=1",
-   "category": "homepod",
-   "category_name": "HomePod",
-   "shipping": "24時間以内",
-   "model": "",
-   "year": "",
-   "capacity": "",
-   "screen": "",
-   "color": "midnight",
-   "memory": "",
-   "since": "2026-07-30"
-  },
   {
    "part_number": "FDEY4J/A",
    "title": "HomePod（第2世代）[整備済製品] - ホワイト",
@@ -2672,23 +2655,6 @@
    "since": "2026-08-25"
   },
   {
-   "part_number": "G1MW0J/A",
-   "title": "16インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ、Nano-textureディスプレイ - シルバー",
-   "price": 556800,
-   "url": "https://www.apple.com/jp/shop/product/g1mw0j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp16-m5-silver-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=TGFvMzVxTG1qaGZ0MGErRmlGQ3ZpVWttVlFCOEUrN0xiSDJ5REt1Z3lzK09wQXdCN3lGYWkxbXNwOVQ5K1pwWUR5ZVpDdUpVU08vSGU1ZXgwbmQ5Rm04eUdUdmRjVUdsdUVmZzJlSDc2WVk&traceId=1",
-   "category": "mac",
-   "category_name": "Mac",
-   "shipping": "24時間以内",
-   "model": "macbookpro",
-   "year": "2026",
-   "capacity": "1tb",
-   "screen": "16inch",
-   "color": "silver",
-   "memory": "48gb",
-   "since": "2026-07-30"
-  },
-  {
    "part_number": "FX2V3J/A",
    "title": "16インチMacBook Pro [整備済製品] 14コアCPUと32コアGPUを搭載したApple M4 Maxチップ - シルバー",
    "price": 549800,
@@ -3501,23 +3467,6 @@
    "capacity": "1tb",
    "screen": "15inch",
    "color": "silver",
-   "memory": "16gb",
-   "since": "2026-07-30"
-  },
-  {
-   "part_number": "FDVK4J/A",
-   "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト",
-   "price": 270800,
-   "url": "https://www.apple.com/jp/shop/product/fdvk4j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba15-m5-midnight-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=RzRDeEhDSzJOVmhSUDI1ZktlVUQ3VzRmWUN2dytQNlNRK0RPVlA1N2Y3N05PUGtsSXhYYzQzWGhCbHQ5VVJhS0ZXZzlzM2cwVmJseGdsS3RYT09za3N2bUhydGh0ZkR5VStUeFJQakFuU1IrYWpGdS9XeFgvbS9ITnNYOEhYaG4&traceId=1",
-   "category": "mac",
-   "category_name": "Mac",
-   "shipping": "24時間以内",
-   "model": "macbookair",
-   "year": "2026",
-   "capacity": "1tb",
-   "screen": "15inch",
-   "color": "midnight",
    "memory": "16gb",
    "since": "2026-07-30"
   },
