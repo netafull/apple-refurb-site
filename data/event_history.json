@@ -24793,6 +24793,22 @@
    "price": 73800
   },
   {
+   "part_number": "FTUC3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 Pro 256GB - ブラックチタニウム（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-17",
+   "price": 134800
+  },
+  {
+   "part_number": "FU0X3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 Plus 512GB - グリーン（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-17",
+   "price": 156800
+  },
+  {
    "part_number": "FU9D3J/A",
    "category": "mac",
    "title": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet",
@@ -25001,6 +25017,14 @@
    "price": 329800
   },
   {
+   "part_number": "G1KZLJ/A",
+   "category": "mac",
+   "title": "Mac mini [整備済製品] 12コアCPUと16コアGPUを搭載したApple M4 Proチップ、ギガビットEthernet",
+   "kind": "sold_out",
+   "date": "2026-12-17",
+   "price": 329800
+  },
+  {
    "part_number": "G1KZNJ/A",
    "category": "mac",
    "title": "Mac mini [整備済製品] 12コアCPUと16コアGPUを搭載したApple M4 Proチップ、ギガビットEthernet",
@@ -25077,6 +25101,14 @@
    "category": "mac",
    "title": "16インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ、Nano-textureディスプレイ - スペースブラック",
    "kind": "restock",
+   "date": "2026-12-17",
+   "price": 693800
+  },
+  {
+   "part_number": "G1N08J/A",
+   "category": "mac",
+   "title": "16インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ、Nano-textureディスプレイ - スペースブラック",
+   "kind": "sold_out",
    "date": "2026-12-17",
    "price": 693800
   }
