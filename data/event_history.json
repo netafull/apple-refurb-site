@@ -25289,6 +25289,14 @@
    "price": 267800
   },
   {
+   "part_number": "FYDR3J/A",
+   "category": "iphone",
+   "title": "iPhone 16 128GB - ホワイト（SIMフリー）[整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-18",
+   "price": 114800
+  },
+  {
    "part_number": "G1CD5J/A",
    "category": "mac",
    "title": "Mac Studio [整備済製品] 16コアCPUと40コアGPUを搭載したApple M4 Maxチップ",
@@ -25303,6 +25311,14 @@
    "kind": "sold_out",
    "date": "2026-12-18",
    "price": 405800
+  },
+  {
+   "part_number": "G1KZDJ/A",
+   "category": "mac",
+   "title": "Mac mini [整備済製品] 14コアCPUと20コアGPUを搭載したApple M4 Proチップ、10Gb Ethernet",
+   "kind": "sold_out",
+   "date": "2026-12-18",
+   "price": 375800
   }
  ]
 }
