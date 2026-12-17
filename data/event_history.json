@@ -24897,10 +24897,34 @@
    "price": 221800
   },
   {
+   "part_number": "G1CG1J/A",
+   "category": "mac",
+   "title": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet",
+   "kind": "sold_out",
+   "date": "2026-12-17",
+   "price": 221800
+  },
+  {
+   "part_number": "G1E22J/A",
+   "category": "mac",
+   "title": "24インチiMac [整備済製品] 8コアCPUと8コアGPUを搭載したApple M4チップ - シルバー",
+   "kind": "sold_out",
+   "date": "2026-12-17",
+   "price": 273800
+  },
+  {
    "part_number": "G1JV1J/A",
    "category": "mac",
    "title": "Mac mini [整備済製品] 12コアCPUと16コアGPUを搭載したApple M4 Proチップ、ギガビットEthernet",
    "kind": "restock",
+   "date": "2026-12-17",
+   "price": 375800
+  },
+  {
+   "part_number": "G1JV1J/A",
+   "category": "mac",
+   "title": "Mac mini [整備済製品] 12コアCPUと16コアGPUを搭載したApple M4 Proチップ、ギガビットEthernet",
+   "kind": "sold_out",
    "date": "2026-12-17",
    "price": 375800
   },
@@ -24945,6 +24969,14 @@
    "price": 251800
   },
   {
+   "part_number": "G1JX1J/A",
+   "category": "mac",
+   "title": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet",
+   "kind": "sold_out",
+   "date": "2026-12-17",
+   "price": 251800
+  },
+  {
    "part_number": "G1KZCJ/A",
    "category": "mac",
    "title": "Mac mini [整備済製品] 14コアCPUと20コアGPUを搭載したApple M4 Proチップ、ギガビットEthernet",
@@ -24973,6 +25005,14 @@
    "category": "mac",
    "title": "Mac mini [整備済製品] 12コアCPUと16コアGPUを搭載したApple M4 Proチップ、ギガビットEthernet",
    "kind": "arrival",
+   "date": "2026-12-17",
+   "price": 390800
+  },
+  {
+   "part_number": "G1KZNJ/A",
+   "category": "mac",
+   "title": "Mac mini [整備済製品] 12コアCPUと16コアGPUを搭載したApple M4 Proチップ、ギガビットEthernet",
+   "kind": "sold_out",
    "date": "2026-12-17",
    "price": 390800
   },
@@ -25031,6 +25071,14 @@
    "kind": "sold_out",
    "date": "2026-12-17",
    "price": 556800
+  },
+  {
+   "part_number": "G1N08J/A",
+   "category": "mac",
+   "title": "16インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ、Nano-textureディスプレイ - スペースブラック",
+   "kind": "restock",
+   "date": "2026-12-17",
+   "price": 693800
   }
  ]
 }
