@@ -25263,6 +25263,14 @@
    "kind": "sold_out",
    "date": "2026-12-17",
    "price": 744800
+  },
+  {
+   "part_number": "G1CD5J/A",
+   "category": "mac",
+   "title": "Mac Studio [整備済製品] 16コアCPUと40コアGPUを搭載したApple M4 Maxチップ",
+   "kind": "sold_out",
+   "date": "2026-12-18",
+   "price": 526800
   }
  ]
 }
