@@ -15,23 +15,23 @@
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
  },
- "FU9D3J/A": {
-  "first_seen": "2026-08-04",
-  "first_seen_at": "2026-08-04T12:52:56+09:00",
+ "G1CF4J/A": {
+  "first_seen": "2026-11-07",
+  "first_seen_at": "2026-11-07T13:12:22+09:00",
   "last_seen": "2026-12-17",
-  "title": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet",
+  "title": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、10Gb Ethernet",
   "category": "mac",
-  "price": 114800,
+  "price": 129800,
   "price_history": [
    [
-    "2026-08-04",
-    114800
+    "2026-11-07",
+    129800
    ]
   ],
   "sold_out_at": null,
   "baseline": null,
   "restocked_at": "2026-12-17",
-  "restocked_at_at": "2026-12-17T16:12:20+09:00"
+  "restocked_at_at": "2026-12-17T21:12:27+09:00"
  },
  "FU9E3J/A": {
   "first_seen": "2026-08-04",
@@ -74,24 +74,6 @@
   "first_seen_at": "2026-09-09T17:42:19+09:00",
   "last_seen": "2026-12-17",
   "title": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、10Gb Ethernet",
-  "category": "mac",
-  "price": 190800,
-  "price_history": [
-   [
-    "2026-09-09",
-    190800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null,
-  "restocked_at": "2026-12-17",
-  "restocked_at_at": "2026-12-17T16:12:20+09:00"
- },
- "G1CF7J/A": {
-  "first_seen": "2026-09-09",
-  "first_seen_at": "2026-09-09T17:42:19+09:00",
-  "last_seen": "2026-12-17",
-  "title": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet",
   "category": "mac",
   "price": 190800,
   "price_history": [
@@ -1275,28 +1257,6 @@
   "sold_out_at": null,
   "baseline": null
  },
- "G1CD0J/A": {
-  "first_seen": "2026-08-04",
-  "first_seen_at": "2026-08-04T12:52:56+09:00",
-  "last_seen": "2026-12-17",
-  "title": "Mac Studio [整備済製品] 16コアCPUと40コアGPUを搭載したApple M4 Maxチップ",
-  "category": "mac",
-  "price": 419800,
-  "price_history": [
-   [
-    "2026-08-04",
-    447800
-   ],
-   [
-    "2026-08-26",
-    419800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null,
-  "restocked_at": "2026-12-17",
-  "restocked_at_at": "2026-12-17T20:12:22+09:00"
- },
  "G1JV8J/A": {
   "first_seen": "2026-09-09",
   "first_seen_at": "2026-09-09T17:42:19+09:00",
@@ -1940,22 +1900,6 @@
    [
     "2026-11-04",
     723800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null
- },
- "G1N20J/A": {
-  "first_seen": "2026-08-12",
-  "first_seen_at": "2026-08-12T15:40:52+09:00",
-  "last_seen": "2026-12-17",
-  "title": "16インチMacBook Pro [整備済製品] 18コアCPUと40コアGPUを搭載したApple M5 Maxチップ、Nano-textureディスプレイ - スペースブラック",
-  "category": "mac",
-  "price": 744800,
-  "price_history": [
-   [
-    "2026-08-12",
-    744800
    ]
   ],
   "sold_out_at": null,
@@ -3837,6 +3781,28 @@
   "restocked_at": "2026-11-28",
   "restocked_at_at": "2026-11-28T08:12:21+09:00"
  },
+ "FTML3J/A": {
+  "first_seen": "2026-08-06",
+  "first_seen_at": "2026-08-06T13:48:17+09:00",
+  "last_seen": "2026-12-17",
+  "title": "iPhone 15 128GB - ブルー（SIMフリー）[整備済製品]",
+  "category": "iphone",
+  "price": 99800,
+  "price_history": [
+   [
+    "2026-08-06",
+    90800
+   ],
+   [
+    "2026-09-11",
+    99800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-15",
+  "restocked_at_at": "2026-12-15T13:12:28+09:00"
+ },
  "FTMJ3J/A": {
   "first_seen": "2026-07-31",
   "last_seen": "2026-12-17",
@@ -3878,28 +3844,6 @@
   "sold_out_at": null,
   "baseline": null,
   "first_seen_at": "2026-07-31T12:00:00+09:00",
-  "restocked_at": "2026-12-15",
-  "restocked_at_at": "2026-12-15T13:12:28+09:00"
- },
- "FTML3J/A": {
-  "first_seen": "2026-08-06",
-  "first_seen_at": "2026-08-06T13:48:17+09:00",
-  "last_seen": "2026-12-17",
-  "title": "iPhone 15 128GB - ブルー（SIMフリー）[整備済製品]",
-  "category": "iphone",
-  "price": 99800,
-  "price_history": [
-   [
-    "2026-08-06",
-    90800
-   ],
-   [
-    "2026-09-11",
-    99800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null,
   "restocked_at": "2026-12-15",
   "restocked_at_at": "2026-12-15T13:12:28+09:00"
  },
@@ -4261,24 +4205,6 @@
   "restocked_at": "2026-12-17",
   "restocked_at_at": "2026-12-17T18:12:20+09:00"
  },
- "FYE23J/A": {
-  "first_seen": "2026-10-09",
-  "first_seen_at": "2026-10-09T18:42:40+09:00",
-  "last_seen": "2026-12-17",
-  "title": "iPhone 16 512GB - ブラック（SIMフリー）[整備済製品]",
-  "category": "iphone",
-  "price": 156800,
-  "price_history": [
-   [
-    "2026-10-09",
-    156800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null,
-  "restocked_at": "2026-12-15",
-  "restocked_at_at": "2026-12-15T13:12:28+09:00"
- },
  "FU6U3J/A": {
   "first_seen": "2026-08-21",
   "first_seen_at": "2026-08-21T14:46:20+09:00",
@@ -4451,24 +4377,6 @@
   "price_history": [
    [
     "2026-09-11",
-    35800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null,
-  "restocked_at": "2026-11-27",
-  "restocked_at_at": "2026-11-27T12:12:28+09:00"
- },
- "FEH94J/A": {
-  "first_seen": "2026-08-14",
-  "first_seen_at": "2026-08-14T13:59:18+09:00",
-  "last_seen": "2026-12-17",
-  "title": "Apple Watch SE 3（GPSモデル）- 40mmミッドナイトアルミニウムケースとS/Mミッドナイトスポーツバンド [整備済製品]",
-  "category": "watch",
-  "price": 35800,
-  "price_history": [
-   [
-    "2026-08-14",
     35800
    ]
   ],
@@ -5035,23 +4943,115 @@
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
  },
- "G1CF4J/A": {
-  "first_seen": "2026-11-07",
-  "first_seen_at": "2026-11-07T13:12:22+09:00",
+ "FU9D3J/A": {
+  "first_seen": "2026-08-04",
+  "first_seen_at": "2026-08-04T12:52:56+09:00",
   "last_seen": "2026-12-17",
-  "title": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、10Gb Ethernet",
+  "title": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet",
   "category": "mac",
-  "price": 129800,
+  "price": 114800,
   "price_history": [
    [
-    "2026-11-07",
-    129800
+    "2026-08-04",
+    114800
    ]
   ],
   "sold_out_at": "2026-12-17",
   "baseline": null,
   "restocked_at": "2026-12-17",
   "restocked_at_at": "2026-12-17T16:12:20+09:00"
+ },
+ "G1CF7J/A": {
+  "first_seen": "2026-09-09",
+  "first_seen_at": "2026-09-09T17:42:19+09:00",
+  "last_seen": "2026-12-17",
+  "title": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet",
+  "category": "mac",
+  "price": 190800,
+  "price_history": [
+   [
+    "2026-09-09",
+    190800
+   ]
+  ],
+  "sold_out_at": "2026-12-17",
+  "baseline": null,
+  "restocked_at": "2026-12-17",
+  "restocked_at_at": "2026-12-17T16:12:20+09:00"
+ },
+ "G1CD0J/A": {
+  "first_seen": "2026-08-04",
+  "first_seen_at": "2026-08-04T12:52:56+09:00",
+  "last_seen": "2026-12-17",
+  "title": "Mac Studio [整備済製品] 16コアCPUと40コアGPUを搭載したApple M4 Maxチップ",
+  "category": "mac",
+  "price": 419800,
+  "price_history": [
+   [
+    "2026-08-04",
+    447800
+   ],
+   [
+    "2026-08-26",
+    419800
+   ]
+  ],
+  "sold_out_at": "2026-12-17",
+  "baseline": null,
+  "restocked_at": "2026-12-17",
+  "restocked_at_at": "2026-12-17T20:12:22+09:00"
+ },
+ "G1N20J/A": {
+  "first_seen": "2026-08-12",
+  "first_seen_at": "2026-08-12T15:40:52+09:00",
+  "last_seen": "2026-12-17",
+  "title": "16インチMacBook Pro [整備済製品] 18コアCPUと40コアGPUを搭載したApple M5 Maxチップ、Nano-textureディスプレイ - スペースブラック",
+  "category": "mac",
+  "price": 744800,
+  "price_history": [
+   [
+    "2026-08-12",
+    744800
+   ]
+  ],
+  "sold_out_at": "2026-12-17",
+  "baseline": null
+ },
+ "FYE23J/A": {
+  "first_seen": "2026-10-09",
+  "first_seen_at": "2026-10-09T18:42:40+09:00",
+  "last_seen": "2026-12-17",
+  "title": "iPhone 16 512GB - ブラック（SIMフリー）[整備済製品]",
+  "category": "iphone",
+  "price": 156800,
+  "price_history": [
+   [
+    "2026-10-09",
+    156800
+   ]
+  ],
+  "sold_out_at": "2026-12-17",
+  "baseline": null,
+  "restocked_at": "2026-12-15",
+  "restocked_at_at": "2026-12-15T13:12:28+09:00"
+ },
+ "FEH94J/A": {
+  "first_seen": "2026-08-14",
+  "first_seen_at": "2026-08-14T13:59:18+09:00",
+  "last_seen": "2026-12-17",
+  "title": "Apple Watch SE 3（GPSモデル）- 40mmミッドナイトアルミニウムケースとS/Mミッドナイトスポーツバンド [整備済製品]",
+  "category": "watch",
+  "price": 35800,
+  "price_history": [
+   [
+    "2026-08-14",
+    35800
+   ]
+  ],
+  "sold_out_at": "2026-12-17",
+  "baseline": null,
+  "restocked_at": "2026-11-27",
+  "restocked_at_at": "2026-11-27T12:12:28+09:00"
  },
  "G1CF9J/A": {
   "first_seen": "2026-08-26",

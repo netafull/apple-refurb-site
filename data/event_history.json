@@ -24769,6 +24769,14 @@
    "price": 270800
   },
   {
+   "part_number": "FEH94J/A",
+   "category": "watch",
+   "title": "Apple Watch SE 3（GPSモデル）- 40mmミッドナイトアルミニウムケースとS/Mミッドナイトスポーツバンド [整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-17",
+   "price": 35800
+  },
+  {
    "part_number": "FEQU4J/A",
    "category": "watch",
    "title": "Apple Watch Series 11（GPSモデル）- 42mmジェットブラックアルミニウムケースとM/Lブラックスポーツバンド [整備済製品]",
@@ -24841,6 +24849,14 @@
    "price": 114800
   },
   {
+   "part_number": "FU9D3J/A",
+   "category": "mac",
+   "title": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet",
+   "kind": "sold_out",
+   "date": "2026-12-17",
+   "price": 114800
+  },
+  {
    "part_number": "FU9E3J/A",
    "category": "mac",
    "title": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet",
@@ -24879,6 +24895,14 @@
    "kind": "restock",
    "date": "2026-12-17",
    "price": 90800
+  },
+  {
+   "part_number": "FYE23J/A",
+   "category": "iphone",
+   "title": "iPhone 16 512GB - ブラック（SIMフリー）[整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-17",
+   "price": 156800
   },
   {
    "part_number": "G1CD0J/A",
@@ -24933,6 +24957,14 @@
    "category": "mac",
    "title": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet",
    "kind": "restock",
+   "date": "2026-12-17",
+   "price": 190800
+  },
+  {
+   "part_number": "G1CF7J/A",
+   "category": "mac",
+   "title": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet",
+   "kind": "sold_out",
    "date": "2026-12-17",
    "price": 190800
   },
@@ -25159,6 +25191,14 @@
    "kind": "sold_out",
    "date": "2026-12-17",
    "price": 693800
+  },
+  {
+   "part_number": "G1N20J/A",
+   "category": "mac",
+   "title": "16インチMacBook Pro [整備済製品] 18コアCPUと40コアGPUを搭載したApple M5 Maxチップ、Nano-textureディスプレイ - スペースブラック",
+   "kind": "sold_out",
+   "date": "2026-12-17",
+   "price": 744800
   }
  ]
 }
