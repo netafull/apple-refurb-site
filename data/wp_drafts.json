@@ -23,7 +23,7 @@
  },
  "2026-12-18": {
   "iphone": {
-   "attempts": 2,
+   "attempts": 3,
    "failed": true,
    "failure_notified": true
   },
