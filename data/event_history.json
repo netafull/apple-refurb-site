@@ -25393,6 +25393,14 @@
    "price": 156800
   },
   {
+   "part_number": "FU9E3J/A",
+   "category": "mac",
+   "title": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet",
+   "kind": "sold_out",
+   "date": "2026-12-18",
+   "price": 144800
+  },
+  {
    "part_number": "FVXU3J/A",
    "category": "ipad",
    "title": "13インチiPad Pro（M4）Wi-Fi + Cellular 512GB（標準ガラス搭載）- スペースブラック [整備済製品]",
@@ -25471,6 +25479,14 @@
    "kind": "sold_out",
    "date": "2026-12-18",
    "price": 375800
+  },
+  {
+   "part_number": "G1L54J/A",
+   "category": "mac",
+   "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト",
+   "kind": "restock",
+   "date": "2026-12-18",
+   "price": 527800
   },
   {
    "part_number": "G1MY4J/A",
