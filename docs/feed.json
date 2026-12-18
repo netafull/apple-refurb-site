@@ -3,7 +3,7 @@
   "site": "apple",
   "site_name": "林檎ポチ",
   "site_url": "https://apple.netaful.jp/",
-  "generated": "2026-12-18T10:12:22+09:00",
+  "generated": "2026-12-18T11:12:20+09:00",
   "items": [
     {
       "id": "apple:G1N00J/A",
@@ -17,23 +17,23 @@
       "icon": null
     },
     {
-      "id": "apple:FHFE4J/A",
-      "title": "MacBook Neo Apple A18 Pro チップ、Touch ID - シトラス",
-      "url": "https://apple.netaful.jp/mac/",
-      "date": "2026-12-18",
-      "note": "¥116,800",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mac-neo-a18-pro-citrus-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=VFV6RG10eUMvaGwrUDMrSzU2QS8xYWpuTGF1UmZlWm1DcjRzeXRHRjdCWDhnQUluTWJMZ2VwalpRSFRFOWUxSEl3b0s2NGZJaTNFMHFCa1lhUnljaE92MHhUK1hWTUpnN0poZDNVWCtHMXBBTXV1QjdZaWlad1FOUExYQ0F4MXo&traceId=1",
-      "source": "apple",
-      "source_name": "林檎ポチ",
-      "icon": null
-    },
-    {
       "id": "apple:FHFC4J/A",
       "title": "MacBook Neo Apple A18 Pro チップ、Touch ID - シルバー",
       "url": "https://apple.netaful.jp/mac/",
       "date": "2026-12-18",
       "note": "¥116,800",
       "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mac-neo-a18-pro-silver-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=VFV6RG10eUMvaGwrUDMrSzU2QS8xYllDQUIwMnV0STF0WFRmN05vUUc0cjhnQUluTWJMZ2VwalpRSFRFOWUxSEl3b0s2NGZJaTNFMHFCa1lhUnljaE92MHhUK1hWTUpnN0poZDNVWCtHMXFJa1Evbk5jTUkvY1BFNEk1c3RMc3Q&traceId=1",
+      "source": "apple",
+      "source_name": "林檎ポチ",
+      "icon": null
+    },
+    {
+      "id": "apple:FHFE4J/A",
+      "title": "MacBook Neo Apple A18 Pro チップ、Touch ID - シトラス",
+      "url": "https://apple.netaful.jp/mac/",
+      "date": "2026-12-18",
+      "note": "¥116,800",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mac-neo-a18-pro-citrus-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=VFV6RG10eUMvaGwrUDMrSzU2QS8xYWpuTGF1UmZlWm1DcjRzeXRHRjdCWDhnQUluTWJMZ2VwalpRSFRFOWUxSEl3b0s2NGZJaTNFMHFCa1lhUnljaE92MHhUK1hWTUpnN0poZDNVWCtHMXBBTXV1QjdZaWlad1FOUExYQ0F4MXo&traceId=1",
       "source": "apple",
       "source_name": "林檎ポチ",
       "icon": null
@@ -160,17 +160,6 @@
       "icon": null
     },
     {
-      "id": "apple:G1CF1J/A",
-      "title": "Mac mini 10コアCPUと10コアGPUを搭載したApple M4チップ、10Gb Ethernet",
-      "url": "https://apple.netaful.jp/mac/",
-      "date": "2026-12-17",
-      "note": "¥190,800",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mac-mini-202501?wid=800&hei=800&fmt=webp&qlt=90&.v=MUZqZ3JUM0g1Wk9tcDV3bml3ODVUVWwrTUt5M1dvbStMc2JKRWpJS0ZoMytZSlBBQkx6RDgwNDVIVmEySld6Tm0yRkkrVHUrOGtna0dDMk1MQVpsNjY1RDRKeWZrK3psTHgvVFlCTUF0dUU&traceId=1",
-      "source": "apple",
-      "source_name": "林檎ポチ",
-      "icon": null
-    },
-    {
       "id": "apple:FCYT4J/A",
       "title": "Mac mini 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet",
       "url": "https://apple.netaful.jp/mac/",
@@ -221,6 +210,17 @@
       "date": "2026-12-17",
       "note": "¥91,800",
       "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-42-s11-titanium-slate-sport-band-black?wid=800&hei=800&fmt=webp&qlt=90&.v=NzVha2V6YWNaaHFoVzJsQWNOZ05KWTZwOGFiQ1NXWDNOWkJxemJMdGVCa2NrUTZaU1hROHVrdS9MNG5rTy9nRGpxUU1BZThoV290WnJLZlUvZm1hV0E4bm1RcmlWRWp2eDN1WHNkSjNmUmFXTkF2MnVzS2NVMWtXSXJhTEZqQW0&traceId=1",
+      "source": "apple",
+      "source_name": "林檎ポチ",
+      "icon": null
+    },
+    {
+      "id": "apple:FFC24J/A",
+      "title": "Apple Watch Series 11（GPS + Cellularモデル）- 46mmジェットブラックアルミニウムケースとS/Mブラックスポーツバンド",
+      "url": "https://apple.netaful.jp/watch/",
+      "date": "2026-12-17",
+      "note": "¥73,800",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-46-s11-alum-jet-sport-band-black?wid=800&hei=800&fmt=webp&qlt=90&.v=Q2hsSWF4YmFoait0ZmZ1WHI5SkpKTTIrb0FJM2hvRXB1b3gvSERZUVQ2UVMwQSs0cWdQTzI1T0ZSTmY3R0MvaUY3cFI4SHFCYnV6YVp0cE9qSWUyZm9Fc3FPdm9zdnlHbVlONW9hcU1heEdnSFdCcWl1VWRCTlluNldPL3cxTGQ&traceId=1",
       "source": "apple",
       "source_name": "林檎ポチ",
       "icon": null

@@ -25345,6 +25345,22 @@
    "price": 116800
   },
   {
+   "part_number": "FNXD3J/A",
+   "category": "ipad",
+   "title": "11インチiPad Pro Wi-Fi 128GB - スペースグレイ（第4世代）[整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-18",
+   "price": 124800
+  },
+  {
+   "part_number": "FVXU3J/A",
+   "category": "ipad",
+   "title": "13インチiPad Pro（M4）Wi-Fi + Cellular 512GB（標準ガラス搭載）- スペースブラック [整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-18",
+   "price": 270800
+  },
+  {
    "part_number": "FX2T3J/A",
    "category": "mac",
    "title": "16インチMacBook Pro [整備済製品] 14コアCPUと20コアGPUを搭載したApple M4 Proチップ - シルバー",
@@ -25369,12 +25385,28 @@
    "price": 114800
   },
   {
+   "part_number": "FYGY3J/A",
+   "category": "ipad",
+   "title": "iPad mini（A17 Pro）Wi‑Fi 512GB - スペースグレイ [整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-18",
+   "price": 128800
+  },
+  {
    "part_number": "G1CD5J/A",
    "category": "mac",
    "title": "Mac Studio [整備済製品] 16コアCPUと40コアGPUを搭載したApple M4 Maxチップ",
    "kind": "sold_out",
    "date": "2026-12-18",
    "price": 526800
+  },
+  {
+   "part_number": "G1CF1J/A",
+   "category": "mac",
+   "title": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、10Gb Ethernet",
+   "kind": "sold_out",
+   "date": "2026-12-18",
+   "price": 190800
   },
   {
    "part_number": "G1JV7J/A",
@@ -25391,6 +25423,14 @@
    "kind": "sold_out",
    "date": "2026-12-18",
    "price": 375800
+  },
+  {
+   "part_number": "G1MY4J/A",
+   "category": "mac",
+   "title": "16インチMacBook Pro [整備済製品] 18コアCPUと40コアGPUを搭載したApple M5 Maxチップ、Nano-textureディスプレイ - シルバー",
+   "kind": "sold_out",
+   "date": "2026-12-18",
+   "price": 805800
   },
   {
    "part_number": "G1N00J/A",
