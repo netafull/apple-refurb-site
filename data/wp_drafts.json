@@ -22,6 +22,11 @@
   }
  },
  "2026-12-18": {
+  "iphone": {
+   "attempts": 1,
+   "failed": true,
+   "failure_notified": true
+  },
   "mac": {
    "post_id": 219504
   }
