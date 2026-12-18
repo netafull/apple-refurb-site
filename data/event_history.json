@@ -25607,6 +25607,14 @@
    "kind": "restock",
    "date": "2026-12-19",
    "price": 12800
+  },
+  {
+   "part_number": "G1MJ4J/A",
+   "category": "mac",
+   "title": "14インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ - シルバー",
+   "kind": "sold_out",
+   "date": "2026-12-19",
+   "price": 711800
   }
  ]
 }
