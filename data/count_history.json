@@ -1497,10 +1497,10 @@
   "categories": {
    "homepod": 1,
    "ipad": 72,
-   "iphone": 26,
-   "mac": 130,
+   "iphone": 25,
+   "mac": 129,
    "watch": 29
   },
-  "total": 258
+  "total": 256
  }
 }

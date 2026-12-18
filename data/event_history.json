@@ -25353,6 +25353,14 @@
    "price": 116800
   },
   {
+   "part_number": "FHFG4J/A",
+   "category": "mac",
+   "title": "MacBook Neo [整備済製品] Apple A18 Pro チップ、Touch ID - インディゴ",
+   "kind": "sold_out",
+   "date": "2026-12-18",
+   "price": 116800
+  },
+  {
    "part_number": "FHFJ4J/A",
    "category": "mac",
    "title": "MacBook Neo [整備済製品] Apple A18 Pro チップ、Touch ID - ブラッシュ",
@@ -25367,6 +25375,14 @@
    "kind": "sold_out",
    "date": "2026-12-18",
    "price": 124800
+  },
+  {
+   "part_number": "FU0X3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 Plus 512GB - グリーン（SIMフリー）[整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-18",
+   "price": 156800
   },
   {
    "part_number": "FVXU3J/A",
