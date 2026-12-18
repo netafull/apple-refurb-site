@@ -25305,6 +25305,14 @@
    "price": 116800
   },
   {
+   "part_number": "FHFC4J/A",
+   "category": "mac",
+   "title": "MacBook Neo [整備済製品] Apple A18 Pro チップ、Touch ID - シルバー",
+   "kind": "sold_out",
+   "date": "2026-12-18",
+   "price": 116800
+  },
+  {
    "part_number": "FHFD4J/A",
    "category": "mac",
    "title": "MacBook Neo [整備済製品] Apple A18 Pro チップ - シトラス",
@@ -25317,6 +25325,14 @@
    "category": "mac",
    "title": "MacBook Neo [整備済製品] Apple A18 Pro チップ、Touch ID - シトラス",
    "kind": "restock",
+   "date": "2026-12-18",
+   "price": 116800
+  },
+  {
+   "part_number": "FHFE4J/A",
+   "category": "mac",
+   "title": "MacBook Neo [整備済製品] Apple A18 Pro チップ、Touch ID - シトラス",
+   "kind": "sold_out",
    "date": "2026-12-18",
    "price": 116800
   },
