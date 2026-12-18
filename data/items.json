@@ -1,7 +1,41 @@
 {
- "generated_at": "2026-12-19T02:12:21+09:00",
- "count": 248,
+ "generated_at": "2026-12-19T03:12:23+09:00",
+ "count": 250,
  "items": [
+  {
+   "part_number": "FN893J/A",
+   "title": "Apple TV 4K 128GB（第3世代）Wi-Fi + Ethernetモデル [整備済製品]",
+   "price": 37800,
+   "url": "https://www.apple.com/jp/shop/product/fn893j/a",
+   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-apple-tv-4k-ethernet-2022?wid=800&hei=800&fmt=webp&qlt=90&.v=Q1VVSThUT1l1U1JCNXhQbkRWSytWeVZnL2I4Q1ZCc1JnalJNbHYxbW5RcGVFR3BNVCtOSS9iaVo4aVVFYkF3VnlPWjFvdU5EZVdwUnRCZ2RHSDBFS3EvL290ekVGaVdrV0ZKT3FIVUFwYmdVRk5BYjU4dkMrYjBKSjFqVXFOVGg&traceId=1",
+   "category": "appletv",
+   "category_name": "Apple TV",
+   "shipping": "24時間以内",
+   "model": "appletv4k",
+   "year": "",
+   "capacity": "",
+   "screen": "",
+   "color": "",
+   "memory": "",
+   "since": "2026-07-30"
+  },
+  {
+   "part_number": "FN873J/A",
+   "title": "Apple TV 4K 64GB（第3世代）Wi-Fiモデル [整備済製品]",
+   "price": 29800,
+   "url": "https://www.apple.com/jp/shop/product/fn873j/a",
+   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-apple-tv-4k-2022?wid=800&hei=800&fmt=webp&qlt=90&.v=Q1VVSThUT1l1U1JCNXhQbkRWSytWeXRGYjZOZ1h5TU9vdGUxaDFnM1dxUVh1bEh3ZW9GdTdOcG0yazZNaDdaKytOY25WM3o3YS9Sb1BHNU54bjhuOUpKSXo0RHZwR3V2cDQ1Q3M4UGR4Mm8&traceId=1",
+   "category": "appletv",
+   "category_name": "Apple TV",
+   "shipping": "24時間以内",
+   "model": "appletv4k",
+   "year": "",
+   "capacity": "",
+   "screen": "",
+   "color": "",
+   "memory": "",
+   "since": "2026-07-30"
+  },
   {
    "part_number": "FDEY4J/A",
    "title": "HomePod（第2世代）[整備済製品] - ホワイト",

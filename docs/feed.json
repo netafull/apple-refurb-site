@@ -3,8 +3,30 @@
   "site": "apple",
   "site_name": "林檎ポチ",
   "site_url": "https://apple.netaful.jp/",
-  "generated": "2026-12-19T02:12:21+09:00",
+  "generated": "2026-12-19T03:12:23+09:00",
   "items": [
+    {
+      "id": "apple:FN893J/A",
+      "title": "Apple TV 4K 128GB（第3世代）Wi-Fi + Ethernetモデル",
+      "url": "https://apple.netaful.jp/appletv/",
+      "date": "2026-12-19",
+      "note": "¥37,800",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-apple-tv-4k-ethernet-2022?wid=800&hei=800&fmt=webp&qlt=90&.v=Q1VVSThUT1l1U1JCNXhQbkRWSytWeVZnL2I4Q1ZCc1JnalJNbHYxbW5RcGVFR3BNVCtOSS9iaVo4aVVFYkF3VnlPWjFvdU5EZVdwUnRCZ2RHSDBFS3EvL290ekVGaVdrV0ZKT3FIVUFwYmdVRk5BYjU4dkMrYjBKSjFqVXFOVGg&traceId=1",
+      "source": "apple",
+      "source_name": "林檎ポチ",
+      "icon": null
+    },
+    {
+      "id": "apple:FN873J/A",
+      "title": "Apple TV 4K 64GB（第3世代）Wi-Fiモデル",
+      "url": "https://apple.netaful.jp/appletv/",
+      "date": "2026-12-19",
+      "note": "¥29,800",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-apple-tv-4k-2022?wid=800&hei=800&fmt=webp&qlt=90&.v=Q1VVSThUT1l1U1JCNXhQbkRWSytWeXRGYjZOZ1h5TU9vdGUxaDFnM1dxUVh1bEh3ZW9GdTdOcG0yazZNaDdaKytOY25WM3o3YS9Sb1BHNU54bjhuOUpKSXo0RHZwR3V2cDQ1Q3M4UGR4Mm8&traceId=1",
+      "source": "apple",
+      "source_name": "林檎ポチ",
+      "icon": null
+    },
     {
       "id": "apple:FUWA3ZA/A",
       "title": "Apple Pencil（USB-C）",
