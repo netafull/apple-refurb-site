@@ -25575,6 +25575,22 @@
    "kind": "restock",
    "date": "2026-12-18",
    "price": 556800
+  },
+  {
+   "part_number": "FDEW4J/A",
+   "category": "homepod",
+   "title": "HomePod（第2世代）[整備済製品] - ミッドナイト",
+   "kind": "sold_out",
+   "date": "2026-12-19",
+   "price": 50800
+  },
+  {
+   "part_number": "FU0W3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 Plus 512GB - ブルー（SIMフリー）[整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-19",
+   "price": 156800
   }
  ]
 }
