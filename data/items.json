@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T18:12:26+09:00",
- "count": 253,
+ "generated_at": "2026-12-18T19:12:26+09:00",
+ "count": 250,
  "items": [
   {
    "part_number": "FN893J/A",
@@ -1227,23 +1227,6 @@
    "since": "2026-08-25"
   },
   {
-   "part_number": "FUWA3ZA/A",
-   "title": "Apple Pencil（USB-C）[整備済製品]",
-   "price": 12800,
-   "url": "https://www.apple.com/jp/shop/product/fuwa3za/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-apple-pencil-usb-c?wid=800&hei=800&fmt=webp&qlt=90&.v=YjVWTjEyaWRNZ3BxOFBLOGNNLzlqUHJRZTFuZTRxb0dzOWZHZDhLVmpOMmVEL3lKSDg2bFdqdDJJSFNKbFlRNldGNWdLSCtaOGlPbUxiVHlFWlFtaGhySFg1MlprSWF0STdiLzVlYWNPVGs&traceId=1",
-   "category": "ipad",
-   "category_name": "iPad",
-   "shipping": "24時間以内",
-   "model": "ipadaccessories",
-   "year": "",
-   "capacity": "",
-   "screen": "",
-   "color": "",
-   "memory": "",
-   "since": "2026-07-31"
-  },
-  {
    "part_number": "FU6Y3J/A",
    "title": "iPhone 15 Pro Max 1TB - ブラックチタニウム（SIMフリー）[整備済製品]",
    "price": 211800,
@@ -1584,23 +1567,6 @@
    "since": "2026-08-21"
   },
   {
-   "part_number": "FTMR3J/A",
-   "title": "iPhone 15 256GB - ブルー（SIMフリー）[整備済製品]",
-   "price": 112800,
-   "url": "https://www.apple.com/jp/shop/product/ftmr3j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-iphone-15-blue-202412?wid=800&hei=800&fmt=webp&qlt=90&.v=dkRYUzNIZktUUlpiYVJibmhmNTFOWFUvOGZ5dVBscEk2MVRKK2FWT0VVek9kUHJ3bHRzS3haWVpOTEtIcExwRVRVbGY1Uno3Zm5uM1BxeHV2clpndU1pTGNmSFhkZ0FyRGFHcnMzOTRDSFE&traceId=1",
-   "category": "iphone",
-   "category_name": "iPhone",
-   "shipping": "24時間以内",
-   "model": "iphone15",
-   "year": "",
-   "capacity": "256gb",
-   "screen": "",
-   "color": "blue",
-   "memory": "",
-   "since": "2026-07-31"
-  },
-  {
    "part_number": "FTMT3J/A",
    "title": "iPhone 15 256GB - グリーン（SIMフリー）[整備済製品]",
    "price": 112800,
@@ -1616,23 +1582,6 @@
    "color": "green",
    "memory": "",
    "since": "2026-07-31"
-  },
-  {
-   "part_number": "FTML3J/A",
-   "title": "iPhone 15 128GB - ブルー（SIMフリー）[整備済製品]",
-   "price": 99800,
-   "url": "https://www.apple.com/jp/shop/product/ftml3j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-iphone-15-blue-202412?wid=800&hei=800&fmt=webp&qlt=90&.v=dkRYUzNIZktUUlpiYVJibmhmNTFOWFUvOGZ5dVBscEk2MVRKK2FWT0VVek9kUHJ3bHRzS3haWVpOTEtIcExwRVRVbGY1Uno3Zm5uM1BxeHV2clpndU1pTGNmSFhkZ0FyRGFHcnMzOTRDSFE&traceId=1",
-   "category": "iphone",
-   "category_name": "iPhone",
-   "shipping": "24時間以内",
-   "model": "iphone15",
-   "year": "",
-   "capacity": "128gb",
-   "screen": "",
-   "color": "blue",
-   "memory": "",
-   "since": "2026-08-06"
   },
   {
    "part_number": "FTMJ3J/A",
@@ -1669,6 +1618,23 @@
    "since": "2026-07-31"
   },
   {
+   "part_number": "FTML3J/A",
+   "title": "iPhone 15 128GB - ブルー（SIMフリー）[整備済製品]",
+   "price": 99800,
+   "url": "https://www.apple.com/jp/shop/product/ftml3j/a",
+   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-iphone-15-blue-202412?wid=800&hei=800&fmt=webp&qlt=90&.v=dkRYUzNIZktUUlpiYVJibmhmNTFOWFUvOGZ5dVBscEk2MVRKK2FWT0VVek9kUHJ3bHRzS3haWVpOTEtIcExwRVRVbGY1Uno3Zm5uM1BxeHV2clpndU1pTGNmSFhkZ0FyRGFHcnMzOTRDSFE&traceId=1",
+   "category": "iphone",
+   "category_name": "iPhone",
+   "shipping": "24時間以内",
+   "model": "iphone15",
+   "year": "",
+   "capacity": "128gb",
+   "screen": "",
+   "color": "blue",
+   "memory": "",
+   "since": "2026-08-06"
+  },
+  {
    "part_number": "FTMM3J/A",
    "title": "iPhone 15 128GB - グリーン（SIMフリー）[整備済製品]",
    "price": 99800,
@@ -1684,23 +1650,6 @@
    "color": "green",
    "memory": "",
    "since": "2026-07-31"
-  },
-  {
-   "part_number": "G1CEMJ/A",
-   "title": "Mac Studio [整備済製品] 32コアCPUと80コアGPUを搭載したApple M3 Ultraチップ",
-   "price": 2124800,
-   "url": "https://www.apple.com/jp/shop/product/g1cemj/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mac-studio-202503?wid=800&hei=800&fmt=webp&qlt=90&.v=SHNkQVBCNFdPWW5Id3MyYjJjL2FJblVYUldZVGpRdm9BNTE3QzhtQTZabFVPamR0bXdENXdTSE94cTg0YXRNNktIUVAzR1RRbGMzNGFpcU5zWkpRNnZSMkhFYVFnRWh2ZTdTcGVQWVRHTTA&traceId=1",
-   "category": "mac",
-   "category_name": "Mac",
-   "shipping": "24時間以内",
-   "model": "macstudio",
-   "year": "2025",
-   "capacity": "",
-   "screen": "",
-   "color": "",
-   "memory": "96gb",
-   "since": "2026-07-30"
   },
   {
    "part_number": "G1MY9J/A",

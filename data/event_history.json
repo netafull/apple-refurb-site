@@ -25409,6 +25409,14 @@
    "price": 112800
   },
   {
+   "part_number": "FTMR3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 256GB - ブルー（SIMフリー）[整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-18",
+   "price": 112800
+  },
+  {
    "part_number": "FU0X3J/A",
    "category": "iphone",
    "title": "iPhone 15 Plus 512GB - グリーン（SIMフリー）[整備済製品]",
@@ -25423,6 +25431,14 @@
    "kind": "sold_out",
    "date": "2026-12-18",
    "price": 144800
+  },
+  {
+   "part_number": "FUWA3ZA/A",
+   "category": "ipad",
+   "title": "Apple Pencil（USB-C）[整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-18",
+   "price": 12800
   },
   {
    "part_number": "FVXU3J/A",
@@ -25471,6 +25487,14 @@
    "kind": "sold_out",
    "date": "2026-12-18",
    "price": 526800
+  },
+  {
+   "part_number": "G1CEMJ/A",
+   "category": "mac",
+   "title": "Mac Studio [整備済製品] 32コアCPUと80コアGPUを搭載したApple M3 Ultraチップ",
+   "kind": "sold_out",
+   "date": "2026-12-18",
+   "price": 2124800
   },
   {
    "part_number": "G1CF1J/A",
