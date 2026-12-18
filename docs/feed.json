@@ -3,15 +3,26 @@
   "site": "apple",
   "site_name": "林檎ポチ",
   "site_url": "https://apple.netaful.jp/",
-  "generated": "2026-12-18T17:12:19+09:00",
+  "generated": "2026-12-18T18:12:26+09:00",
   "items": [
     {
-      "id": "apple:G1L54J/A",
-      "title": "13インチMacBook Air 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト",
-      "url": "https://apple.netaful.jp/mac/",
+      "id": "apple:FTMR3J/A",
+      "title": "iPhone 15 256GB - ブルー（SIMフリー）",
+      "url": "https://apple.netaful.jp/iphone/",
       "date": "2026-12-18",
-      "note": "¥527,800",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba13-m5-starlight-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=NkFvZHZ6L2RKYi9tTHovZkJ0VkVXQkdDVVZSQmZhUmNkQnlYZ0RMQUJGQmVFR3BNVCtOSS9iaVo4aVVFYkF3VnlPWjFvdU5EZVdwUnRCZ2RHSDBFS2hxVzNLdGZhT0xYTkVqMGJ2Q2V0cmlIaWV5SG1KWWRSb1RMSkNqUDJYZHY&traceId=1",
+      "note": "¥112,800",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-iphone-15-blue-202412?wid=800&hei=800&fmt=webp&qlt=90&.v=dkRYUzNIZktUUlpiYVJibmhmNTFOWFUvOGZ5dVBscEk2MVRKK2FWT0VVek9kUHJ3bHRzS3haWVpOTEtIcExwRVRVbGY1Uno3Zm5uM1BxeHV2clpndU1pTGNmSFhkZ0FyRGFHcnMzOTRDSFE&traceId=1",
+      "source": "apple",
+      "source_name": "林檎ポチ",
+      "icon": null
+    },
+    {
+      "id": "apple:FN893J/A",
+      "title": "Apple TV 4K 128GB（第3世代）Wi-Fi + Ethernetモデル",
+      "url": "https://apple.netaful.jp/appletv/",
+      "date": "2026-12-18",
+      "note": "¥37,800",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-apple-tv-4k-ethernet-2022?wid=800&hei=800&fmt=webp&qlt=90&.v=Q1VVSThUT1l1U1JCNXhQbkRWSytWeVZnL2I4Q1ZCc1JnalJNbHYxbW5RcGVFR3BNVCtOSS9iaVo4aVVFYkF3VnlPWjFvdU5EZVdwUnRCZ2RHSDBFS3EvL290ekVGaVdrV0ZKT3FIVUFwYmdVRk5BYjU4dkMrYjBKSjFqVXFOVGg&traceId=1",
       "source": "apple",
       "source_name": "林檎ポチ",
       "icon": null

@@ -25273,6 +25273,14 @@
    "price": 168800
   },
   {
+   "part_number": "FD7P4J/A",
+   "category": "ipad",
+   "title": "iPad（A16）Wi-Fi + Cellular 512GB - シルバー [整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-18",
+   "price": 128800
+  },
+  {
    "part_number": "FDH94J/A",
    "category": "mac",
    "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
@@ -25377,12 +25385,28 @@
    "price": 116800
   },
   {
+   "part_number": "FN893J/A",
+   "category": "appletv",
+   "title": "Apple TV 4K 128GB（第3世代）Wi-Fi + Ethernetモデル [整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-18",
+   "price": 37800
+  },
+  {
    "part_number": "FNXD3J/A",
    "category": "ipad",
    "title": "11インチiPad Pro Wi-Fi 128GB - スペースグレイ（第4世代）[整備済製品]",
    "kind": "sold_out",
    "date": "2026-12-18",
    "price": 124800
+  },
+  {
+   "part_number": "FTMR3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 256GB - ブルー（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-18",
+   "price": 112800
   },
   {
    "part_number": "FU0X3J/A",
@@ -25457,6 +25481,14 @@
    "price": 190800
   },
   {
+   "part_number": "G1E20J/A",
+   "category": "mac",
+   "title": "24インチiMac [整備済製品] 8コアCPUと8コアGPUを搭載したApple M4チップ、ギガビットEthernet - シルバー",
+   "kind": "sold_out",
+   "date": "2026-12-18",
+   "price": 201800
+  },
+  {
    "part_number": "G1JV7J/A",
    "category": "mac",
    "title": "Mac mini [整備済製品] 14コアCPUと20コアGPUを搭載したApple M4 Proチップ、ギガビットEthernet",
@@ -25485,6 +25517,14 @@
    "category": "mac",
    "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト",
    "kind": "restock",
+   "date": "2026-12-18",
+   "price": 527800
+  },
+  {
+   "part_number": "G1L54J/A",
+   "category": "mac",
+   "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト",
+   "kind": "sold_out",
    "date": "2026-12-18",
    "price": 527800
   },
