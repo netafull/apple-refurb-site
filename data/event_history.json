@@ -25759,6 +25759,22 @@
    "kind": "sold_out",
    "date": "2026-12-19",
    "price": 824800
+  },
+  {
+   "part_number": "FTMQ3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 256GB - イエロー（SIMフリー）[整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-20",
+   "price": 112800
+  },
+  {
+   "part_number": "G1EL0J/A",
+   "category": "mac",
+   "title": "24インチiMac [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet - イエロー",
+   "kind": "sold_out",
+   "date": "2026-12-20",
+   "price": 307800
   }
  ]
 }
