@@ -51,24 +51,6 @@
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
  },
- "FCYT4J/A": {
-  "first_seen": "2026-08-26",
-  "first_seen_at": "2026-08-26T10:56:52+09:00",
-  "last_seen": "2026-12-19",
-  "title": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet",
-  "category": "mac",
-  "price": 175800,
-  "price_history": [
-   [
-    "2026-08-26",
-    175800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null,
-  "restocked_at": "2026-12-17",
-  "restocked_at_at": "2026-12-17T16:12:20+09:00"
- },
  "FWUC3J/A": {
   "first_seen": "2026-07-30",
   "last_seen": "2026-12-19",
@@ -1384,24 +1366,6 @@
   "first_seen_at": "2026-07-30T12:00:00+09:00",
   "restocked_at": "2026-08-18",
   "restocked_at_at": "2026-08-18T01:44:24+09:00"
- },
- "G1N00J/A": {
-  "first_seen": "2026-08-08",
-  "first_seen_at": "2026-08-08T14:55:38+09:00",
-  "last_seen": "2026-12-19",
-  "title": "16インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ、Nano-textureディスプレイ - スペースブラック",
-  "category": "mac",
-  "price": 556800,
-  "price_history": [
-   [
-    "2026-08-08",
-    556800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null,
-  "restocked_at": "2026-12-18",
-  "restocked_at_at": "2026-12-18T10:12:22+09:00"
  },
  "G1KK4J/A": {
   "first_seen": "2026-08-25",
@@ -4544,6 +4508,42 @@
   "sold_out_at": null,
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
+ },
+ "FCYT4J/A": {
+  "first_seen": "2026-08-26",
+  "first_seen_at": "2026-08-26T10:56:52+09:00",
+  "last_seen": "2026-12-19",
+  "title": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet",
+  "category": "mac",
+  "price": 175800,
+  "price_history": [
+   [
+    "2026-08-26",
+    175800
+   ]
+  ],
+  "sold_out_at": "2026-12-19",
+  "baseline": null,
+  "restocked_at": "2026-12-17",
+  "restocked_at_at": "2026-12-17T16:12:20+09:00"
+ },
+ "G1N00J/A": {
+  "first_seen": "2026-08-08",
+  "first_seen_at": "2026-08-08T14:55:38+09:00",
+  "last_seen": "2026-12-19",
+  "title": "16インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ、Nano-textureディスプレイ - スペースブラック",
+  "category": "mac",
+  "price": 556800,
+  "price_history": [
+   [
+    "2026-08-08",
+    556800
+   ]
+  ],
+  "sold_out_at": "2026-12-19",
+  "baseline": null,
+  "restocked_at": "2026-12-18",
+  "restocked_at_at": "2026-12-18T10:12:22+09:00"
  },
  "FHFA4J/A": {
   "first_seen": "2026-07-30",
