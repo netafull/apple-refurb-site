@@ -2131,6 +2131,28 @@
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
  },
+ "G1CEMJ/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-19",
+  "title": "Mac Studio [整備済製品] 32コアCPUと80コアGPUを搭載したApple M3 Ultraチップ",
+  "category": "mac",
+  "price": 2124800,
+  "price_history": [
+   [
+    "2026-07-30",
+    2140800
+   ],
+   [
+    "2026-12-17",
+    2124800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-19",
+  "restocked_at_at": "2026-12-19T15:12:20+09:00"
+ },
  "FCNH4J/A": {
   "first_seen": "2026-07-30",
   "last_seen": "2026-12-19",
@@ -3381,6 +3403,28 @@
   "restocked_at": "2026-11-28",
   "restocked_at_at": "2026-11-28T08:12:21+09:00"
  },
+ "FTML3J/A": {
+  "first_seen": "2026-08-06",
+  "first_seen_at": "2026-08-06T13:48:17+09:00",
+  "last_seen": "2026-12-19",
+  "title": "iPhone 15 128GB - ブルー（SIMフリー）[整備済製品]",
+  "category": "iphone",
+  "price": 99800,
+  "price_history": [
+   [
+    "2026-08-06",
+    90800
+   ],
+   [
+    "2026-09-11",
+    99800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-15",
+  "restocked_at_at": "2026-12-15T13:12:28+09:00"
+ },
  "FTMJ3J/A": {
   "first_seen": "2026-07-31",
   "last_seen": "2026-12-19",
@@ -3422,28 +3466,6 @@
   "sold_out_at": null,
   "baseline": null,
   "first_seen_at": "2026-07-31T12:00:00+09:00",
-  "restocked_at": "2026-12-15",
-  "restocked_at_at": "2026-12-15T13:12:28+09:00"
- },
- "FTML3J/A": {
-  "first_seen": "2026-08-06",
-  "first_seen_at": "2026-08-06T13:48:17+09:00",
-  "last_seen": "2026-12-19",
-  "title": "iPhone 15 128GB - ブルー（SIMフリー）[整備済製品]",
-  "category": "iphone",
-  "price": 99800,
-  "price_history": [
-   [
-    "2026-08-06",
-    90800
-   ],
-   [
-    "2026-09-11",
-    99800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null,
   "restocked_at": "2026-12-15",
   "restocked_at_at": "2026-12-15T13:12:28+09:00"
  },
@@ -3526,28 +3548,6 @@
    ],
    [
     "2026-11-16",
-    114800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null,
-  "first_seen_at": "2026-07-31T12:00:00+09:00",
-  "restocked_at": "2026-12-15",
-  "restocked_at_at": "2026-12-15T13:12:28+09:00"
- },
- "FU0D3J/A": {
-  "first_seen": "2026-07-31",
-  "last_seen": "2026-12-19",
-  "title": "iPhone 15 Plus 128GB - ブルー（SIMフリー）[整備済製品]",
-  "category": "iphone",
-  "price": 114800,
-  "price_history": [
-   [
-    "2026-07-31",
-    105800
-   ],
-   [
-    "2026-09-11",
     114800
    ]
   ],
@@ -4491,6 +4491,28 @@
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
  },
+ "FU0D3J/A": {
+  "first_seen": "2026-07-31",
+  "last_seen": "2026-12-19",
+  "title": "iPhone 15 Plus 128GB - ブルー（SIMフリー）[整備済製品]",
+  "category": "iphone",
+  "price": 114800,
+  "price_history": [
+   [
+    "2026-07-31",
+    105800
+   ],
+   [
+    "2026-09-11",
+    114800
+   ]
+  ],
+  "sold_out_at": "2026-12-19",
+  "baseline": null,
+  "first_seen_at": "2026-07-31T12:00:00+09:00",
+  "restocked_at": "2026-12-15",
+  "restocked_at_at": "2026-12-15T13:12:28+09:00"
+ },
  "G1KZQJ/A": {
   "first_seen": "2026-08-26",
   "first_seen_at": "2026-08-26T10:56:52+09:00",
@@ -4638,28 +4660,6 @@
   "first_seen_at": "2026-07-30T12:00:00+09:00",
   "restocked_at": "2026-12-18",
   "restocked_at_at": "2026-12-18T23:12:23+09:00"
- },
- "G1CEMJ/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-18",
-  "title": "Mac Studio [整備済製品] 32コアCPUと80コアGPUを搭載したApple M3 Ultraチップ",
-  "category": "mac",
-  "price": 2124800,
-  "price_history": [
-   [
-    "2026-07-30",
-    2140800
-   ],
-   [
-    "2026-12-17",
-    2124800
-   ]
-  ],
-  "sold_out_at": "2026-12-18",
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-12-17",
-  "restocked_at_at": "2026-12-17T16:12:20+09:00"
  },
  "FTMR3J/A": {
   "first_seen": "2026-07-31",

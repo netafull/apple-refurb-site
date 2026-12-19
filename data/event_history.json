@@ -25625,6 +25625,14 @@
    "price": 37800
   },
   {
+   "part_number": "FU0D3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 Plus 128GB - ブルー（SIMフリー）[整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-19",
+   "price": 114800
+  },
+  {
    "part_number": "FU0W3J/A",
    "category": "iphone",
    "title": "iPhone 15 Plus 512GB - ブルー（SIMフリー）[整備済製品]",
@@ -25647,6 +25655,14 @@
    "kind": "sold_out",
    "date": "2026-12-19",
    "price": 12800
+  },
+  {
+   "part_number": "G1CEMJ/A",
+   "category": "mac",
+   "title": "Mac Studio [整備済製品] 32コアCPUと80コアGPUを搭載したApple M3 Ultraチップ",
+   "kind": "restock",
+   "date": "2026-12-19",
+   "price": 2124800
   },
   {
    "part_number": "G1KZQJ/A",
