@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T17:12:20+09:00",
- "count": 243,
+ "generated_at": "2026-12-19T18:12:24+09:00",
+ "count": 241,
  "items": [
   {
    "part_number": "FN893J/A",
@@ -8,23 +8,6 @@
    "price": 37800,
    "url": "https://www.apple.com/jp/shop/product/fn893j/a",
    "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-apple-tv-4k-ethernet-2022?wid=800&hei=800&fmt=webp&qlt=90&.v=Q1VVSThUT1l1U1JCNXhQbkRWSytWeVZnL2I4Q1ZCc1JnalJNbHYxbW5RcGVFR3BNVCtOSS9iaVo4aVVFYkF3VnlPWjFvdU5EZVdwUnRCZ2RHSDBFS3EvL290ekVGaVdrV0ZKT3FIVUFwYmdVRk5BYjU4dkMrYjBKSjFqVXFOVGg&traceId=1",
-   "category": "appletv",
-   "category_name": "Apple TV",
-   "shipping": "24時間以内",
-   "model": "appletv4k",
-   "year": "",
-   "capacity": "",
-   "screen": "",
-   "color": "",
-   "memory": "",
-   "since": "2026-07-30"
-  },
-  {
-   "part_number": "FN873J/A",
-   "title": "Apple TV 4K 64GB（第3世代）Wi-Fiモデル [整備済製品]",
-   "price": 29800,
-   "url": "https://www.apple.com/jp/shop/product/fn873j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-apple-tv-4k-2022?wid=800&hei=800&fmt=webp&qlt=90&.v=Q1VVSThUT1l1U1JCNXhQbkRWSytWeXRGYjZOZ1h5TU9vdGUxaDFnM1dxUVh1bEh3ZW9GdTdOcG0yazZNaDdaKytOY25WM3o3YS9Sb1BHNU54bjhuOUpKSXo0RHZwR3V2cDQ1Q3M4UGR4Mm8&traceId=1",
    "category": "appletv",
    "category_name": "Apple TV",
    "shipping": "24時間以内",
@@ -1567,6 +1550,23 @@
    "since": "2026-07-31"
   },
   {
+   "part_number": "FTML3J/A",
+   "title": "iPhone 15 128GB - ブルー（SIMフリー）[整備済製品]",
+   "price": 99800,
+   "url": "https://www.apple.com/jp/shop/product/ftml3j/a",
+   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-iphone-15-blue-202412?wid=800&hei=800&fmt=webp&qlt=90&.v=dkRYUzNIZktUUlpiYVJibmhmNTFOWFUvOGZ5dVBscEk2MVRKK2FWT0VVek9kUHJ3bHRzS3haWVpOTEtIcExwRVRVbGY1Uno3Zm5uM1BxeHV2clpndU1pTGNmSFhkZ0FyRGFHcnMzOTRDSFE&traceId=1",
+   "category": "iphone",
+   "category_name": "iPhone",
+   "shipping": "24時間以内",
+   "model": "iphone15",
+   "year": "",
+   "capacity": "128gb",
+   "screen": "",
+   "color": "blue",
+   "memory": "",
+   "since": "2026-08-06"
+  },
+  {
    "part_number": "FTMJ3J/A",
    "title": "iPhone 15 128GB - ピンク（SIMフリー）[整備済製品]",
    "price": 99800,
@@ -1599,23 +1599,6 @@
    "color": "yellow",
    "memory": "",
    "since": "2026-07-31"
-  },
-  {
-   "part_number": "FTML3J/A",
-   "title": "iPhone 15 128GB - ブルー（SIMフリー）[整備済製品]",
-   "price": 99800,
-   "url": "https://www.apple.com/jp/shop/product/ftml3j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-iphone-15-blue-202412?wid=800&hei=800&fmt=webp&qlt=90&.v=dkRYUzNIZktUUlpiYVJibmhmNTFOWFUvOGZ5dVBscEk2MVRKK2FWT0VVek9kUHJ3bHRzS3haWVpOTEtIcExwRVRVbGY1Uno3Zm5uM1BxeHV2clpndU1pTGNmSFhkZ0FyRGFHcnMzOTRDSFE&traceId=1",
-   "category": "iphone",
-   "category_name": "iPhone",
-   "shipping": "24時間以内",
-   "model": "iphone15",
-   "year": "",
-   "capacity": "128gb",
-   "screen": "",
-   "color": "blue",
-   "memory": "",
-   "since": "2026-08-06"
   },
   {
    "part_number": "FTMM3J/A",
@@ -2534,23 +2517,6 @@
    "color": "spaceblack",
    "memory": "36gb",
    "since": "2026-11-15"
-  },
-  {
-   "part_number": "G1JVJJ/A",
-   "title": "Mac mini [整備済製品] 14コアCPUと20コアGPUを搭載したApple M4 Proチップ、ギガビットEthernet",
-   "price": 482800,
-   "url": "https://www.apple.com/jp/shop/product/g1jvjj/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mac-mini-pro-202501?wid=800&hei=800&fmt=webp&qlt=90&.v=MUZqZ3JUM0g1Wk9tcDV3bml3ODVUYU1ZTzY4RFpJSTBEWE10WnU3Y0lFS25zSXdJWE5qWENkcDE2MnZHK1ptc3JiOFZFN3FUV0tKQTBFRm1maXhPRDlwdnRJditNRFBWdkM0dkhYaTY4MUU&traceId=1",
-   "category": "mac",
-   "category_name": "Mac",
-   "shipping": "24時間以内",
-   "model": "macmini",
-   "year": "2024",
-   "capacity": "2tb",
-   "screen": "",
-   "color": "silver",
-   "memory": "48gb",
-   "since": "2026-09-09"
   },
   {
    "part_number": "G1K52J/A",

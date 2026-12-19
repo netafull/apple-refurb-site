@@ -25625,6 +25625,14 @@
    "price": 29800
   },
   {
+   "part_number": "FN873J/A",
+   "category": "appletv",
+   "title": "Apple TV 4K 64GB（第3世代）Wi-Fiモデル [整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-19",
+   "price": 29800
+  },
+  {
    "part_number": "FN893J/A",
    "category": "appletv",
    "title": "Apple TV 4K 128GB（第3世代）Wi-Fi + Ethernetモデル [整備済製品]",
@@ -25679,6 +25687,14 @@
    "kind": "restock",
    "date": "2026-12-19",
    "price": 2124800
+  },
+  {
+   "part_number": "G1JVJJ/A",
+   "category": "mac",
+   "title": "Mac mini [整備済製品] 14コアCPUと20コアGPUを搭載したApple M4 Proチップ、ギガビットEthernet",
+   "kind": "sold_out",
+   "date": "2026-12-19",
+   "price": 482800
   },
   {
    "part_number": "G1KZQJ/A",
