@@ -3,8 +3,19 @@
   "site": "apple",
   "site_name": "林檎ポチ",
   "site_url": "https://apple.netaful.jp/",
-  "generated": "2026-12-19T19:12:20+09:00",
+  "generated": "2026-12-19T20:12:25+09:00",
   "items": [
+    {
+      "id": "apple:FNXD3J/A",
+      "title": "11インチiPad Pro Wi-Fi 128GB - スペースグレイ（第4世代）",
+      "url": "https://apple.netaful.jp/ipad/",
+      "date": "2026-12-19",
+      "note": "¥124,800",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-ipad-pro-11inch-4th-gen-wifi-spacegray-202409?wid=800&hei=800&fmt=webp&qlt=90&.v=NlFPcjRNNHN6R2NSYmRWVHhzR3RnakVWTUt2U3gxLzFZYjhEYkFER2pxQTBsYjF2Q1hxUjlkOUpsQ015MjBTZ2xjKzZ6a01yWmdXSWN1OEdwV25GOWlNS0N1dUh5SXR4TktnWkdHa2NuSVFNbUdRdE1uMDRuenRkQUVjOURmMm1hL256YWdNcGRBK1d4UVhCYnBMS3dR&traceId=1",
+      "source": "apple",
+      "source_name": "林檎ポチ",
+      "icon": null
+    },
     {
       "id": "apple:G1CEMJ/A",
       "title": "Mac Studio 32コアCPUと80コアGPUを搭載したApple M3 Ultraチップ",
