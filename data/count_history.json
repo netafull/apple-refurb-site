@@ -1509,11 +1509,11 @@
   "categories": {
    "appletv": 1,
    "homepod": 1,
-   "ipad": 71,
+   "ipad": 70,
    "iphone": 23,
    "mac": 115,
    "watch": 29
   },
-  "total": 240
+  "total": 239
  }
 }
