@@ -25804,6 +25804,22 @@
    "part_number": "FCNK4J/A",
    "category": "ipad",
    "title": "13インチiPad Air（M3）Wi-Fi 128GB - スターライト [整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-21",
+   "price": 135800
+  },
+  {
+   "part_number": "FCNK4J/A",
+   "category": "ipad",
+   "title": "13インチiPad Air（M3）Wi-Fi 128GB - スターライト [整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-21",
+   "price": 135800
+  },
+  {
+   "part_number": "FCNL4J/A",
+   "category": "ipad",
+   "title": "13インチiPad Air（M3）Wi-Fi 128GB - パープル [整備済製品]",
    "kind": "sold_out",
    "date": "2026-12-21",
    "price": 135800
@@ -25857,6 +25873,14 @@
    "price": 114800
   },
   {
+   "part_number": "FU0E3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 Plus 128GB - グリーン（SIMフリー）[整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-21",
+   "price": 114800
+  },
+  {
    "part_number": "FWV33J/A",
    "category": "mac",
    "title": "24インチiMac [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet - ブルー",
@@ -25879,6 +25903,14 @@
    "kind": "sold_out",
    "date": "2026-12-21",
    "price": 84800
+  },
+  {
+   "part_number": "FYDU3J/A",
+   "category": "iphone",
+   "title": "iPhone 16 128GB - ウルトラマリン（SIMフリー）[整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-21",
+   "price": 114800
   }
  ]
 }

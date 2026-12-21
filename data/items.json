@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T22:12:25+09:00",
- "count": 228,
+ "generated_at": "2026-12-21T23:12:24+09:00",
+ "count": 226,
  "items": [
   {
    "part_number": "FN893J/A",
@@ -1176,11 +1176,11 @@
    "since": "2026-07-30"
   },
   {
-   "part_number": "FCNL4J/A",
-   "title": "13インチiPad Air（M3）Wi-Fi 128GB - パープル [整備済製品]",
+   "part_number": "FCNK4J/A",
+   "title": "13インチiPad Air（M3）Wi-Fi 128GB - スターライト [整備済製品]",
    "price": 135800,
-   "url": "https://www.apple.com/jp/shop/product/fcnl4j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-ipad-air-2nd-gen-wifi-purple-202509?wid=800&hei=800&fmt=webp&qlt=90&.v=ejFkbU9MZ3c3VG10WjJvMnd0Uit3dDdNVWJ6aEt3Z1M2TENqZmt0dEdUR21ram1tOFFoTWZoMHVjTE5qRW1zN3A3Q01DRnpZMXduYWRldHJ4dm1acksyL0ZSTzZrMWlpUU5CQlpuNHNUZzhldnRERERzWnJUTWJvdTcyMWRUNk0&traceId=1",
+   "url": "https://www.apple.com/jp/shop/product/fcnk4j/a",
+   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-ipad-air-2nd-gen-wifi-starlight-202509?wid=800&hei=800&fmt=webp&qlt=90&.v=ejFkbU9MZ3c3VG10WjJvMnd0Uit3bGREY0dLREZSVjFzWTNUY09FWGRwSW55d0NSTkJKQUZ6Z1ZLc3ZpVThFVGpxUU1BZThoV290WnJLZlUvZm1hV0E4bm1RcmlWRWp2eDN1WHNkSjNmUllBYXVCMTFMUFFUZTV6MmtnZnRQSEs&traceId=1",
    "category": "ipad",
    "category_name": "iPad",
    "shipping": "24時間以内",
@@ -1188,9 +1188,9 @@
    "year": "2025",
    "capacity": "128gb",
    "screen": "13inch",
-   "color": "purple",
+   "color": "starlight",
    "memory": "",
-   "since": "2026-08-25"
+   "since": "2026-07-30"
   },
   {
    "part_number": "FU6Y3J/A",
@@ -1412,40 +1412,6 @@
    "color": "yellow",
    "memory": "",
    "since": "2026-07-31"
-  },
-  {
-   "part_number": "FU0E3J/A",
-   "title": "iPhone 15 Plus 128GB - グリーン（SIMフリー）[整備済製品]",
-   "price": 114800,
-   "url": "https://www.apple.com/jp/shop/product/fu0e3j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-iphone-15-plus-green-202412?wid=800&hei=800&fmt=webp&qlt=90&.v=dkRYUzNIZktUUlpiYVJibmhmNTFOZFJtZi9BTGZRZVBIUTQ5cEt3dHVyRkI1MGhlSDJaYkU1RXlETU05Q05ZQnZjRDZ3U3RCY3ZWM1JDUm5wVzZQNXZGWXpnbDZpK3hKWFhiME5WWmorZVJ1S1Z4dVRTWldNVTBuYnAweHF2ZEk&traceId=1",
-   "category": "iphone",
-   "category_name": "iPhone",
-   "shipping": "24時間以内",
-   "model": "iphone15plus",
-   "year": "",
-   "capacity": "128gb",
-   "screen": "",
-   "color": "green",
-   "memory": "",
-   "since": "2026-07-31"
-  },
-  {
-   "part_number": "FYDU3J/A",
-   "title": "iPhone 16 128GB - ウルトラマリン（SIMフリー）[整備済製品]",
-   "price": 114800,
-   "url": "https://www.apple.com/jp/shop/product/fydu3j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-iphone-16-ultramarine-202509?wid=800&hei=800&fmt=webp&qlt=90&.v=V1BDbkFTZDNiSWFzd0lpYlliN2cvUzEwWDVHYUkybVJKVkYxZmJqc0xnWEV0Z3ZDN1E2TlZCMVB3cTFtb3ZDdGJ6b29ZblM4c256TmFyaWl3OVJFYUx6U3I2VGRwUkpnRFQ2alBwWXpkaHkzS3pyeFZTOUFkbGFoMDY1R0M0VnI&traceId=1",
-   "category": "iphone",
-   "category_name": "iPhone",
-   "shipping": "24時間以内",
-   "model": "iphone16",
-   "year": "",
-   "capacity": "128gb",
-   "screen": "",
-   "color": "ultramarine",
-   "memory": "",
-   "since": "2026-09-03"
   },
   {
    "part_number": "FTMJ3J/A",
