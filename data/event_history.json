@@ -25833,12 +25833,28 @@
    "price": 35800
   },
   {
+   "part_number": "FU0D3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 Plus 128GB - ブルー（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-21",
+   "price": 114800
+  },
+  {
    "part_number": "FWV33J/A",
    "category": "mac",
    "title": "24インチiMac [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet - ブルー",
    "kind": "sold_out",
    "date": "2026-12-21",
    "price": 261800
+  },
+  {
+   "part_number": "FXN63J/A",
+   "category": "ipad",
+   "title": "iPad mini（A17 Pro）Wi‑Fi 128GB - スペースグレイ [整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-21",
+   "price": 84800
   }
  ]
 }
