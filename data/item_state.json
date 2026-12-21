@@ -2045,24 +2045,6 @@
   "restocked_at": "2026-12-15",
   "restocked_at_at": "2026-12-15T13:12:28+09:00"
  },
- "FCNK4J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-21",
-  "title": "13インチiPad Air（M3）Wi-Fi 128GB - スターライト [整備済製品]",
-  "category": "ipad",
-  "price": 135800,
-  "price_history": [
-   [
-    "2026-07-30",
-    135800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-12-15",
-  "restocked_at_at": "2026-12-15T13:12:28+09:00"
- },
  "FCNL4J/A": {
   "first_seen": "2026-08-25",
   "first_seen_at": "2026-08-25T10:50:32+09:00",
@@ -3329,28 +3311,6 @@
   "restocked_at": "2026-12-15",
   "restocked_at_at": "2026-12-15T13:12:28+09:00"
  },
- "FU0D3J/A": {
-  "first_seen": "2026-07-31",
-  "last_seen": "2026-12-21",
-  "title": "iPhone 15 Plus 128GB - ブルー（SIMフリー）[整備済製品]",
-  "category": "iphone",
-  "price": 114800,
-  "price_history": [
-   [
-    "2026-07-31",
-    105800
-   ],
-   [
-    "2026-09-11",
-    114800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null,
-  "first_seen_at": "2026-07-31T12:00:00+09:00",
-  "restocked_at": "2026-12-21",
-  "restocked_at_at": "2026-12-21T19:12:19+09:00"
- },
  "FU0E3J/A": {
   "first_seen": "2026-07-31",
   "last_seen": "2026-12-21",
@@ -4204,6 +4164,46 @@
   "sold_out_at": null,
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
+ },
+ "FCNK4J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-21",
+  "title": "13インチiPad Air（M3）Wi-Fi 128GB - スターライト [整備済製品]",
+  "category": "ipad",
+  "price": 135800,
+  "price_history": [
+   [
+    "2026-07-30",
+    135800
+   ]
+  ],
+  "sold_out_at": "2026-12-21",
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-15",
+  "restocked_at_at": "2026-12-15T13:12:28+09:00"
+ },
+ "FU0D3J/A": {
+  "first_seen": "2026-07-31",
+  "last_seen": "2026-12-21",
+  "title": "iPhone 15 Plus 128GB - ブルー（SIMフリー）[整備済製品]",
+  "category": "iphone",
+  "price": 114800,
+  "price_history": [
+   [
+    "2026-07-31",
+    105800
+   ],
+   [
+    "2026-09-11",
+    114800
+   ]
+  ],
+  "sold_out_at": "2026-12-21",
+  "baseline": null,
+  "first_seen_at": "2026-07-31T12:00:00+09:00",
+  "restocked_at": "2026-12-21",
+  "restocked_at_at": "2026-12-21T19:12:19+09:00"
  },
  "FXN63J/A": {
   "first_seen": "2026-08-28",

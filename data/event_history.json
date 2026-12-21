@@ -25801,6 +25801,14 @@
    "price": 307800
   },
   {
+   "part_number": "FCNK4J/A",
+   "category": "ipad",
+   "title": "13インチiPad Air（M3）Wi-Fi 128GB - スターライト [整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-21",
+   "price": 135800
+  },
+  {
    "part_number": "FCNN4J/A",
    "category": "ipad",
    "title": "13インチiPad Air（M3）Wi-Fi 256GB - スペースグレイ [整備済製品]",
@@ -25837,6 +25845,14 @@
    "category": "iphone",
    "title": "iPhone 15 Plus 128GB - ブルー（SIMフリー）[整備済製品]",
    "kind": "restock",
+   "date": "2026-12-21",
+   "price": 114800
+  },
+  {
+   "part_number": "FU0D3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 Plus 128GB - ブルー（SIMフリー）[整備済製品]",
+   "kind": "sold_out",
    "date": "2026-12-21",
    "price": 114800
   },
