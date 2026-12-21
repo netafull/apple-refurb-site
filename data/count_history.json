@@ -1537,5 +1537,16 @@
    "watch": 28
   },
   "total": 226
+ },
+ "2026-12-22": {
+  "categories": {
+   "appletv": 1,
+   "homepod": 1,
+   "ipad": 68,
+   "iphone": 16,
+   "mac": 112,
+   "watch": 28
+  },
+  "total": 226
  }
 }
