@@ -1531,11 +1531,11 @@
   "categories": {
    "appletv": 1,
    "homepod": 1,
-   "ipad": 70,
+   "ipad": 69,
    "iphone": 19,
    "mac": 112,
    "watch": 28
   },
-  "total": 231
+  "total": 230
  }
 }

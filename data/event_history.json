@@ -25855,6 +25855,14 @@
    "kind": "restock",
    "date": "2026-12-21",
    "price": 84800
+  },
+  {
+   "part_number": "FXN63J/A",
+   "category": "ipad",
+   "title": "iPad mini（A17 Pro）Wi‑Fi 128GB - スペースグレイ [整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-21",
+   "price": 84800
   }
  ]
 }
