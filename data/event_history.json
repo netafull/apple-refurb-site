@@ -25801,12 +25801,28 @@
    "price": 307800
   },
   {
+   "part_number": "FCNN4J/A",
+   "category": "ipad",
+   "title": "13インチiPad Air（M3）Wi-Fi 256GB - スペースグレイ [整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-21",
+   "price": 148800
+  },
+  {
    "part_number": "FDE14J/A",
    "category": "mac",
    "title": "14インチMacBook Pro [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スペースブラック",
    "kind": "sold_out",
    "date": "2026-12-21",
    "price": 273800
+  },
+  {
+   "part_number": "FEHC4J/A",
+   "category": "watch",
+   "title": "Apple Watch SE 3（GPSモデル）- 40mmミッドナイトアルミニウムケースとM/Lミッドナイトスポーツバンド [整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-21",
+   "price": 35800
   },
   {
    "part_number": "FEHC4J/A",
