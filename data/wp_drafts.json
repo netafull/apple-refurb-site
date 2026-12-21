@@ -12,9 +12,7 @@
  },
  "2026-12-22": {
   "iphone": {
-   "attempts": 1,
-   "failed": true,
-   "failure_notified": true
+   "post_id": 220139
   }
  }
 }
