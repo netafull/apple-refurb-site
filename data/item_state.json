@@ -1053,28 +1053,6 @@
   "restocked_at": "2026-12-22",
   "restocked_at_at": "2026-12-22T17:12:25+09:00"
  },
- "FDE64J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-22",
-  "title": "14インチMacBook Pro [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
-  "category": "mac",
-  "price": 303800,
-  "price_history": [
-   [
-    "2026-07-30",
-    318800
-   ],
-   [
-    "2026-10-28",
-    303800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-12-22",
-  "restocked_at_at": "2026-12-22T17:12:25+09:00"
- },
  "G1EJ0J/A": {
   "first_seen": "2026-08-19",
   "first_seen_at": "2026-08-19T12:58:37+09:00",
@@ -1311,10 +1289,10 @@
   "restocked_at": "2026-12-01",
   "restocked_at_at": "2026-12-01T15:12:22+09:00"
  },
- "FGDR4J/A": {
+ "FGDN4J/A": {
   "first_seen": "2026-07-30",
   "last_seen": "2026-12-22",
-  "title": "14インチMacBook Pro [整備済製品] 15コアCPUと16コアGPUを搭載したApple M5 Proチップ - スペースブラック",
+  "title": "14インチMacBook Pro [整備済製品] 15コアCPUと16コアGPUを搭載したApple M5 Proチップ - シルバー",
   "category": "mac",
   "price": 363800,
   "price_history": [
@@ -1329,10 +1307,10 @@
   "restocked_at": "2026-12-22",
   "restocked_at_at": "2026-12-22T17:12:25+09:00"
  },
- "FGDN4J/A": {
+ "FGDR4J/A": {
   "first_seen": "2026-07-30",
   "last_seen": "2026-12-22",
-  "title": "14インチMacBook Pro [整備済製品] 15コアCPUと16コアGPUを搭載したApple M5 Proチップ - シルバー",
+  "title": "14インチMacBook Pro [整備済製品] 15コアCPUと16コアGPUを搭載したApple M5 Proチップ - スペースブラック",
   "category": "mac",
   "price": 363800,
   "price_history": [
@@ -2020,24 +1998,6 @@
   ],
   "sold_out_at": null,
   "baseline": null
- },
- "G1ML9J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-22",
-  "title": "14インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ、Nano-textureディスプレイ - スペースブラック",
-  "category": "mac",
-  "price": 569800,
-  "price_history": [
-   [
-    "2026-07-30",
-    569800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-12-22",
-  "restocked_at_at": "2026-12-22T17:12:25+09:00"
  },
  "G1FF9J/A": {
   "first_seen": "2026-07-30",
@@ -4291,24 +4251,6 @@
   "restocked_at": "2026-12-22",
   "restocked_at_at": "2026-12-22T10:12:21+09:00"
  },
- "FTU73J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-22",
-  "title": "iPhone 15 Pro 128GB - ブラックチタニウム（SIMフリー）[整備済製品]",
-  "category": "iphone",
-  "price": 119800,
-  "price_history": [
-   [
-    "2026-07-30",
-    119800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-12-22",
-  "restocked_at_at": "2026-12-22T17:12:25+09:00"
- },
  "FXVA3J/A": {
   "first_seen": "2026-09-25",
   "first_seen_at": "2026-09-25T12:42:56+09:00",
@@ -4418,24 +4360,6 @@
   "sold_out_at": null,
   "baseline": null,
   "first_seen_at": "2026-07-31T12:00:00+09:00",
-  "restocked_at": "2026-12-22",
-  "restocked_at_at": "2026-12-22T10:12:21+09:00"
- },
- "FYE43J/A": {
-  "first_seen": "2026-10-09",
-  "first_seen_at": "2026-10-09T18:42:40+09:00",
-  "last_seen": "2026-12-22",
-  "title": "iPhone 16 512GB - ピンク（SIMフリー）[整備済製品]",
-  "category": "iphone",
-  "price": 156800,
-  "price_history": [
-   [
-    "2026-10-09",
-    156800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null,
   "restocked_at": "2026-12-22",
   "restocked_at_at": "2026-12-22T10:12:21+09:00"
  },
@@ -5114,6 +5038,82 @@
   "sold_out_at": null,
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
+ },
+ "FDE64J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-22",
+  "title": "14インチMacBook Pro [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
+  "category": "mac",
+  "price": 303800,
+  "price_history": [
+   [
+    "2026-07-30",
+    318800
+   ],
+   [
+    "2026-10-28",
+    303800
+   ]
+  ],
+  "sold_out_at": "2026-12-22",
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-22",
+  "restocked_at_at": "2026-12-22T17:12:25+09:00"
+ },
+ "G1ML9J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-22",
+  "title": "14インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ、Nano-textureディスプレイ - スペースブラック",
+  "category": "mac",
+  "price": 569800,
+  "price_history": [
+   [
+    "2026-07-30",
+    569800
+   ]
+  ],
+  "sold_out_at": "2026-12-22",
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-22",
+  "restocked_at_at": "2026-12-22T17:12:25+09:00"
+ },
+ "FTU73J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-22",
+  "title": "iPhone 15 Pro 128GB - ブラックチタニウム（SIMフリー）[整備済製品]",
+  "category": "iphone",
+  "price": 119800,
+  "price_history": [
+   [
+    "2026-07-30",
+    119800
+   ]
+  ],
+  "sold_out_at": "2026-12-22",
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-22",
+  "restocked_at_at": "2026-12-22T17:12:25+09:00"
+ },
+ "FYE43J/A": {
+  "first_seen": "2026-10-09",
+  "first_seen_at": "2026-10-09T18:42:40+09:00",
+  "last_seen": "2026-12-22",
+  "title": "iPhone 16 512GB - ピンク（SIMフリー）[整備済製品]",
+  "category": "iphone",
+  "price": 156800,
+  "price_history": [
+   [
+    "2026-10-09",
+    156800
+   ]
+  ],
+  "sold_out_at": "2026-12-22",
+  "baseline": null,
+  "restocked_at": "2026-12-22",
+  "restocked_at_at": "2026-12-22T10:12:21+09:00"
  },
  "FYJG3J/A": {
   "first_seen": "2026-08-13",

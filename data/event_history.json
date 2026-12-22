@@ -25961,6 +25961,14 @@
    "price": 303800
   },
   {
+   "part_number": "FDE64J/A",
+   "category": "mac",
+   "title": "14インチMacBook Pro [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
+   "kind": "sold_out",
+   "date": "2026-12-22",
+   "price": 303800
+  },
+  {
    "part_number": "FDHE4J/A",
    "category": "mac",
    "title": "13インチMacBook Air [整備済製品] 10コアCPUと8コアGPUを搭載したApple M5チップ - ミッドナイト",
@@ -26449,6 +26457,14 @@
    "price": 156800
   },
   {
+   "part_number": "FYE43J/A",
+   "category": "iphone",
+   "title": "iPhone 16 512GB - ピンク（SIMフリー）[整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-22",
+   "price": 156800
+  },
+  {
    "part_number": "FYE53J/A",
    "category": "iphone",
    "title": "iPhone 16 512GB - ウルトラマリン（SIMフリー）[整備済製品]",
@@ -26693,6 +26709,14 @@
    "category": "mac",
    "title": "14インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ、Nano-textureディスプレイ - スペースブラック",
    "kind": "restock",
+   "date": "2026-12-22",
+   "price": 569800
+  },
+  {
+   "part_number": "G1ML9J/A",
+   "category": "mac",
+   "title": "14インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ、Nano-textureディスプレイ - スペースブラック",
+   "kind": "sold_out",
    "date": "2026-12-22",
    "price": 569800
   },
