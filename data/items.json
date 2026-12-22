@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22T21:12:20+09:00",
- "count": 267,
+ "generated_at": "2026-12-22T22:12:26+09:00",
+ "count": 265,
  "items": [
   {
    "part_number": "FN893J/A",
@@ -1393,23 +1393,6 @@
    "capacity": "128gb",
    "screen": "",
    "color": "black",
-   "memory": "",
-   "since": "2026-09-25"
-  },
-  {
-   "part_number": "FXVD3J/A",
-   "title": "iPhone 16 Plus 128GB - ピンク（SIMフリー）[整備済製品]",
-   "price": 128800,
-   "url": "https://www.apple.com/jp/shop/product/fxvd3j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-iphone-16-plus-pink-202509?wid=800&hei=800&fmt=webp&qlt=90&.v=V1BDbkFTZDNiSWFzd0lpYlliN2cvVzRndE94dVcyZzFwYkNoWW9lSE1tTEkwRGFoSWtuamJCNVVtaEhsa1l5em5ZdDMremx3N21EQS9OQlBTRXgxeVBBV3ZHem9yMWtoVXdJQ0t3L0Y0M1lyVHF2MHBJUFRRbkJVSW5yQUI3VXc&traceId=1",
-   "category": "iphone",
-   "category_name": "iPhone",
-   "shipping": "24時間以内",
-   "model": "iphone16plus",
-   "year": "",
-   "capacity": "128gb",
-   "screen": "",
-   "color": "pink",
    "memory": "",
    "since": "2026-09-25"
   },
@@ -3146,23 +3129,6 @@
    "color": "purple",
    "memory": "24gb",
    "since": "2026-08-19"
-  },
-  {
-   "part_number": "G1M22J/A",
-   "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スカイブルー",
-   "price": 331800,
-   "url": "https://www.apple.com/jp/shop/product/g1m22j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba15-m5-blue-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=RzRDeEhDSzJOVmhSUDI1ZktlVUQ3U2FSOUVwai9sMDN6YXBVTWUwd1VJWUdyNGVHQk1LRGMzc2hlRVpsWWhBTWk5SGhrZjlNVDEvQUJHaFZKbmlDaXlwdW0rTThNNHZVMGhTd2pTVXk3K1U&traceId=1",
-   "category": "mac",
-   "category_name": "Mac",
-   "shipping": "24時間以内",
-   "model": "macbookair",
-   "year": "2026",
-   "capacity": "1tb",
-   "screen": "15inch",
-   "color": "skyblue",
-   "memory": "32gb",
-   "since": "2026-07-30"
   },
   {
    "part_number": "FFF04J/A",
