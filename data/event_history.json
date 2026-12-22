@@ -26065,6 +26065,14 @@
    "price": 126800
   },
   {
+   "part_number": "FYDX3J/A",
+   "category": "iphone",
+   "title": "iPhone 16 256GB - ホワイト（SIMフリー）[整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-22",
+   "price": 126800
+  },
+  {
    "part_number": "FYE03J/A",
    "category": "iphone",
    "title": "iPhone 16 256GB - ウルトラマリン（SIMフリー）[整備済製品]",
@@ -26095,6 +26103,14 @@
    "kind": "restock",
    "date": "2026-12-22",
    "price": 156800
+  },
+  {
+   "part_number": "G1JVYJ/A",
+   "category": "mac",
+   "title": "Mac mini [整備済製品] 14コアCPUと20コアGPUを搭載したApple M4 Proチップ、10Gb Ethernet",
+   "kind": "sold_out",
+   "date": "2026-12-22",
+   "price": 711800
   },
   {
    "part_number": "G1K74J/A",

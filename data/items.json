@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22T11:12:20+09:00",
- "count": 237,
+ "generated_at": "2026-12-22T12:12:20+09:00",
+ "count": 235,
  "items": [
   {
    "part_number": "FN893J/A",
@@ -1533,23 +1533,6 @@
    "since": "2026-09-25"
   },
   {
-   "part_number": "FYDX3J/A",
-   "title": "iPhone 16 256GB - ホワイト（SIMフリー）[整備済製品]",
-   "price": 126800,
-   "url": "https://www.apple.com/jp/shop/product/fydx3j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-iphone-16-white-202509?wid=800&hei=800&fmt=webp&qlt=90&.v=V1BDbkFTZDNiSWFzd0lpYlliN2cvY2l4N0lEL1BnMUZQd3AyL1VYM2RVR09wQXdCN3lGYWkxbXNwOVQ5K1pwWUR5ZVpDdUpVU08vSGU1ZXgwbmQ5Rm8xTWlNdjR5eE5VcXRuMWNocHA1bXc&traceId=1",
-   "category": "iphone",
-   "category_name": "iPhone",
-   "shipping": "24時間以内",
-   "model": "iphone16",
-   "year": "",
-   "capacity": "256gb",
-   "screen": "",
-   "color": "white",
-   "memory": "",
-   "since": "2026-09-03"
-  },
-  {
    "part_number": "FYE03J/A",
    "title": "iPhone 16 256GB - ウルトラマリン（SIMフリー）[整備済製品]",
    "price": 126800,
@@ -2245,23 +2228,6 @@
    "color": "spaceblack",
    "memory": "48gb",
    "since": "2026-07-30"
-  },
-  {
-   "part_number": "G1JVYJ/A",
-   "title": "Mac mini [整備済製品] 14コアCPUと20コアGPUを搭載したApple M4 Proチップ、10Gb Ethernet",
-   "price": 711800,
-   "url": "https://www.apple.com/jp/shop/product/g1jvyj/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mac-mini-pro-202501?wid=800&hei=800&fmt=webp&qlt=90&.v=MUZqZ3JUM0g1Wk9tcDV3bml3ODVUYU1ZTzY4RFpJSTBEWE10WnU3Y0lFS25zSXdJWE5qWENkcDE2MnZHK1ptc3JiOFZFN3FUV0tKQTBFRm1maXhPRDlwdnRJditNRFBWdkM0dkhYaTY4MUU&traceId=1",
-   "category": "mac",
-   "category_name": "Mac",
-   "shipping": "24時間以内",
-   "model": "macmini",
-   "year": "2024",
-   "capacity": "4tb",
-   "screen": "",
-   "color": "silver",
-   "memory": "64gb",
-   "since": "2026-08-19"
   },
   {
    "part_number": "G1MH3J/A",
