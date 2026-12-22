@@ -25921,6 +25921,14 @@
    "price": 135800
   },
   {
+   "part_number": "FEH34J/A",
+   "category": "watch",
+   "title": "Apple Watch SE 3（GPSモデル）- 40mmスターライトアルミニウムケースとS/Mスターライトスポーツバンド [整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-22",
+   "price": 35800
+  },
+  {
    "part_number": "FF8H4J/A",
    "category": "watch",
    "title": "Apple Watch Series 11（GPS + Cellularモデル）- 42mmシルバーアルミニウムケースとS/Mパープルフォグスポーツバンド [整備済製品]",
@@ -25993,6 +26001,14 @@
    "price": 128800
   },
   {
+   "part_number": "FXVC3J/A",
+   "category": "iphone",
+   "title": "iPhone 16 Plus 128GB - ホワイト（SIMフリー）[整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-22",
+   "price": 128800
+  },
+  {
    "part_number": "FXVD3J/A",
    "category": "iphone",
    "title": "iPhone 16 Plus 128GB - ピンク（SIMフリー）[整備済製品]",
@@ -26013,6 +26029,14 @@
    "category": "iphone",
    "title": "iPhone 16 Plus 256GB - ホワイト（SIMフリー）[整備済製品]",
    "kind": "restock",
+   "date": "2026-12-22",
+   "price": 140800
+  },
+  {
+   "part_number": "FXVH3J/A",
+   "category": "iphone",
+   "title": "iPhone 16 Plus 256GB - ホワイト（SIMフリー）[整備済製品]",
+   "kind": "sold_out",
    "date": "2026-12-22",
    "price": 140800
   },
@@ -26081,6 +26105,14 @@
    "price": 126800
   },
   {
+   "part_number": "FYE03J/A",
+   "category": "iphone",
+   "title": "iPhone 16 256GB - ウルトラマリン（SIMフリー）[整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-22",
+   "price": 126800
+  },
+  {
    "part_number": "FYE33J/A",
    "category": "iphone",
    "title": "iPhone 16 512GB - ホワイト（SIMフリー）[整備済製品]",
@@ -26101,6 +26133,14 @@
    "category": "iphone",
    "title": "iPhone 16 512GB - ウルトラマリン（SIMフリー）[整備済製品]",
    "kind": "restock",
+   "date": "2026-12-22",
+   "price": 156800
+  },
+  {
+   "part_number": "FYE53J/A",
+   "category": "iphone",
+   "title": "iPhone 16 512GB - ウルトラマリン（SIMフリー）[整備済製品]",
+   "kind": "sold_out",
    "date": "2026-12-22",
    "price": 156800
   },
