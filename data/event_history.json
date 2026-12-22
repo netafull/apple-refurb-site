@@ -26049,6 +26049,14 @@
    "price": 126800
   },
   {
+   "part_number": "FYDW3J/A",
+   "category": "iphone",
+   "title": "iPhone 16 256GB - ブラック（SIMフリー）[整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-22",
+   "price": 126800
+  },
+  {
    "part_number": "FYDX3J/A",
    "category": "iphone",
    "title": "iPhone 16 256GB - ホワイト（SIMフリー）[整備済製品]",
@@ -26095,6 +26103,14 @@
    "kind": "sold_out",
    "date": "2026-12-22",
    "price": 322800
+  },
+  {
+   "part_number": "G1N2FJ/A",
+   "category": "mac",
+   "title": "16インチMacBook Pro [整備済製品] 18コアCPUと40コアGPUを搭載したApple M5 Maxチップ - スペースブラック",
+   "kind": "sold_out",
+   "date": "2026-12-22",
+   "price": 1180800
   }
  ]
 }

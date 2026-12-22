@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22T10:12:21+09:00",
- "count": 239,
+ "generated_at": "2026-12-22T11:12:20+09:00",
+ "count": 237,
  "items": [
   {
    "part_number": "FN893J/A",
@@ -1533,23 +1533,6 @@
    "since": "2026-09-25"
   },
   {
-   "part_number": "FYDW3J/A",
-   "title": "iPhone 16 256GB - ブラック（SIMフリー）[整備済製品]",
-   "price": 126800,
-   "url": "https://www.apple.com/jp/shop/product/fydw3j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-iphone-16-black-202509?wid=800&hei=800&fmt=webp&qlt=90&.v=V1BDbkFTZDNiSWFzd0lpYlliN2cvY3pCMVIvano0djhidnZ6RVNGUzBXU09wQXdCN3lGYWkxbXNwOVQ5K1pwWUR5ZVpDdUpVU08vSGU1ZXgwbmQ5RmdjYmkxR1IxcEMzVFVzSUw5YU9ZeVk&traceId=1",
-   "category": "iphone",
-   "category_name": "iPhone",
-   "shipping": "24時間以内",
-   "model": "iphone16",
-   "year": "",
-   "capacity": "256gb",
-   "screen": "",
-   "color": "black",
-   "memory": "",
-   "since": "2026-08-01"
-  },
-  {
    "part_number": "FYDX3J/A",
    "title": "iPhone 16 256GB - ホワイト（SIMフリー）[整備済製品]",
    "price": 126800,
@@ -1956,23 +1939,6 @@
    "color": "silver",
    "memory": "48gb",
    "since": "2026-09-14"
-  },
-  {
-   "part_number": "G1N2FJ/A",
-   "title": "16インチMacBook Pro [整備済製品] 18コアCPUと40コアGPUを搭載したApple M5 Maxチップ - スペースブラック",
-   "price": 1180800,
-   "url": "https://www.apple.com/jp/shop/product/g1n2fj/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp16-m5-spaceblack-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=TGFvMzVxTG1qaGZ0MGErRmlGQ3ZpYnNSbmd1eG5SQ2hJT2p2dGxDNGJlNXc3cktFeUtxVnN6Nmh5SDVyeU96Nm5ZdDMremx3N21EQS9OQlBTRXgxeUFKSGpwS2IzbW9GRnhuTmJPeUJKa0xXcXVqdkEwa1dyZWtYOGQzeVl6SUs&traceId=1",
-   "category": "mac",
-   "category_name": "Mac",
-   "shipping": "24時間以内",
-   "model": "macbookpro",
-   "year": "2026",
-   "capacity": "4tb",
-   "screen": "16inch",
-   "color": "spaceblack",
-   "memory": "128gb",
-   "since": "2026-07-30"
   },
   {
    "part_number": "G1FW2J/A",
