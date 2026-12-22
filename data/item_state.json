@@ -353,24 +353,6 @@
   "restocked_at": "2026-12-22",
   "restocked_at_at": "2026-12-22T14:12:23+09:00"
  },
- "G1LT0J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-22",
-  "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト",
-  "category": "mac",
-  "price": 253800,
-  "price_history": [
-   [
-    "2026-07-30",
-    253800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-12-22",
-  "restocked_at_at": "2026-12-22T17:12:25+09:00"
- },
  "G1LW0J/A": {
   "first_seen": "2026-07-30",
   "last_seen": "2026-12-22",
@@ -2066,24 +2048,6 @@
   "first_seen_at": "2026-07-30T12:00:00+09:00",
   "restocked_at": "2026-12-01",
   "restocked_at_at": "2026-12-01T12:12:26+09:00"
- },
- "G1N02J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-22",
-  "title": "16インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ - スペースブラック",
-  "category": "mac",
-  "price": 594800,
-  "price_history": [
-   [
-    "2026-07-30",
-    594800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-12-22",
-  "restocked_at_at": "2026-12-22T17:12:25+09:00"
  },
  "G1N07J/A": {
   "first_seen": "2026-08-08",
@@ -4980,6 +4944,42 @@
   "sold_out_at": null,
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
+ },
+ "G1LT0J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-22",
+  "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト",
+  "category": "mac",
+  "price": 253800,
+  "price_history": [
+   [
+    "2026-07-30",
+    253800
+   ]
+  ],
+  "sold_out_at": "2026-12-22",
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-22",
+  "restocked_at_at": "2026-12-22T17:12:25+09:00"
+ },
+ "G1N02J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-22",
+  "title": "16インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ - スペースブラック",
+  "category": "mac",
+  "price": 594800,
+  "price_history": [
+   [
+    "2026-07-30",
+    594800
+   ]
+  ],
+  "sold_out_at": "2026-12-22",
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-22",
+  "restocked_at_at": "2026-12-22T17:12:25+09:00"
  },
  "FDE34J/A": {
   "first_seen": "2026-08-04",
