@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23T10:12:21+09:00",
- "count": 258,
+ "generated_at": "2026-12-23T11:12:19+09:00",
+ "count": 257,
  "items": [
   {
    "part_number": "FN893J/A",
@@ -1159,21 +1159,21 @@
    "since": "2026-07-30"
   },
   {
-   "part_number": "FCNJ4J/A",
-   "title": "13インチiPad Air（M3）Wi-Fi 128GB - ブルー [整備済製品]",
-   "price": 135800,
-   "url": "https://www.apple.com/jp/shop/product/fcnj4j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-ipad-air-2nd-gen-wifi-blue-202509?wid=800&hei=800&fmt=webp&qlt=90&.v=ejFkbU9MZ3c3VG10WjJvMnd0Uit3aThIZ0o0WGZWK1hhcFBpamhBNVlSQitKZVlMeDB0R05ZNm4rSm0zN044SlZEbzNiWnNBK2NFaHpzYXZPR3JUT3VKZVh6REdCb3NhUkU0K1Z6WFRtbDlZYmpoU09hbjJIQjI3VmlDbmFjR00&traceId=1",
+   "part_number": "FXN83J/A",
+   "title": "iPad mini（A17 Pro）Wi‑Fi 128GB - スターライト [整備済製品]",
+   "price": 84800,
+   "url": "https://www.apple.com/jp/shop/product/fxn83j/a",
+   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-ipad-mini-7th-gen-wifi-starlight-202603?wid=800&hei=800&fmt=webp&qlt=90&.v=dElmSGF2ODJXckVVcy9wNmZBVXE0WWpJRnVnclN6dnVpZjMvdE5sckxoMzRLK011UnF1dVpQZGprZ1dlRG0zUWJEZlBJQ2ZHV1F3ZXMxVnZTTG94Yi9jVTIwcEJjL3Axby9SNE1La0phb1hJNVJGcG9KUjMyU1dtOUhxc3oyTk0&traceId=1",
    "category": "ipad",
    "category_name": "iPad",
    "shipping": "24時間以内",
-   "model": "ipadair_13",
-   "year": "2025",
+   "model": "ipadmini6",
+   "year": "2024",
    "capacity": "128gb",
-   "screen": "13inch",
-   "color": "blue",
+   "screen": "8_3inch",
+   "color": "starlight",
    "memory": "",
-   "since": "2026-07-30"
+   "since": "2026-08-28"
   },
   {
    "part_number": "FU6Y3J/A",
@@ -3875,23 +3875,6 @@
    "capacity": "512gb",
    "screen": "15inch",
    "color": "silver",
-   "memory": "16gb",
-   "since": "2026-07-30"
-  },
-  {
-   "part_number": "FDVQ4J/A",
-   "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スカイブルー",
-   "price": 223800,
-   "url": "https://www.apple.com/jp/shop/product/fdvq4j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba15-m5-blue-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=RzRDeEhDSzJOVmhSUDI1ZktlVUQ3U2FSOUVwai9sMDN6YXBVTWUwd1VJWUdyNGVHQk1LRGMzc2hlRVpsWWhBTWk5SGhrZjlNVDEvQUJHaFZKbmlDaXlwdW0rTThNNHZVMGhTd2pTVXk3K1U&traceId=1",
-   "category": "mac",
-   "category_name": "Mac",
-   "shipping": "24時間以内",
-   "model": "macbookair",
-   "year": "2026",
-   "capacity": "512gb",
-   "screen": "15inch",
-   "color": "skyblue",
    "memory": "16gb",
    "since": "2026-07-30"
   },
