@@ -3,7 +3,7 @@
   "site": "apple",
   "site_name": "林檎ポチ",
   "site_url": "https://apple.netaful.jp/",
-  "generated": "2026-12-23T15:12:28+09:00",
+  "generated": "2026-12-23T16:12:25+09:00",
   "items": [
     {
       "id": "apple:G1N2FJ/A",
@@ -45,17 +45,6 @@
       "date": "2026-12-22",
       "note": "¥744,800",
       "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp16-m5-spaceblack-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=TGFvMzVxTG1qaGZ0MGErRmlGQ3ZpYnNSbmd1eG5SQ2hJT2p2dGxDNGJlNXc3cktFeUtxVnN6Nmh5SDVyeU96Nm5ZdDMremx3N21EQS9OQlBTRXgxeUFKSGpwS2IzbW9GRnhuTmJPeUJKa0xXcXVqdkEwa1dyZWtYOGQzeVl6SUs&traceId=1",
-      "source": "apple",
-      "source_name": "林檎ポチ",
-      "icon": null
-    },
-    {
-      "id": "apple:G1MW8J/A",
-      "title": "16インチMacBook Pro 18コアCPUと20コアGPUを搭載したApple M5 Proチップ、Nano-textureディスプレイ - シルバー",
-      "url": "https://apple.netaful.jp/mac/",
-      "date": "2026-12-22",
-      "note": "¥693,800",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp16-m5-silver-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=TGFvMzVxTG1qaGZ0MGErRmlGQ3ZpVWttVlFCOEUrN0xiSDJ5REt1Z3lzK09wQXdCN3lGYWkxbXNwOVQ5K1pwWUR5ZVpDdUpVU08vSGU1ZXgwbmQ5Rm04eUdUdmRjVUdsdUVmZzJlSDc2WVk&traceId=1",
       "source": "apple",
       "source_name": "林檎ポチ",
       "icon": null
@@ -215,12 +204,23 @@
       "icon": null
     },
     {
-      "id": "apple:FFEN4J/A",
-      "title": "Studio Display XDR - 標準ガラス - VESAマウントアダプタ",
+      "id": "apple:G1K18J/A",
+      "title": "24インチiMac 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet、Nano-textureガラス - シルバー",
       "url": "https://apple.netaful.jp/mac/",
       "date": "2026-12-22",
-      "note": "¥406,800",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MFEN4?wid=800&hei=800&fmt=webp&qlt=90&.v=TENaT0x6UWx1RWZIZU1nelZPVXdrYWRVZ291ZVRzcSt0VFNnUXNnUWo1UWZ3d1lxekI0WWRuQkNDNVVjRFFVdHhyTFM4SWxqQ1JFcDh0c0k4a2Ivenc&traceId=1",
+      "note": "¥368,800",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-imac-touch-id-silver-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=bkJMZndVZ3FmczBxSlhwVSsrTHZnYlFUb0ZSMW9kR1Vuc0x1WDFDR3ZRNklnUEg4RFNibTl1dHowYmhhdWtZTnZjRDZ3U3RCY3ZWM1JDUm5wVzZQNXV2a0pBSTZYNXNPMUVsVUwxRzhHK0JnNGVjVzBnbEZmbUJGTlFHOFpPb2U&traceId=1",
+      "source": "apple",
+      "source_name": "林檎ポチ",
+      "icon": null
+    },
+    {
+      "id": "apple:G1K17J/A",
+      "title": "24インチiMac 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet、Nano-textureガラス - シルバー",
+      "url": "https://apple.netaful.jp/mac/",
+      "date": "2026-12-22",
+      "note": "¥336,800→¥322,800（4%OFF）",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-imac-touch-id-silver-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=bkJMZndVZ3FmczBxSlhwVSsrTHZnYlFUb0ZSMW9kR1Vuc0x1WDFDR3ZRNklnUEg4RFNibTl1dHowYmhhdWtZTnZjRDZ3U3RCY3ZWM1JDUm5wVzZQNXV2a0pBSTZYNXNPMUVsVUwxRzhHK0JnNGVjVzBnbEZmbUJGTlFHOFpPb2U&traceId=1",
       "source": "apple",
       "source_name": "林檎ポチ",
       "icon": null

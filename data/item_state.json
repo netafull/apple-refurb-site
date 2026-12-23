@@ -1131,24 +1131,6 @@
   "sold_out_at": null,
   "baseline": null
  },
- "FFEN4J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-23",
-  "title": "Studio Display XDR [整備済製品] - 標準ガラス - VESAマウントアダプタ",
-  "category": "mac",
-  "price": 406800,
-  "price_history": [
-   [
-    "2026-07-30",
-    406800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-12-22",
-  "restocked_at_at": "2026-12-22T14:12:23+09:00"
- },
  "G1K13J/A": {
   "first_seen": "2026-09-08",
   "first_seen_at": "2026-09-08T14:12:20+09:00",
@@ -1938,24 +1920,6 @@
   "sold_out_at": null,
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
- },
- "G1MW8J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-23",
-  "title": "16インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ、Nano-textureディスプレイ - シルバー",
-  "category": "mac",
-  "price": 693800,
-  "price_history": [
-   [
-    "2026-07-30",
-    693800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-12-22",
-  "restocked_at_at": "2026-12-22T17:12:25+09:00"
  },
  "G1MH3J/A": {
   "first_seen": "2026-09-14",
@@ -4640,6 +4604,42 @@
   "sold_out_at": null,
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
+ },
+ "FFEN4J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-23",
+  "title": "Studio Display XDR [整備済製品] - 標準ガラス - VESAマウントアダプタ",
+  "category": "mac",
+  "price": 406800,
+  "price_history": [
+   [
+    "2026-07-30",
+    406800
+   ]
+  ],
+  "sold_out_at": "2026-12-23",
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-22",
+  "restocked_at_at": "2026-12-22T14:12:23+09:00"
+ },
+ "G1MW8J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-23",
+  "title": "16インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ、Nano-textureディスプレイ - シルバー",
+  "category": "mac",
+  "price": 693800,
+  "price_history": [
+   [
+    "2026-07-30",
+    693800
+   ]
+  ],
+  "sold_out_at": "2026-12-23",
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-22",
+  "restocked_at_at": "2026-12-22T17:12:25+09:00"
  },
  "FDVC4J/A": {
   "first_seen": "2026-07-30",
