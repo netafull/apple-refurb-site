@@ -3,19 +3,8 @@
   "site": "apple",
   "site_name": "林檎ポチ",
   "site_url": "https://apple.netaful.jp/",
-  "generated": "2026-12-23T12:12:19+09:00",
+  "generated": "2026-12-23T13:12:22+09:00",
   "items": [
-    {
-      "id": "apple:FEH34J/A",
-      "title": "Apple Watch SE 3（GPSモデル）- 40mmスターライトアルミニウムケースとS/Mスターライトスポーツバンド",
-      "url": "https://apple.netaful.jp/watch/",
-      "date": "2026-12-23",
-      "note": "¥35,800",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-40-se-3-nc-alum-starlight-sport-band-starlight?wid=800&hei=800&fmt=webp&qlt=90&.v=QlR1TWJ1bWFJSXhxdGpVYU0yZEN5ZVZ6bnBsQXlmQ1JlLzNRTjN5bis0b1A4cGZ3Q2I5QjJxdkFhb2tIR0JEYXFHUXMrZ0dpRFhKT1A1OXB1blBRZWFkVWdvdWVUc3ErdFRTZ1FzZ1FqNVRiWnRmaGtUWlc2bkV2OFNZanVYejk4MWtHRk1qSzl0UEZPdzFnSktVWndR&traceId=1",
-      "source": "apple",
-      "source_name": "林檎ポチ",
-      "icon": null
-    },
     {
       "id": "apple:G1N2FJ/A",
       "title": "16インチMacBook Pro 18コアCPUと40コアGPUを搭載したApple M5 Maxチップ - スペースブラック",
@@ -221,6 +210,17 @@
       "date": "2026-12-22",
       "note": "¥223,800",
       "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba15-m5-silver-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=RzRDeEhDSzJOVmhSUDI1ZktlVUQ3VWttVlFCOEUrN0xiSDJ5REt1Z3lzK09wQXdCN3lGYWkxbXNwOVQ5K1pwWUR5ZVpDdUpVU08vSGU1ZXgwbmQ5Rms3Y0czSVNtZnZuMFAvNHZmM1RYd1k&traceId=1",
+      "source": "apple",
+      "source_name": "林檎ポチ",
+      "icon": null
+    },
+    {
+      "id": "apple:FFEP4J/A",
+      "title": "Studio Display XDR - Nano-textureガラス - 傾きと高さを調整できるスタンド",
+      "url": "https://apple.netaful.jp/mac/",
+      "date": "2026-12-22",
+      "note": "¥509,800",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MFEP4?wid=800&hei=800&fmt=webp&qlt=90&.v=YXR5eXhqQ1UxNW1NREQyY3cvUHlocWRVZ291ZVRzcSt0VFNnUXNnUWo1UWZ3d1lxekI0WWRuQkNDNVVjRFFVdFJVc09EbWplU3U4V2F2OVp5czVpNlE&traceId=1",
       "source": "apple",
       "source_name": "林檎ポチ",
       "icon": null
