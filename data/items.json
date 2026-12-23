@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23T20:12:25+09:00",
- "count": 249,
+ "generated_at": "2026-12-23T21:12:24+09:00",
+ "count": 248,
  "items": [
   {
    "part_number": "FN893J/A",
@@ -3758,23 +3758,6 @@
    "color": "silver",
    "memory": "16gb",
    "since": "2026-07-30"
-  },
-  {
-   "part_number": "G1E80J/A",
-   "title": "24インチiMac [整備済製品] 8コアCPUと8コアGPUを搭載したApple M4チップ、ギガビットEthernet - オレンジ",
-   "price": 201800,
-   "url": "https://www.apple.com/jp/shop/product/g1e80j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-imac-orange-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=SitTeGk4U1hDeGhzOXZkYjBGektRZ3RoOVdDZXp0UWNGQWpzNzRpNEoxdWVEL3lKSDg2bFdqdDJJSFNKbFlRNmppU2w4VFNSVERQaklTcWlPMFlGdTAwY3F6Z0JpWEp4NVhLQmdaUTkvUjA&traceId=1",
-   "category": "mac",
-   "category_name": "Mac",
-   "shipping": "24時間以内",
-   "model": "imac",
-   "year": "2024",
-   "capacity": "256gb",
-   "screen": "24inch",
-   "color": "orange",
-   "memory": "16gb",
-   "since": "2026-12-01"
   },
   {
    "part_number": "FWUC3J/A",
