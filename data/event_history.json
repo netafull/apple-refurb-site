@@ -26985,6 +26985,14 @@
    "price": 223800
   },
   {
+   "part_number": "FEH34J/A",
+   "category": "watch",
+   "title": "Apple Watch SE 3（GPSモデル）- 40mmスターライトアルミニウムケースとS/Mスターライトスポーツバンド [整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-23",
+   "price": 35800
+  },
+  {
    "part_number": "FFEW4J/A",
    "category": "mac",
    "title": "Studio Display [整備済製品] - 標準ガラス - 傾きと高さを調整できるスタンド",
@@ -27001,12 +27009,28 @@
    "price": 84800
   },
   {
+   "part_number": "FXN83J/A",
+   "category": "ipad",
+   "title": "iPad mini（A17 Pro）Wi‑Fi 128GB - スターライト [整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-23",
+   "price": 84800
+  },
+  {
    "part_number": "FXVA3J/A",
    "category": "iphone",
    "title": "iPhone 16 Plus 128GB - ブラック（SIMフリー）[整備済製品]",
    "kind": "sold_out",
    "date": "2026-12-23",
    "price": 128800
+  },
+  {
+   "part_number": "G1N08J/A",
+   "category": "mac",
+   "title": "16インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ、Nano-textureディスプレイ - スペースブラック",
+   "kind": "sold_out",
+   "date": "2026-12-23",
+   "price": 693800
   },
   {
    "part_number": "G1N2BJ/A",

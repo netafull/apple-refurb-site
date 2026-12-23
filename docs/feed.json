@@ -3,15 +3,15 @@
   "site": "apple",
   "site_name": "林檎ポチ",
   "site_url": "https://apple.netaful.jp/",
-  "generated": "2026-12-23T11:12:19+09:00",
+  "generated": "2026-12-23T12:12:19+09:00",
   "items": [
     {
-      "id": "apple:FXN83J/A",
-      "title": "iPad mini（A17 Pro）Wi‑Fi 128GB - スターライト",
-      "url": "https://apple.netaful.jp/ipad/",
+      "id": "apple:FEH34J/A",
+      "title": "Apple Watch SE 3（GPSモデル）- 40mmスターライトアルミニウムケースとS/Mスターライトスポーツバンド",
+      "url": "https://apple.netaful.jp/watch/",
       "date": "2026-12-23",
-      "note": "¥84,800",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-ipad-mini-7th-gen-wifi-starlight-202603?wid=800&hei=800&fmt=webp&qlt=90&.v=dElmSGF2ODJXckVVcy9wNmZBVXE0WWpJRnVnclN6dnVpZjMvdE5sckxoMzRLK011UnF1dVpQZGprZ1dlRG0zUWJEZlBJQ2ZHV1F3ZXMxVnZTTG94Yi9jVTIwcEJjL3Axby9SNE1La0phb1hJNVJGcG9KUjMyU1dtOUhxc3oyTk0&traceId=1",
+      "note": "¥35,800",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-40-se-3-nc-alum-starlight-sport-band-starlight?wid=800&hei=800&fmt=webp&qlt=90&.v=QlR1TWJ1bWFJSXhxdGpVYU0yZEN5ZVZ6bnBsQXlmQ1JlLzNRTjN5bis0b1A4cGZ3Q2I5QjJxdkFhb2tIR0JEYXFHUXMrZ0dpRFhKT1A1OXB1blBRZWFkVWdvdWVUc3ErdFRTZ1FzZ1FqNVRiWnRmaGtUWlc2bkV2OFNZanVYejk4MWtHRk1qSzl0UEZPdzFnSktVWndR&traceId=1",
       "source": "apple",
       "source_name": "林檎ポチ",
       "icon": null
@@ -67,17 +67,6 @@
       "date": "2026-12-22",
       "note": "¥693,800",
       "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp16-m5-silver-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=TGFvMzVxTG1qaGZ0MGErRmlGQ3ZpVWttVlFCOEUrN0xiSDJ5REt1Z3lzK09wQXdCN3lGYWkxbXNwOVQ5K1pwWUR5ZVpDdUpVU08vSGU1ZXgwbmQ5Rm04eUdUdmRjVUdsdUVmZzJlSDc2WVk&traceId=1",
-      "source": "apple",
-      "source_name": "林檎ポチ",
-      "icon": null
-    },
-    {
-      "id": "apple:G1N08J/A",
-      "title": "16インチMacBook Pro 18コアCPUと20コアGPUを搭載したApple M5 Proチップ、Nano-textureディスプレイ - スペースブラック",
-      "url": "https://apple.netaful.jp/mac/",
-      "date": "2026-12-22",
-      "note": "¥693,800",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp16-m5-spaceblack-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=TGFvMzVxTG1qaGZ0MGErRmlGQ3ZpYnNSbmd1eG5SQ2hJT2p2dGxDNGJlNXc3cktFeUtxVnN6Nmh5SDVyeU96Nm5ZdDMremx3N21EQS9OQlBTRXgxeUFKSGpwS2IzbW9GRnhuTmJPeUJKa0xXcXVqdkEwa1dyZWtYOGQzeVl6SUs&traceId=1",
       "source": "apple",
       "source_name": "林檎ポチ",
       "icon": null
@@ -221,6 +210,17 @@
       "date": "2026-12-22",
       "note": "¥270,800",
       "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba15-m5-starlight-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=RzRDeEhDSzJOVmhSUDI1ZktlVUQ3UkdDVVZSQmZhUmNkQnlYZ0RMQUJGQmVFR3BNVCtOSS9iaVo4aVVFYkF3VnlPWjFvdU5EZVdwUnRCZ2RHSDBFS3NINnpIaFd1b2FVRXV6MmZ6R3RQakc1dDgvV3BhU1hoSzFPUEZjam5HQ2g&traceId=1",
+      "source": "apple",
+      "source_name": "林檎ポチ",
+      "icon": null
+    },
+    {
+      "id": "apple:FDV94J/A",
+      "title": "15インチMacBook Air 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
+      "url": "https://apple.netaful.jp/mac/",
+      "date": "2026-12-22",
+      "note": "¥223,800",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba15-m5-silver-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=RzRDeEhDSzJOVmhSUDI1ZktlVUQ3VWttVlFCOEUrN0xiSDJ5REt1Z3lzK09wQXdCN3lGYWkxbXNwOVQ5K1pwWUR5ZVpDdUpVU08vSGU1ZXgwbmQ5Rms3Y0czSVNtZnZuMFAvNHZmM1RYd1k&traceId=1",
       "source": "apple",
       "source_name": "林檎ポチ",
       "icon": null

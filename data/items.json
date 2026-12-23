@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23T11:12:19+09:00",
- "count": 257,
+ "generated_at": "2026-12-23T12:12:19+09:00",
+ "count": 256,
  "items": [
   {
    "part_number": "FN893J/A",
@@ -1159,23 +1159,6 @@
    "since": "2026-07-30"
   },
   {
-   "part_number": "FXN83J/A",
-   "title": "iPad mini（A17 Pro）Wi‑Fi 128GB - スターライト [整備済製品]",
-   "price": 84800,
-   "url": "https://www.apple.com/jp/shop/product/fxn83j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-ipad-mini-7th-gen-wifi-starlight-202603?wid=800&hei=800&fmt=webp&qlt=90&.v=dElmSGF2ODJXckVVcy9wNmZBVXE0WWpJRnVnclN6dnVpZjMvdE5sckxoMzRLK011UnF1dVpQZGprZ1dlRG0zUWJEZlBJQ2ZHV1F3ZXMxVnZTTG94Yi9jVTIwcEJjL3Axby9SNE1La0phb1hJNVJGcG9KUjMyU1dtOUhxc3oyTk0&traceId=1",
-   "category": "ipad",
-   "category_name": "iPad",
-   "shipping": "24時間以内",
-   "model": "ipadmini6",
-   "year": "2024",
-   "capacity": "128gb",
-   "screen": "8_3inch",
-   "color": "starlight",
-   "memory": "",
-   "since": "2026-08-28"
-  },
-  {
    "part_number": "FU6Y3J/A",
    "title": "iPhone 15 Pro Max 1TB - ブラックチタニウム（SIMフリー）[整備済製品]",
    "price": 211800,
@@ -2124,23 +2107,6 @@
    "capacity": "2tb",
    "screen": "16inch",
    "color": "silver",
-   "memory": "64gb",
-   "since": "2026-07-30"
-  },
-  {
-   "part_number": "G1N08J/A",
-   "title": "16インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ、Nano-textureディスプレイ - スペースブラック",
-   "price": 693800,
-   "url": "https://www.apple.com/jp/shop/product/g1n08j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp16-m5-spaceblack-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=TGFvMzVxTG1qaGZ0MGErRmlGQ3ZpYnNSbmd1eG5SQ2hJT2p2dGxDNGJlNXc3cktFeUtxVnN6Nmh5SDVyeU96Nm5ZdDMremx3N21EQS9OQlBTRXgxeUFKSGpwS2IzbW9GRnhuTmJPeUJKa0xXcXVqdkEwa1dyZWtYOGQzeVl6SUs&traceId=1",
-   "category": "mac",
-   "category_name": "Mac",
-   "shipping": "24時間以内",
-   "model": "macbookpro",
-   "year": "2026",
-   "capacity": "2tb",
-   "screen": "16inch",
-   "color": "spaceblack",
    "memory": "64gb",
    "since": "2026-07-30"
   },
@@ -4353,6 +4319,23 @@
    "color": "",
    "memory": "",
    "since": "2026-08-01"
+  },
+  {
+   "part_number": "FEH34J/A",
+   "title": "Apple Watch SE 3（GPSモデル）- 40mmスターライトアルミニウムケースとS/Mスターライトスポーツバンド [整備済製品]",
+   "price": 35800,
+   "url": "https://www.apple.com/jp/shop/product/feh34j/a",
+   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-40-se-3-nc-alum-starlight-sport-band-starlight?wid=800&hei=800&fmt=webp&qlt=90&.v=QlR1TWJ1bWFJSXhxdGpVYU0yZEN5ZVZ6bnBsQXlmQ1JlLzNRTjN5bis0b1A4cGZ3Q2I5QjJxdkFhb2tIR0JEYXFHUXMrZ0dpRFhKT1A1OXB1blBRZWFkVWdvdWVUc3ErdFRTZ1FzZ1FqNVRiWnRmaGtUWlc2bkV2OFNZanVYejk4MWtHRk1qSzl0UEZPdzFnSktVWndR&traceId=1",
+   "category": "watch",
+   "category_name": "Apple Watch",
+   "shipping": "24時間以内",
+   "model": "watchse3",
+   "year": "",
+   "capacity": "",
+   "screen": "",
+   "color": "",
+   "memory": "",
+   "since": "2026-08-14"
   },
   {
    "part_number": "FEH54J/A",
