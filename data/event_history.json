@@ -26961,6 +26961,14 @@
    "price": 1180800
   },
   {
+   "part_number": "FCNH4J/A",
+   "category": "ipad",
+   "title": "13インチiPad Air（M3）Wi-Fi 128GB - スペースグレイ [整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-23",
+   "price": 135800
+  },
+  {
    "part_number": "FCNJ4J/A",
    "category": "ipad",
    "title": "13インチiPad Air（M3）Wi-Fi 128GB - ブルー [整備済製品]",
@@ -27061,6 +27069,14 @@
    "category": "iphone",
    "title": "iPhone 16 Plus 128GB - ブラック（SIMフリー）[整備済製品]",
    "kind": "sold_out",
+   "date": "2026-12-23",
+   "price": 128800
+  },
+  {
+   "part_number": "FXVD3J/A",
+   "category": "iphone",
+   "title": "iPhone 16 Plus 128GB - ピンク（SIMフリー）[整備済製品]",
+   "kind": "restock",
    "date": "2026-12-23",
    "price": 128800
   },
