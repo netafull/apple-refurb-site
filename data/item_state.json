@@ -835,42 +835,6 @@
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
  },
- "FDVC4J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-23",
-  "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
-  "category": "mac",
-  "price": 301800,
-  "price_history": [
-   [
-    "2026-07-30",
-    301800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-12-22",
-  "restocked_at_at": "2026-12-22T17:12:25+09:00"
- },
- "FDVU4J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-23",
-  "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スカイブルー",
-  "category": "mac",
-  "price": 301800,
-  "price_history": [
-   [
-    "2026-07-30",
-    301800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-12-22",
-  "restocked_at_at": "2026-12-22T17:12:25+09:00"
- },
  "G1EJ0J/A": {
   "first_seen": "2026-08-19",
   "first_seen_at": "2026-08-19T12:58:37+09:00",
@@ -952,24 +916,6 @@
   ],
   "sold_out_at": null,
   "baseline": null
- },
- "FFF04J/A": {
-  "first_seen": "2026-08-13",
-  "first_seen_at": "2026-08-13T11:44:53+09:00",
-  "last_seen": "2026-12-23",
-  "title": "Studio Display [整備済製品] - Nano-textureガラス - 傾きと高さを調整できるスタンド",
-  "category": "mac",
-  "price": 329800,
-  "price_history": [
-   [
-    "2026-08-13",
-    329800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null,
-  "restocked_at": "2026-12-22",
-  "restocked_at_at": "2026-12-22T14:12:23+09:00"
  },
  "G1K10J/A": {
   "first_seen": "2026-09-08",
@@ -4694,6 +4640,60 @@
   "sold_out_at": null,
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
+ },
+ "FDVC4J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-23",
+  "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
+  "category": "mac",
+  "price": 301800,
+  "price_history": [
+   [
+    "2026-07-30",
+    301800
+   ]
+  ],
+  "sold_out_at": "2026-12-23",
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-22",
+  "restocked_at_at": "2026-12-22T17:12:25+09:00"
+ },
+ "FDVU4J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-23",
+  "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スカイブルー",
+  "category": "mac",
+  "price": 301800,
+  "price_history": [
+   [
+    "2026-07-30",
+    301800
+   ]
+  ],
+  "sold_out_at": "2026-12-23",
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-22",
+  "restocked_at_at": "2026-12-22T17:12:25+09:00"
+ },
+ "FFF04J/A": {
+  "first_seen": "2026-08-13",
+  "first_seen_at": "2026-08-13T11:44:53+09:00",
+  "last_seen": "2026-12-23",
+  "title": "Studio Display [整備済製品] - Nano-textureガラス - 傾きと高さを調整できるスタンド",
+  "category": "mac",
+  "price": 329800,
+  "price_history": [
+   [
+    "2026-08-13",
+    329800
+   ]
+  ],
+  "sold_out_at": "2026-12-23",
+  "baseline": null,
+  "restocked_at": "2026-12-22",
+  "restocked_at_at": "2026-12-22T14:12:23+09:00"
  },
  "FEH34J/A": {
   "first_seen": "2026-08-14",
