@@ -37,28 +37,6 @@
   "restocked_at": "2026-12-11",
   "restocked_at_at": "2026-12-11T22:12:29+09:00"
  },
- "FWUH3J/A": {
-  "first_seen": "2026-08-19",
-  "first_seen_at": "2026-08-19T12:58:37+09:00",
-  "last_seen": "2026-12-23",
-  "title": "24インチiMac [整備済製品] 8コアCPUと8コアGPUを搭載したApple M4チップ - パープル",
-  "category": "mac",
-  "price": 197800,
-  "price_history": [
-   [
-    "2026-08-19",
-    210800
-   ],
-   [
-    "2026-12-01",
-    197800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null,
-  "restocked_at": "2026-12-22",
-  "restocked_at_at": "2026-12-22T14:12:23+09:00"
- },
  "G1E80J/A": {
   "first_seen": "2026-12-01",
   "first_seen_at": "2026-12-01T15:12:22+09:00",
@@ -2113,24 +2091,6 @@
    [
     "2026-07-30",
     958800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-12-22",
-  "restocked_at_at": "2026-12-22T17:12:25+09:00"
- },
- "G1MN4J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-23",
-  "title": "14インチMacBook Pro [整備済製品] 18コアCPUと40コアGPUを搭載したApple M5 Maxチップ - スペースブラック",
-  "category": "mac",
-  "price": 991800,
-  "price_history": [
-   [
-    "2026-07-30",
-    991800
    ]
   ],
   "sold_out_at": null,
@@ -4586,6 +4546,46 @@
   "sold_out_at": null,
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
+ },
+ "FWUH3J/A": {
+  "first_seen": "2026-08-19",
+  "first_seen_at": "2026-08-19T12:58:37+09:00",
+  "last_seen": "2026-12-23",
+  "title": "24インチiMac [整備済製品] 8コアCPUと8コアGPUを搭載したApple M4チップ - パープル",
+  "category": "mac",
+  "price": 197800,
+  "price_history": [
+   [
+    "2026-08-19",
+    210800
+   ],
+   [
+    "2026-12-01",
+    197800
+   ]
+  ],
+  "sold_out_at": "2026-12-23",
+  "baseline": null,
+  "restocked_at": "2026-12-22",
+  "restocked_at_at": "2026-12-22T14:12:23+09:00"
+ },
+ "G1MN4J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-23",
+  "title": "14インチMacBook Pro [整備済製品] 18コアCPUと40コアGPUを搭載したApple M5 Maxチップ - スペースブラック",
+  "category": "mac",
+  "price": 991800,
+  "price_history": [
+   [
+    "2026-07-30",
+    991800
+   ]
+  ],
+  "sold_out_at": "2026-12-23",
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-22",
+  "restocked_at_at": "2026-12-22T17:12:25+09:00"
  },
  "FXVD3J/A": {
   "first_seen": "2026-09-25",
