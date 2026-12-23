@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23T17:12:21+09:00",
- "count": 250,
+ "generated_at": "2026-12-23T18:12:20+09:00",
+ "count": 249,
  "items": [
   {
    "part_number": "FN893J/A",
@@ -1344,23 +1344,6 @@
    "color": "bluetitanium",
    "memory": "",
    "since": "2026-07-31"
-  },
-  {
-   "part_number": "FXVD3J/A",
-   "title": "iPhone 16 Plus 128GB - ピンク（SIMフリー）[整備済製品]",
-   "price": 128800,
-   "url": "https://www.apple.com/jp/shop/product/fxvd3j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-iphone-16-plus-pink-202509?wid=800&hei=800&fmt=webp&qlt=90&.v=V1BDbkFTZDNiSWFzd0lpYlliN2cvVzRndE94dVcyZzFwYkNoWW9lSE1tTEkwRGFoSWtuamJCNVVtaEhsa1l5em5ZdDMremx3N21EQS9OQlBTRXgxeVBBV3ZHem9yMWtoVXdJQ0t3L0Y0M1lyVHF2MHBJUFRRbkJVSW5yQUI3VXc&traceId=1",
-   "category": "iphone",
-   "category_name": "iPhone",
-   "shipping": "24時間以内",
-   "model": "iphone16plus",
-   "year": "",
-   "capacity": "128gb",
-   "screen": "",
-   "color": "pink",
-   "memory": "",
-   "since": "2026-09-25"
   },
   {
    "part_number": "FU0A3J/A",
