@@ -3,8 +3,19 @@
   "site": "apple",
   "site_name": "林檎ポチ",
   "site_url": "https://apple.netaful.jp/",
-  "generated": "2026-12-24T11:12:23+09:00",
+  "generated": "2026-12-24T12:12:20+09:00",
   "items": [
+    {
+      "id": "apple:FHFD4J/A",
+      "title": "MacBook Neo Apple A18 Pro チップ - シトラス",
+      "url": "https://apple.netaful.jp/mac/",
+      "date": "2026-12-24",
+      "note": "¥102,800",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mac-neo-a18-pro-citrus-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=VFV6RG10eUMvaGwrUDMrSzU2QS8xYWpuTGF1UmZlWm1DcjRzeXRHRjdCWDhnQUluTWJMZ2VwalpRSFRFOWUxSEl3b0s2NGZJaTNFMHFCa1lhUnljaE92MHhUK1hWTUpnN0poZDNVWCtHMXBBTXV1QjdZaWlad1FOUExYQ0F4MXo&traceId=1",
+      "source": "apple",
+      "source_name": "林檎ポチ",
+      "icon": null
+    },
     {
       "id": "apple:G1N2FJ/A",
       "title": "16インチMacBook Pro 18コアCPUと40コアGPUを搭載したApple M5 Maxチップ - スペースブラック",
@@ -210,17 +221,6 @@
       "date": "2026-12-22",
       "note": "¥286,800→¥273,800（5%OFF）",
       "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-imac-silver-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=eFMwY1gzMWtXOGpzWmlpdGhic2Qxcll4dDkwYXoxTFU5R1h3SmdLdTlaQ2VEL3lKSDg2bFdqdDJJSFNKbFlRNmppU2w4VFNSVERQaklTcWlPMFlGdXdoMnY2d0ZVTVhvYlJXN0ZtWTNPUzQ&traceId=1",
-      "source": "apple",
-      "source_name": "林檎ポチ",
-      "icon": null
-    },
-    {
-      "id": "apple:FFF14J/A",
-      "title": "Studio Display - Nano-textureガラス - 傾きを調整できるスタンド",
-      "url": "https://apple.netaful.jp/mac/",
-      "date": "2026-12-22",
-      "note": "¥270,800",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mac-studio-display-tilt-202206?wid=800&hei=800&fmt=webp&qlt=90&.v=SHNkQVBCNFdPWW5Id3MyYjJjL2FJaFlPSndNaDdoR0gxdTVrVXNkVjlWVXd1UE9qSnNuaDFaMzAxYzg4WFF4VnAxU0NpNTVPeXI2MU5LQkN5QkNQbFBZYTF4d0R4eGVnN1ZYN25OMnA4OEh0TkcyK2t0blgzTEJ4MGt1QldVUUY&traceId=1",
       "source": "apple",
       "source_name": "林檎ポチ",
       "icon": null
