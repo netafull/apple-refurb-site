@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T20:12:20+09:00",
- "count": 247,
+ "generated_at": "2026-12-24T21:12:20+09:00",
+ "count": 245,
  "items": [
   {
    "part_number": "FN893J/A",
@@ -1342,40 +1342,6 @@
    "capacity": "128gb",
    "screen": "",
    "color": "yellow",
-   "memory": "",
-   "since": "2026-07-31"
-  },
-  {
-   "part_number": "FU0D3J/A",
-   "title": "iPhone 15 Plus 128GB - ブルー（SIMフリー）[整備済製品]",
-   "price": 114800,
-   "url": "https://www.apple.com/jp/shop/product/fu0d3j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-iphone-15-plus-blue-202412?wid=800&hei=800&fmt=webp&qlt=90&.v=dkRYUzNIZktUUlpiYVJibmhmNTFOWlBVNHVUbkx0MzQxZGZsbEpQc2Jtc1ljZG5QZmJlUTZUNkI2cldmNVBMWG5ZdDMremx3N21EQS9OQlBTRXgxeUpIZHdXdmdKcWs4aUd1Q2d3SHNMcVMyc2ZrNXJXRklOVythS1Rtc1B6b0Q&traceId=1",
-   "category": "iphone",
-   "category_name": "iPhone",
-   "shipping": "24時間以内",
-   "model": "iphone15plus",
-   "year": "",
-   "capacity": "128gb",
-   "screen": "",
-   "color": "blue",
-   "memory": "",
-   "since": "2026-07-31"
-  },
-  {
-   "part_number": "FU0E3J/A",
-   "title": "iPhone 15 Plus 128GB - グリーン（SIMフリー）[整備済製品]",
-   "price": 114800,
-   "url": "https://www.apple.com/jp/shop/product/fu0e3j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-iphone-15-plus-green-202412?wid=800&hei=800&fmt=webp&qlt=90&.v=dkRYUzNIZktUUlpiYVJibmhmNTFOZFJtZi9BTGZRZVBIUTQ5cEt3dHVyRkI1MGhlSDJaYkU1RXlETU05Q05ZQnZjRDZ3U3RCY3ZWM1JDUm5wVzZQNXZGWXpnbDZpK3hKWFhiME5WWmorZVJ1S1Z4dVRTWldNVTBuYnAweHF2ZEk&traceId=1",
-   "category": "iphone",
-   "category_name": "iPhone",
-   "shipping": "24時間以内",
-   "model": "iphone15plus",
-   "year": "",
-   "capacity": "128gb",
-   "screen": "",
-   "color": "green",
    "memory": "",
    "since": "2026-07-31"
   },
