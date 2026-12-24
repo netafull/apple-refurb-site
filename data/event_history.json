@@ -27161,6 +27161,14 @@
    "price": 782800
   },
   {
+   "part_number": "FDE14J/A",
+   "category": "mac",
+   "title": "14インチMacBook Pro [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スペースブラック",
+   "kind": "sold_out",
+   "date": "2026-12-24",
+   "price": 273800
+  },
+  {
    "part_number": "FDV94J/A",
    "category": "mac",
    "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
@@ -27321,6 +27329,14 @@
    "price": 485800
   },
   {
+   "part_number": "G1ML6J/A",
+   "category": "mac",
+   "title": "14インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ - スペースブラック",
+   "kind": "sold_out",
+   "date": "2026-12-24",
+   "price": 485800
+  },
+  {
    "part_number": "G1ML7J/A",
    "category": "mac",
    "title": "14インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ、Nano-textureディスプレイ - スペースブラック",
@@ -27333,6 +27349,14 @@
    "category": "mac",
    "title": "14インチMacBook Pro [整備済製品] 15コアCPUと16コアGPUを搭載したApple M5 Proチップ - スペースブラック",
    "kind": "restock",
+   "date": "2026-12-24",
+   "price": 455800
+  },
+  {
+   "part_number": "G1MLEJ/A",
+   "category": "mac",
+   "title": "14インチMacBook Pro [整備済製品] 15コアCPUと16コアGPUを搭載したApple M5 Proチップ - スペースブラック",
+   "kind": "sold_out",
    "date": "2026-12-24",
    "price": 455800
   },
