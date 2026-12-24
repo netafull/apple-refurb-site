@@ -27177,6 +27177,14 @@
    "price": 124800
   },
   {
+   "part_number": "FTMJ3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 128GB - ピンク（SIMフリー）[整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-24",
+   "price": 99800
+  },
+  {
    "part_number": "FTML3J/A",
    "category": "iphone",
    "title": "iPhone 15 128GB - ブルー（SIMフリー）[整備済製品]",
@@ -27199,6 +27207,14 @@
    "kind": "sold_out",
    "date": "2026-12-24",
    "price": 156800
+  },
+  {
+   "part_number": "G1MM3J/A",
+   "category": "mac",
+   "title": "14インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ、Nano-textureディスプレイ - スペースブラック",
+   "kind": "sold_out",
+   "date": "2026-12-24",
+   "price": 581800
   },
   {
    "part_number": "G1N07J/A",
