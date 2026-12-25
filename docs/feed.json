@@ -3,8 +3,19 @@
   "site": "apple",
   "site_name": "林檎ポチ",
   "site_url": "https://apple.netaful.jp/",
-  "generated": "2026-12-25T08:12:29+09:00",
+  "generated": "2026-12-25T09:12:21+09:00",
   "items": [
+    {
+      "id": "apple:FCNP4J/A",
+      "title": "13インチiPad Air（M3）Wi-Fi 256GB - ブルー",
+      "url": "https://apple.netaful.jp/ipad/",
+      "date": "2026-12-25",
+      "note": "¥148,800",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-ipad-air-2nd-gen-wifi-blue-202509?wid=800&hei=800&fmt=webp&qlt=90&.v=ejFkbU9MZ3c3VG10WjJvMnd0Uit3aThIZ0o0WGZWK1hhcFBpamhBNVlSQitKZVlMeDB0R05ZNm4rSm0zN044SlZEbzNiWnNBK2NFaHpzYXZPR3JUT3VKZVh6REdCb3NhUkU0K1Z6WFRtbDlZYmpoU09hbjJIQjI3VmlDbmFjR00&traceId=1",
+      "source": "apple",
+      "source_name": "林檎ポチ",
+      "icon": null
+    },
     {
       "id": "apple:G1MKFJ/A",
       "title": "14インチMacBook Pro 18コアCPUと40コアGPUを搭載したApple M5 Maxチップ、Nano-textureディスプレイ - シルバー",
