@@ -27535,6 +27535,22 @@
    "kind": "sold_out",
    "date": "2026-12-25",
    "price": 37800
+  },
+  {
+   "part_number": "G1MLFJ/A",
+   "category": "mac",
+   "title": "14インチMacBook Pro [整備済製品] 15コアCPUと16コアGPUを搭載したApple M5 Proチップ、Nano-textureディスプレイ - スペースブラック",
+   "kind": "sold_out",
+   "date": "2026-12-25",
+   "price": 478800
+  },
+  {
+   "part_number": "G1MW9J/A",
+   "category": "mac",
+   "title": "16インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ、Nano-textureディスプレイ - シルバー",
+   "kind": "sold_out",
+   "date": "2026-12-25",
+   "price": 846800
   }
  ]
 }
