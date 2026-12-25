@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T14:12:20+09:00",
- "count": 238,
+ "generated_at": "2026-12-25T15:12:20+09:00",
+ "count": 237,
  "items": [
   {
    "part_number": "FDEY4J/A",
@@ -1321,23 +1321,6 @@
    "category_name": "iPhone",
    "shipping": "24時間以内",
    "model": "iphone15plus",
-   "year": "",
-   "capacity": "128gb",
-   "screen": "",
-   "color": "yellow",
-   "memory": "",
-   "since": "2026-07-31"
-  },
-  {
-   "part_number": "FTMK3J/A",
-   "title": "iPhone 15 128GB - イエロー（SIMフリー）[整備済製品]",
-   "price": 99800,
-   "url": "https://www.apple.com/jp/shop/product/ftmk3j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-iphone-15-yellow-202412?wid=800&hei=800&fmt=webp&qlt=90&.v=dkRYUzNIZktUUlpiYVJibmhmNTFOUXNkRXpDbFk0Zk1XR1MxN1A5TnJkVnNOODhnSjhaWkRCNnpWVzlJdWpGdjl4VGJTa0Z6K25XajlIZ3dxUWxxaFlqN2ZlVmZ4SEYzN0l5WEp1VjJaTEE&traceId=1",
-   "category": "iphone",
-   "category_name": "iPhone",
-   "shipping": "24時間以内",
-   "model": "iphone15",
    "year": "",
    "capacity": "128gb",
    "screen": "",
