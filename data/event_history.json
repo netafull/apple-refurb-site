@@ -27553,6 +27553,14 @@
    "price": 175800
   },
   {
+   "part_number": "FHFC4J/A",
+   "category": "mac",
+   "title": "MacBook Neo [整備済製品] Apple A18 Pro チップ、Touch ID - シルバー",
+   "kind": "sold_out",
+   "date": "2026-12-25",
+   "price": 116800
+  },
+  {
    "part_number": "FN893J/A",
    "category": "appletv",
    "title": "Apple TV 4K 128GB（第3世代）Wi-Fi + Ethernetモデル [整備済製品]",
@@ -27565,6 +27573,14 @@
    "category": "mac",
    "title": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet",
    "kind": "restock",
+   "date": "2026-12-25",
+   "price": 144800
+  },
+  {
+   "part_number": "FU9E3J/A",
+   "category": "mac",
+   "title": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet",
+   "kind": "sold_out",
    "date": "2026-12-25",
    "price": 144800
   },
