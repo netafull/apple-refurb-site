@@ -27529,12 +27529,28 @@
    "price": 148800
   },
   {
+   "part_number": "FCNP4J/A",
+   "category": "ipad",
+   "title": "13インチiPad Air（M3）Wi-Fi 256GB - ブルー [整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-25",
+   "price": 148800
+  },
+  {
    "part_number": "FN893J/A",
    "category": "appletv",
    "title": "Apple TV 4K 128GB（第3世代）Wi-Fi + Ethernetモデル [整備済製品]",
    "kind": "sold_out",
    "date": "2026-12-25",
    "price": 37800
+  },
+  {
+   "part_number": "FU9E3J/A",
+   "category": "mac",
+   "title": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet",
+   "kind": "restock",
+   "date": "2026-12-25",
+   "price": 144800
   },
   {
    "part_number": "G1MLFJ/A",

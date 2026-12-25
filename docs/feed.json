@@ -3,15 +3,15 @@
   "site": "apple",
   "site_name": "林檎ポチ",
   "site_url": "https://apple.netaful.jp/",
-  "generated": "2026-12-25T10:12:24+09:00",
+  "generated": "2026-12-25T11:12:21+09:00",
   "items": [
     {
-      "id": "apple:FCNP4J/A",
-      "title": "13インチiPad Air（M3）Wi-Fi 256GB - ブルー",
-      "url": "https://apple.netaful.jp/ipad/",
+      "id": "apple:FU9E3J/A",
+      "title": "Mac mini 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet",
+      "url": "https://apple.netaful.jp/mac/",
       "date": "2026-12-25",
-      "note": "¥148,800",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-ipad-air-2nd-gen-wifi-blue-202509?wid=800&hei=800&fmt=webp&qlt=90&.v=ejFkbU9MZ3c3VG10WjJvMnd0Uit3aThIZ0o0WGZWK1hhcFBpamhBNVlSQitKZVlMeDB0R05ZNm4rSm0zN044SlZEbzNiWnNBK2NFaHpzYXZPR3JUT3VKZVh6REdCb3NhUkU0K1Z6WFRtbDlZYmpoU09hbjJIQjI3VmlDbmFjR00&traceId=1",
+      "note": "¥144,800",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mac-mini-202501?wid=800&hei=800&fmt=webp&qlt=90&.v=MUZqZ3JUM0g1Wk9tcDV3bml3ODVUVWwrTUt5M1dvbStMc2JKRWpJS0ZoMytZSlBBQkx6RDgwNDVIVmEySld6Tm0yRkkrVHUrOGtna0dDMk1MQVpsNjY1RDRKeWZrK3psTHgvVFlCTUF0dUU&traceId=1",
       "source": "apple",
       "source_name": "林檎ポチ",
       "icon": null
@@ -28,23 +28,23 @@
       "icon": null
     },
     {
-      "id": "apple:FGDR4J/A",
-      "title": "14インチMacBook Pro 15コアCPUと16コアGPUを搭載したApple M5 Proチップ - スペースブラック",
-      "url": "https://apple.netaful.jp/mac/",
-      "date": "2026-12-24",
-      "note": "¥363,800",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp14-m5-spaceblack-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=dXdxeU1SM0NxV0Nlb3NIeVRObG01THNSbmd1eG5SQ2hJT2p2dGxDNGJlNXc3cktFeUtxVnN6Nmh5SDVyeU96Nm5ZdDMremx3N21EQS9OQlBTRXgxeUdTck5IOExYUkZTTTR4dU5FanJ0dnp4SHlwUEZPWnJlYlE2SWFhTWJwTHU&traceId=1",
-      "source": "apple",
-      "source_name": "林檎ポチ",
-      "icon": null
-    },
-    {
       "id": "apple:FGDN4J/A",
       "title": "14インチMacBook Pro 15コアCPUと16コアGPUを搭載したApple M5 Proチップ - シルバー",
       "url": "https://apple.netaful.jp/mac/",
       "date": "2026-12-24",
       "note": "¥363,800",
       "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp14-m5-silver-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=dXdxeU1SM0NxV0Nlb3NIeVRObG01RWttVlFCOEUrN0xiSDJ5REt1Z3lzK09wQXdCN3lGYWkxbXNwOVQ5K1pwWUR5ZVpDdUpVU08vSGU1ZXgwbmQ5RnFBR09yRmZMTEQzc3VqNWR5VDdZNmc&traceId=1",
+      "source": "apple",
+      "source_name": "林檎ポチ",
+      "icon": null
+    },
+    {
+      "id": "apple:FGDR4J/A",
+      "title": "14インチMacBook Pro 15コアCPUと16コアGPUを搭載したApple M5 Proチップ - スペースブラック",
+      "url": "https://apple.netaful.jp/mac/",
+      "date": "2026-12-24",
+      "note": "¥363,800",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp14-m5-spaceblack-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=dXdxeU1SM0NxV0Nlb3NIeVRObG01THNSbmd1eG5SQ2hJT2p2dGxDNGJlNXc3cktFeUtxVnN6Nmh5SDVyeU96Nm5ZdDMremx3N21EQS9OQlBTRXgxeUdTck5IOExYUkZTTTR4dU5FanJ0dnp4SHlwUEZPWnJlYlE2SWFhTWJwTHU&traceId=1",
       "source": "apple",
       "source_name": "林檎ポチ",
       "icon": null
