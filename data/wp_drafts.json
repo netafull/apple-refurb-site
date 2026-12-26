@@ -19,6 +19,11 @@
   "ipad": {
    "post_id": 220558
   },
+  "iphone": {
+   "attempts": 1,
+   "failed": true,
+   "failure_notified": true
+  },
   "mac": {
    "post_id": 220555
   }
