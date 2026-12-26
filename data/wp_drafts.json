@@ -20,9 +20,7 @@
    "post_id": 220558
   },
   "iphone": {
-   "attempts": 1,
-   "failed": true,
-   "failure_notified": true
+   "post_id": 220650
   },
   "mac": {
    "post_id": 220555
