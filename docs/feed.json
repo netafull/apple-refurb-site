@@ -3,30 +3,8 @@
   "site": "apple",
   "site_name": "林檎ポチ",
   "site_url": "https://apple.netaful.jp/",
-  "generated": "2026-12-26T08:12:21+09:00",
+  "generated": "2026-12-26T09:12:24+09:00",
   "items": [
-    {
-      "id": "apple:FNXD3J/A",
-      "title": "11インチiPad Pro Wi-Fi 128GB - スペースグレイ（第4世代）",
-      "url": "https://apple.netaful.jp/ipad/",
-      "date": "2026-12-26",
-      "note": "¥124,800",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-ipad-pro-11inch-4th-gen-wifi-spacegray-202409?wid=800&hei=800&fmt=webp&qlt=90&.v=NlFPcjRNNHN6R2NSYmRWVHhzR3RnakVWTUt2U3gxLzFZYjhEYkFER2pxQTBsYjF2Q1hxUjlkOUpsQ015MjBTZ2xjKzZ6a01yWmdXSWN1OEdwV25GOWlNS0N1dUh5SXR4TktnWkdHa2NuSVFNbUdRdE1uMDRuenRkQUVjOURmMm1hL256YWdNcGRBK1d4UVhCYnBMS3dR&traceId=1",
-      "source": "apple",
-      "source_name": "林檎ポチ",
-      "icon": null
-    },
-    {
-      "id": "apple:FHFJ4J/A",
-      "title": "MacBook Neo Apple A18 Pro チップ、Touch ID - ブラッシュ",
-      "url": "https://apple.netaful.jp/mac/",
-      "date": "2026-12-26",
-      "note": "¥116,800",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mac-neo-a18-pro-blush-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=VFV6RG10eUMvaGwrUDMrSzU2QS8xYlFFbmNPeWduQ0ZxekRqemRjQVpwd29NVTcxc0h4TlorZUlMZEEwOTJNOGJ6b29ZblM4c256TmFyaWl3OVJFYUVIMS9hcHV1V3NBSFZrMVJzRmFFRWNDaVQ0RU5FQ2JUWGRpRHcwQkZ1Nno&traceId=1",
-      "source": "apple",
-      "source_name": "林檎ポチ",
-      "icon": null
-    },
     {
       "id": "apple:G1MKFJ/A",
       "title": "14インチMacBook Pro 18コアCPUと40コアGPUを搭載したApple M5 Maxチップ、Nano-textureディスプレイ - シルバー",
