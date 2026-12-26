@@ -27767,6 +27767,14 @@
    "kind": "sold_out",
    "date": "2026-12-26",
    "price": 464800
+  },
+  {
+   "part_number": "FDEW4J/A",
+   "category": "homepod",
+   "title": "HomePod（第2世代）[整備済製品] - ミッドナイト",
+   "kind": "restock",
+   "date": "2026-12-27",
+   "price": 50800
   }
  ]
 }
