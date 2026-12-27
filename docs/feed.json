@@ -3,8 +3,19 @@
   "site": "apple",
   "site_name": "林檎ポチ",
   "site_url": "https://apple.netaful.jp/",
-  "generated": "2026-12-27T17:12:21+09:00",
+  "generated": "2026-12-27T18:12:20+09:00",
   "items": [
+    {
+      "id": "apple:FN893J/A",
+      "title": "Apple TV 4K 128GB（第3世代）Wi-Fi + Ethernetモデル",
+      "url": "https://apple.netaful.jp/appletv/",
+      "date": "2026-12-27",
+      "note": "¥37,800",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-apple-tv-4k-ethernet-2022?wid=800&hei=800&fmt=webp&qlt=90&.v=Q1VVSThUT1l1U1JCNXhQbkRWSytWeVZnL2I4Q1ZCc1JnalJNbHYxbW5RcGVFR3BNVCtOSS9iaVo4aVVFYkF3VnlPWjFvdU5EZVdwUnRCZ2RHSDBFS3EvL290ekVGaVdrV0ZKT3FIVUFwYmdVRk5BYjU4dkMrYjBKSjFqVXFOVGg&traceId=1",
+      "source": "apple",
+      "source_name": "林檎ポチ",
+      "icon": null
+    },
     {
       "id": "apple:G1MK0J/A",
       "title": "14インチMacBook Pro 18コアCPUと32コアGPUを搭載したApple M5 Maxチップ、Nano-textureディスプレイ - シルバー",
@@ -45,17 +56,6 @@
       "date": "2026-12-27",
       "note": "¥455,800",
       "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp14-m5-spaceblack-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=dXdxeU1SM0NxV0Nlb3NIeVRObG01THNSbmd1eG5SQ2hJT2p2dGxDNGJlNXc3cktFeUtxVnN6Nmh5SDVyeU96Nm5ZdDMremx3N21EQS9OQlBTRXgxeUdTck5IOExYUkZTTTR4dU5FanJ0dnp4SHlwUEZPWnJlYlE2SWFhTWJwTHU&traceId=1",
-      "source": "apple",
-      "source_name": "林檎ポチ",
-      "icon": null
-    },
-    {
-      "id": "apple:G1GS4J/A",
-      "title": "13インチMacBook Air 10コアCPUと10コアGPUを搭載したApple M4チップ - シルバー",
-      "url": "https://apple.netaful.jp/mac/",
-      "date": "2026-12-27",
-      "note": "¥360,800",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba13-m4-silver-202503?wid=800&hei=800&fmt=webp&qlt=90&.v=WlpoUU93OHdhdkJvNmxqdWVVY1FIL0ZkYS9rZWU0cUg2YnE5a2VBWVh5U09wQXdCN3lGYWkxbXNwOVQ5K1pwWUR5ZVpDdUpVU08vSGU1ZXgwbmQ5RnZHZGNGbjJUTUZJVnBRNU91UUlScVk&traceId=1",
       "source": "apple",
       "source_name": "林檎ポチ",
       "icon": null

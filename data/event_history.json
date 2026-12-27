@@ -27809,6 +27809,14 @@
    "price": 177800
   },
   {
+   "part_number": "FC6U4J/A",
+   "category": "mac",
+   "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - スカイブルー",
+   "kind": "sold_out",
+   "date": "2026-12-27",
+   "price": 177800
+  },
+  {
    "part_number": "FC6V4J/A",
    "category": "mac",
    "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - スカイブルー",
@@ -27999,6 +28007,14 @@
    "kind": "sold_out",
    "date": "2026-12-27",
    "price": 39800
+  },
+  {
+   "part_number": "FN893J/A",
+   "category": "appletv",
+   "title": "Apple TV 4K 128GB（第3世代）Wi-Fi + Ethernetモデル [整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-27",
+   "price": 37800
   },
   {
    "part_number": "FTMH3J/A",
@@ -28505,10 +28521,26 @@
    "price": 360800
   },
   {
+   "part_number": "G1GS4J/A",
+   "category": "mac",
+   "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - シルバー",
+   "kind": "sold_out",
+   "date": "2026-12-27",
+   "price": 360800
+  },
+  {
    "part_number": "G1GT0J/A",
    "category": "mac",
    "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - スターライト",
    "kind": "arrival",
+   "date": "2026-12-27",
+   "price": 253800
+  },
+  {
+   "part_number": "G1GT0J/A",
+   "category": "mac",
+   "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - スターライト",
+   "kind": "sold_out",
    "date": "2026-12-27",
    "price": 253800
   },
@@ -28565,6 +28597,14 @@
    "category": "mac",
    "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - スカイブルー",
    "kind": "arrival",
+   "date": "2026-12-27",
+   "price": 161800
+  },
+  {
+   "part_number": "G1H70J/A",
+   "category": "mac",
+   "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - スカイブルー",
+   "kind": "sold_out",
    "date": "2026-12-27",
    "price": 161800
   },
@@ -28693,6 +28733,14 @@
    "category": "mac",
    "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト",
    "kind": "restock",
+   "date": "2026-12-27",
+   "price": 253800
+  },
+  {
+   "part_number": "G1LT0J/A",
+   "category": "mac",
+   "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト",
+   "kind": "sold_out",
    "date": "2026-12-27",
    "price": 253800
   },
