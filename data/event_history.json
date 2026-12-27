@@ -27809,6 +27809,14 @@
    "price": 99800
   },
   {
+   "part_number": "FTMM3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 128GB - グリーン（SIMフリー）[整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-27",
+   "price": 99800
+  },
+  {
    "part_number": "FTMU3J/A",
    "category": "iphone",
    "title": "iPhone 15 512GB - ブラック（SIMフリー）[整備済製品]",
@@ -27823,6 +27831,38 @@
    "kind": "restock",
    "date": "2026-12-27",
    "price": 114800
+  },
+  {
+   "part_number": "FXN73J/A",
+   "category": "ipad",
+   "title": "iPad mini（A17 Pro）Wi‑Fi 128GB - ブルー [整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-27",
+   "price": 84800
+  },
+  {
+   "part_number": "FXN83J/A",
+   "category": "ipad",
+   "title": "iPad mini（A17 Pro）Wi‑Fi 128GB - スターライト [整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-27",
+   "price": 84800
+  },
+  {
+   "part_number": "FXN93J/A",
+   "category": "ipad",
+   "title": "iPad mini（A17 Pro）Wi‑Fi 128GB - パープル [整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-27",
+   "price": 84800
+  },
+  {
+   "part_number": "FXNA3J/A",
+   "category": "ipad",
+   "title": "iPad mini（A17 Pro）Wi‑Fi 256GB - スペースグレイ [整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-27",
+   "price": 98800
   },
   {
    "part_number": "FXVC3J/A",
@@ -27857,10 +27897,26 @@
    "price": 140800
   },
   {
+   "part_number": "FXVG3J/A",
+   "category": "iphone",
+   "title": "iPhone 16 Plus 256GB - ブラック（SIMフリー）[整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-27",
+   "price": 140800
+  },
+  {
    "part_number": "FXVH3J/A",
    "category": "iphone",
    "title": "iPhone 16 Plus 256GB - ホワイト（SIMフリー）[整備済製品]",
    "kind": "restock",
+   "date": "2026-12-27",
+   "price": 140800
+  },
+  {
+   "part_number": "FXVH3J/A",
+   "category": "iphone",
+   "title": "iPhone 16 Plus 256GB - ホワイト（SIMフリー）[整備済製品]",
+   "kind": "sold_out",
    "date": "2026-12-27",
    "price": 140800
   },
@@ -27945,10 +28001,26 @@
    "price": 126800
   },
   {
+   "part_number": "FYDX3J/A",
+   "category": "iphone",
+   "title": "iPhone 16 256GB - ホワイト（SIMフリー）[整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-27",
+   "price": 126800
+  },
+  {
    "part_number": "FYE03J/A",
    "category": "iphone",
    "title": "iPhone 16 256GB - ウルトラマリン（SIMフリー）[整備済製品]",
    "kind": "restock",
+   "date": "2026-12-27",
+   "price": 126800
+  },
+  {
+   "part_number": "FYE03J/A",
+   "category": "iphone",
+   "title": "iPhone 16 256GB - ウルトラマリン（SIMフリー）[整備済製品]",
+   "kind": "sold_out",
    "date": "2026-12-27",
    "price": 126800
   },
