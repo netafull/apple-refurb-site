@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-27T22:12:21+09:00",
- "count": 277,
+ "generated_at": "2026-12-27T23:12:21+09:00",
+ "count": 276,
  "items": [
   {
    "part_number": "FN893J/A",
@@ -1159,23 +1159,6 @@
    "since": "2026-08-28"
   },
   {
-   "part_number": "FXN93J/A",
-   "title": "iPad mini（A17 Pro）Wi‑Fi 128GB - パープル [整備済製品]",
-   "price": 84800,
-   "url": "https://www.apple.com/jp/shop/product/fxn93j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-ipad-mini-7th-gen-wifi-purple-202603?wid=800&hei=800&fmt=webp&qlt=90&.v=dElmSGF2ODJXckVVcy9wNmZBVXE0V0dpdjFUVDI2aDRqbnlTb1IrZEM3NW9mRUtKeUdpMWUxeHcyVjZwVXVya0JxK0hoZ1RDZzNON0lYaEdaV0lRREl2UjRaSC9URTlmd0FSb1ZTWjRnb3RoeFdtRnc2U1dnNTFuc3Z3MENseXU&traceId=1",
-   "category": "ipad",
-   "category_name": "iPad",
-   "shipping": "24時間以内",
-   "model": "ipadmini6",
-   "year": "2024",
-   "capacity": "128gb",
-   "screen": "8_3inch",
-   "color": "purple",
-   "memory": "",
-   "since": "2026-08-28"
-  },
-  {
    "part_number": "FXN73J/A",
    "title": "iPad mini（A17 Pro）Wi‑Fi 128GB - ブルー [整備済製品]",
    "price": 84800,
@@ -1189,6 +1172,23 @@
    "capacity": "128gb",
    "screen": "8_3inch",
    "color": "blue",
+   "memory": "",
+   "since": "2026-08-28"
+  },
+  {
+   "part_number": "FXN93J/A",
+   "title": "iPad mini（A17 Pro）Wi‑Fi 128GB - パープル [整備済製品]",
+   "price": 84800,
+   "url": "https://www.apple.com/jp/shop/product/fxn93j/a",
+   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-ipad-mini-7th-gen-wifi-purple-202603?wid=800&hei=800&fmt=webp&qlt=90&.v=dElmSGF2ODJXckVVcy9wNmZBVXE0V0dpdjFUVDI2aDRqbnlTb1IrZEM3NW9mRUtKeUdpMWUxeHcyVjZwVXVya0JxK0hoZ1RDZzNON0lYaEdaV0lRREl2UjRaSC9URTlmd0FSb1ZTWjRnb3RoeFdtRnc2U1dnNTFuc3Z3MENseXU&traceId=1",
+   "category": "ipad",
+   "category_name": "iPad",
+   "shipping": "24時間以内",
+   "model": "ipadmini6",
+   "year": "2024",
+   "capacity": "128gb",
+   "screen": "8_3inch",
+   "color": "purple",
    "memory": "",
    "since": "2026-08-28"
   },
@@ -1327,23 +1327,6 @@
    "color": "bluetitanium",
    "memory": "",
    "since": "2026-07-30"
-  },
-  {
-   "part_number": "FXVQ3J/A",
-   "title": "iPhone 16 Plus 512GB - ピンク（SIMフリー）[整備済製品]",
-   "price": 172800,
-   "url": "https://www.apple.com/jp/shop/product/fxvq3j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-iphone-16-plus-pink-202509?wid=800&hei=800&fmt=webp&qlt=90&.v=V1BDbkFTZDNiSWFzd0lpYlliN2cvVzRndE94dVcyZzFwYkNoWW9lSE1tTEkwRGFoSWtuamJCNVVtaEhsa1l5em5ZdDMremx3N21EQS9OQlBTRXgxeVBBV3ZHem9yMWtoVXdJQ0t3L0Y0M1lyVHF2MHBJUFRRbkJVSW5yQUI3VXc&traceId=1",
-   "category": "iphone",
-   "category_name": "iPhone",
-   "shipping": "24時間以内",
-   "model": "iphone16plus",
-   "year": "",
-   "capacity": "512gb",
-   "screen": "",
-   "color": "pink",
-   "memory": "",
-   "since": "2026-12-27"
   },
   {
    "part_number": "FU6P3J/A",
