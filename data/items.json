@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-27T20:12:24+09:00",
- "count": 282,
+ "generated_at": "2026-12-27T21:12:20+09:00",
+ "count": 280,
  "items": [
   {
    "part_number": "FN893J/A",
@@ -1176,23 +1176,6 @@
    "since": "2026-08-28"
   },
   {
-   "part_number": "FXN73J/A",
-   "title": "iPad mini（A17 Pro）Wi‑Fi 128GB - ブルー [整備済製品]",
-   "price": 84800,
-   "url": "https://www.apple.com/jp/shop/product/fxn73j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-ipad-mini-7th-gen-wifi-blue-202603?wid=800&hei=800&fmt=webp&qlt=90&.v=dElmSGF2ODJXckVVcy9wNmZBVXE0WWJNcU5FeWdCbGd6UXlTLzFRVGMxREZGNFhqdXhLbjVQcEo4T1JKWU1VRG5nLzhpUi9PcFZvN2RpQjBpWldFT3BraGtMT2ZlUkJRUXROamxjM2VjVlN0bXM1ZmVaN0xZU1ZSS3hoc2dYNDQ&traceId=1",
-   "category": "ipad",
-   "category_name": "iPad",
-   "shipping": "24時間以内",
-   "model": "ipadmini6",
-   "year": "2024",
-   "capacity": "128gb",
-   "screen": "8_3inch",
-   "color": "blue",
-   "memory": "",
-   "since": "2026-08-28"
-  },
-  {
    "part_number": "FXN93J/A",
    "title": "iPad mini（A17 Pro）Wi‑Fi 128GB - パープル [整備済製品]",
    "price": 84800,
@@ -1206,6 +1189,23 @@
    "capacity": "128gb",
    "screen": "8_3inch",
    "color": "purple",
+   "memory": "",
+   "since": "2026-08-28"
+  },
+  {
+   "part_number": "FXN73J/A",
+   "title": "iPad mini（A17 Pro）Wi‑Fi 128GB - ブルー [整備済製品]",
+   "price": 84800,
+   "url": "https://www.apple.com/jp/shop/product/fxn73j/a",
+   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-ipad-mini-7th-gen-wifi-blue-202603?wid=800&hei=800&fmt=webp&qlt=90&.v=dElmSGF2ODJXckVVcy9wNmZBVXE0WWJNcU5FeWdCbGd6UXlTLzFRVGMxREZGNFhqdXhLbjVQcEo4T1JKWU1VRG5nLzhpUi9PcFZvN2RpQjBpWldFT3BraGtMT2ZlUkJRUXROamxjM2VjVlN0bXM1ZmVaN0xZU1ZSS3hoc2dYNDQ&traceId=1",
+   "category": "ipad",
+   "category_name": "iPad",
+   "shipping": "24時間以内",
+   "model": "ipadmini6",
+   "year": "2024",
+   "capacity": "128gb",
+   "screen": "8_3inch",
+   "color": "blue",
    "memory": "",
    "since": "2026-08-28"
   },
@@ -2448,23 +2448,6 @@
    "screen": "16inch",
    "color": "spaceblack",
    "memory": "24gb",
-   "since": "2026-07-30"
-  },
-  {
-   "part_number": "G1MLEJ/A",
-   "title": "14インチMacBook Pro [整備済製品] 15コアCPUと16コアGPUを搭載したApple M5 Proチップ - スペースブラック",
-   "price": 455800,
-   "url": "https://www.apple.com/jp/shop/product/g1mlej/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp14-m5-spaceblack-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=dXdxeU1SM0NxV0Nlb3NIeVRObG01THNSbmd1eG5SQ2hJT2p2dGxDNGJlNXc3cktFeUtxVnN6Nmh5SDVyeU96Nm5ZdDMremx3N21EQS9OQlBTRXgxeUdTck5IOExYUkZTTTR4dU5FanJ0dnp4SHlwUEZPWnJlYlE2SWFhTWJwTHU&traceId=1",
-   "category": "mac",
-   "category_name": "Mac",
-   "shipping": "24時間以内",
-   "model": "macbookpro",
-   "year": "2026",
-   "capacity": "1tb",
-   "screen": "14inch",
-   "color": "spaceblack",
-   "memory": "48gb",
    "since": "2026-07-30"
   },
   {
@@ -3979,23 +3962,6 @@
    "color": "orange",
    "memory": "16gb",
    "since": "2026-09-08"
-  },
-  {
-   "part_number": "FFEX4J/A",
-   "title": "Studio Display [整備済製品] - 標準ガラス - 傾きを調整できるスタンド",
-   "price": 228800,
-   "url": "https://www.apple.com/jp/shop/product/ffex4j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mac-studio-display-tilt-202206?wid=800&hei=800&fmt=webp&qlt=90&.v=SHNkQVBCNFdPWW5Id3MyYjJjL2FJaFlPSndNaDdoR0gxdTVrVXNkVjlWVXd1UE9qSnNuaDFaMzAxYzg4WFF4VnAxU0NpNTVPeXI2MU5LQkN5QkNQbFBZYTF4d0R4eGVnN1ZYN25OMnA4OEh0TkcyK2t0blgzTEJ4MGt1QldVUUY&traceId=1",
-   "category": "mac",
-   "category_name": "Mac",
-   "shipping": "24時間以内",
-   "model": "display",
-   "year": "2026",
-   "capacity": "",
-   "screen": "27inch",
-   "color": "",
-   "memory": "",
-   "since": "2026-08-13"
   },
   {
    "part_number": "G1E21J/A",
