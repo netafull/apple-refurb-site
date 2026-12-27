@@ -3429,6 +3429,334 @@
   "restocked_at": "2026-11-28",
   "restocked_at_at": "2026-11-28T08:12:21+09:00"
  },
+ "FTMH3J/A": {
+  "first_seen": "2026-07-31",
+  "last_seen": "2026-12-27",
+  "title": "iPhone 15 128GB - ブラック（SIMフリー）[整備済製品]",
+  "category": "iphone",
+  "price": 99800,
+  "price_history": [
+   [
+    "2026-07-31",
+    90800
+   ],
+   [
+    "2026-09-11",
+    99800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "first_seen_at": "2026-07-31T12:00:00+09:00",
+  "restocked_at_at": "2026-12-27T12:12:23+09:00"
+ },
+ "FTMJ3J/A": {
+  "first_seen": "2026-07-31",
+  "last_seen": "2026-12-27",
+  "title": "iPhone 15 128GB - ピンク（SIMフリー）[整備済製品]",
+  "category": "iphone",
+  "price": 99800,
+  "price_history": [
+   [
+    "2026-07-31",
+    90800
+   ],
+   [
+    "2026-09-11",
+    99800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "first_seen_at": "2026-07-31T12:00:00+09:00",
+  "restocked_at_at": "2026-12-27T12:12:23+09:00"
+ },
+ "FTMM3J/A": {
+  "first_seen": "2026-07-31",
+  "last_seen": "2026-12-27",
+  "title": "iPhone 15 128GB - グリーン（SIMフリー）[整備済製品]",
+  "category": "iphone",
+  "price": 99800,
+  "price_history": [
+   [
+    "2026-07-31",
+    90800
+   ],
+   [
+    "2026-09-11",
+    99800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "first_seen_at": "2026-07-31T12:00:00+09:00",
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T12:12:23+09:00"
+ },
+ "FU0A3J/A": {
+  "first_seen": "2026-07-31",
+  "last_seen": "2026-12-27",
+  "title": "iPhone 15 Plus 128GB - イエロー（SIMフリー）[整備済製品]",
+  "category": "iphone",
+  "price": 114800,
+  "price_history": [
+   [
+    "2026-07-31",
+    105800
+   ],
+   [
+    "2026-11-16",
+    114800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "first_seen_at": "2026-07-31T12:00:00+09:00",
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T12:12:23+09:00"
+ },
+ "FYDQ3J/A": {
+  "first_seen": "2026-08-06",
+  "first_seen_at": "2026-08-06T13:48:17+09:00",
+  "last_seen": "2026-12-27",
+  "title": "iPhone 16 128GB - ブラック（SIMフリー）[整備済製品]",
+  "category": "iphone",
+  "price": 114800,
+  "price_history": [
+   [
+    "2026-08-06",
+    105800
+   ],
+   [
+    "2026-09-11",
+    114800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T12:12:23+09:00"
+ },
+ "FYDR3J/A": {
+  "first_seen": "2026-08-15",
+  "first_seen_at": "2026-08-15T12:20:42+09:00",
+  "last_seen": "2026-12-27",
+  "title": "iPhone 16 128GB - ホワイト（SIMフリー）[整備済製品]",
+  "category": "iphone",
+  "price": 114800,
+  "price_history": [
+   [
+    "2026-08-15",
+    105800
+   ],
+   [
+    "2026-09-17",
+    114800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T12:12:23+09:00"
+ },
+ "FYDV3J/A": {
+  "first_seen": "2026-09-03",
+  "first_seen_at": "2026-09-03T11:42:19+09:00",
+  "last_seen": "2026-12-27",
+  "title": "iPhone 16 128GB - ティール（SIMフリー）[整備済製品]",
+  "category": "iphone",
+  "price": 114800,
+  "price_history": [
+   [
+    "2026-09-03",
+    105800
+   ],
+   [
+    "2026-09-11",
+    114800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T12:12:23+09:00"
+ },
+ "FYDX3J/A": {
+  "first_seen": "2026-09-03",
+  "first_seen_at": "2026-09-03T11:42:19+09:00",
+  "last_seen": "2026-12-27",
+  "title": "iPhone 16 256GB - ホワイト（SIMフリー）[整備済製品]",
+  "category": "iphone",
+  "price": 126800,
+  "price_history": [
+   [
+    "2026-09-03",
+    119800
+   ],
+   [
+    "2026-09-11",
+    126800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T12:12:23+09:00"
+ },
+ "FYE03J/A": {
+  "first_seen": "2026-10-09",
+  "first_seen_at": "2026-10-09T18:42:40+09:00",
+  "last_seen": "2026-12-27",
+  "title": "iPhone 16 256GB - ウルトラマリン（SIMフリー）[整備済製品]",
+  "category": "iphone",
+  "price": 126800,
+  "price_history": [
+   [
+    "2026-10-09",
+    126800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T12:12:23+09:00"
+ },
+ "FXVC3J/A": {
+  "first_seen": "2026-08-25",
+  "first_seen_at": "2026-08-25T16:06:52+09:00",
+  "last_seen": "2026-12-27",
+  "title": "iPhone 16 Plus 128GB - ホワイト（SIMフリー）[整備済製品]",
+  "category": "iphone",
+  "price": 128800,
+  "price_history": [
+   [
+    "2026-08-25",
+    119800
+   ],
+   [
+    "2026-09-25",
+    128800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T12:12:23+09:00"
+ },
+ "FXVD3J/A": {
+  "first_seen": "2026-09-25",
+  "first_seen_at": "2026-09-25T12:42:56+09:00",
+  "last_seen": "2026-12-27",
+  "title": "iPhone 16 Plus 128GB - ピンク（SIMフリー）[整備済製品]",
+  "category": "iphone",
+  "price": 128800,
+  "price_history": [
+   [
+    "2026-09-25",
+    128800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T12:12:23+09:00"
+ },
+ "FXVE3J/A": {
+  "first_seen": "2026-09-25",
+  "first_seen_at": "2026-09-25T12:42:56+09:00",
+  "last_seen": "2026-12-27",
+  "title": "iPhone 16 Plus 128GB - ウルトラマリン（SIMフリー）[整備済製品]",
+  "category": "iphone",
+  "price": 128800,
+  "price_history": [
+   [
+    "2026-09-25",
+    128800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T12:12:23+09:00"
+ },
+ "FXVG3J/A": {
+  "first_seen": "2026-09-25",
+  "first_seen_at": "2026-09-25T12:42:56+09:00",
+  "last_seen": "2026-12-27",
+  "title": "iPhone 16 Plus 256GB - ブラック（SIMフリー）[整備済製品]",
+  "category": "iphone",
+  "price": 140800,
+  "price_history": [
+   [
+    "2026-09-25",
+    140800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T12:12:23+09:00"
+ },
+ "FXVH3J/A": {
+  "first_seen": "2026-09-25",
+  "first_seen_at": "2026-09-25T12:42:56+09:00",
+  "last_seen": "2026-12-27",
+  "title": "iPhone 16 Plus 256GB - ホワイト（SIMフリー）[整備済製品]",
+  "category": "iphone",
+  "price": 140800,
+  "price_history": [
+   [
+    "2026-09-25",
+    140800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T12:12:23+09:00"
+ },
+ "FXVJ3J/A": {
+  "first_seen": "2026-09-25",
+  "first_seen_at": "2026-09-25T12:42:56+09:00",
+  "last_seen": "2026-12-27",
+  "title": "iPhone 16 Plus 256GB - ピンク（SIMフリー）[整備済製品]",
+  "category": "iphone",
+  "price": 140800,
+  "price_history": [
+   [
+    "2026-09-25",
+    140800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T12:12:23+09:00"
+ },
+ "FTMU3J/A": {
+  "first_seen": "2026-07-31",
+  "last_seen": "2026-12-27",
+  "title": "iPhone 15 512GB - ブラック（SIMフリー）[整備済製品]",
+  "category": "iphone",
+  "price": 142800,
+  "price_history": [
+   [
+    "2026-07-31",
+    137800
+   ],
+   [
+    "2026-09-11",
+    142800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "first_seen_at": "2026-07-31T12:00:00+09:00",
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T12:12:23+09:00"
+ },
  "FU6P3J/A": {
   "first_seen": "2026-08-01",
   "last_seen": "2026-12-27",
@@ -3482,6 +3810,98 @@
   "first_seen_at": "2026-07-31T12:00:00+09:00",
   "restocked_at": "2026-11-18",
   "restocked_at_at": "2026-11-18T04:12:20+09:00"
+ },
+ "FYE33J/A": {
+  "first_seen": "2026-10-09",
+  "first_seen_at": "2026-10-09T18:42:40+09:00",
+  "last_seen": "2026-12-27",
+  "title": "iPhone 16 512GB - ホワイト（SIMフリー）[整備済製品]",
+  "category": "iphone",
+  "price": 156800,
+  "price_history": [
+   [
+    "2026-10-09",
+    156800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T12:12:23+09:00"
+ },
+ "FYE43J/A": {
+  "first_seen": "2026-10-09",
+  "first_seen_at": "2026-10-09T18:42:40+09:00",
+  "last_seen": "2026-12-27",
+  "title": "iPhone 16 512GB - ピンク（SIMフリー）[整備済製品]",
+  "category": "iphone",
+  "price": 156800,
+  "price_history": [
+   [
+    "2026-10-09",
+    156800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T12:12:23+09:00"
+ },
+ "FXVP3J/A": {
+  "first_seen": "2026-11-16",
+  "first_seen_at": "2026-11-16T15:12:19+09:00",
+  "last_seen": "2026-12-27",
+  "title": "iPhone 16 Plus 512GB - ホワイト（SIMフリー）[整備済製品]",
+  "category": "iphone",
+  "price": 172800,
+  "price_history": [
+   [
+    "2026-11-16",
+    172800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T12:12:23+09:00"
+ },
+ "FXVQ3J/A": {
+  "first_seen": "2026-12-27",
+  "first_seen_at": "2026-12-27T12:12:23+09:00",
+  "last_seen": "2026-12-27",
+  "title": "iPhone 16 Plus 512GB - ピンク（SIMフリー）[整備済製品]",
+  "category": "iphone",
+  "price": 172800,
+  "price_history": [
+   [
+    "2026-12-27",
+    172800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null
+ },
+ "FXVR3J/A": {
+  "first_seen": "2026-08-17",
+  "first_seen_at": "2026-08-17T12:12:03+09:00",
+  "last_seen": "2026-12-27",
+  "title": "iPhone 16 Plus 512GB - ウルトラマリン（SIMフリー）[整備済製品]",
+  "category": "iphone",
+  "price": 172800,
+  "price_history": [
+   [
+    "2026-08-17",
+    167800
+   ],
+   [
+    "2026-12-27",
+    172800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T12:12:23+09:00"
  },
  "FU6U3J/A": {
   "first_seen": "2026-08-21",
@@ -4141,28 +4561,6 @@
   "restocked_at": "2026-12-24",
   "restocked_at_at": "2026-12-24T12:12:20+09:00"
  },
- "FYDV3J/A": {
-  "first_seen": "2026-09-03",
-  "first_seen_at": "2026-09-03T11:42:19+09:00",
-  "last_seen": "2026-12-26",
-  "title": "iPhone 16 128GB - ティール（SIMフリー）[整備済製品]",
-  "category": "iphone",
-  "price": 114800,
-  "price_history": [
-   [
-    "2026-09-03",
-    105800
-   ],
-   [
-    "2026-09-11",
-    114800
-   ]
-  ],
-  "sold_out_at": "2026-12-26",
-  "baseline": null,
-  "restocked_at": "2026-12-26",
-  "restocked_at_at": "2026-12-26T17:12:25+09:00"
- },
  "G1KN9J/A": {
   "first_seen": "2026-08-04",
   "first_seen_at": "2026-08-04T15:39:19+09:00",
@@ -4324,28 +4722,6 @@
   "first_seen_at": "2026-07-30T12:00:00+09:00",
   "restocked_at": "2026-12-22",
   "restocked_at_at": "2026-12-22T17:12:25+09:00"
- },
- "FU0A3J/A": {
-  "first_seen": "2026-07-31",
-  "last_seen": "2026-12-25",
-  "title": "iPhone 15 Plus 128GB - イエロー（SIMフリー）[整備済製品]",
-  "category": "iphone",
-  "price": 114800,
-  "price_history": [
-   [
-    "2026-07-31",
-    105800
-   ],
-   [
-    "2026-11-16",
-    114800
-   ]
-  ],
-  "sold_out_at": "2026-12-25",
-  "baseline": null,
-  "first_seen_at": "2026-07-31T12:00:00+09:00",
-  "restocked_at": "2026-12-15",
-  "restocked_at_at": "2026-12-15T13:12:28+09:00"
  },
  "FD2W4J/A": {
   "first_seen": "2026-09-15",
@@ -4657,50 +5033,6 @@
   "restocked_at": "2026-12-22",
   "restocked_at_at": "2026-12-22T10:12:21+09:00"
  },
- "FTMM3J/A": {
-  "first_seen": "2026-07-31",
-  "last_seen": "2026-12-24",
-  "title": "iPhone 15 128GB - グリーン（SIMフリー）[整備済製品]",
-  "category": "iphone",
-  "price": 99800,
-  "price_history": [
-   [
-    "2026-07-31",
-    90800
-   ],
-   [
-    "2026-09-11",
-    99800
-   ]
-  ],
-  "sold_out_at": "2026-12-24",
-  "baseline": null,
-  "first_seen_at": "2026-07-31T12:00:00+09:00",
-  "restocked_at": "2026-12-15",
-  "restocked_at_at": "2026-12-15T13:12:28+09:00"
- },
- "FYDQ3J/A": {
-  "first_seen": "2026-08-06",
-  "first_seen_at": "2026-08-06T13:48:17+09:00",
-  "last_seen": "2026-12-24",
-  "title": "iPhone 16 128GB - ブラック（SIMフリー）[整備済製品]",
-  "category": "iphone",
-  "price": 114800,
-  "price_history": [
-   [
-    "2026-08-06",
-    105800
-   ],
-   [
-    "2026-09-11",
-    114800
-   ]
-  ],
-  "sold_out_at": "2026-12-24",
-  "baseline": null,
-  "restocked_at": "2026-12-22",
-  "restocked_at_at": "2026-12-22T10:12:21+09:00"
- },
  "FEHQ4J/A": {
   "first_seen": "2026-08-01",
   "last_seen": "2026-12-24",
@@ -4903,28 +5235,6 @@
   "restocked_at": "2026-12-22",
   "restocked_at_at": "2026-12-22T17:12:25+09:00"
  },
- "FTMJ3J/A": {
-  "first_seen": "2026-07-31",
-  "last_seen": "2026-12-24",
-  "title": "iPhone 15 128GB - ピンク（SIMフリー）[整備済製品]",
-  "category": "iphone",
-  "price": 99800,
-  "price_history": [
-   [
-    "2026-07-31",
-    90800
-   ],
-   [
-    "2026-09-11",
-    99800
-   ]
-  ],
-  "sold_out_at": "2026-12-24",
-  "baseline": null,
-  "restocked_at": "2026-12-15",
-  "first_seen_at": "2026-07-31T12:00:00+09:00",
-  "restocked_at_at": "2026-12-15T13:12:28+09:00"
- },
  "G1N07J/A": {
   "first_seen": "2026-08-08",
   "first_seen_at": "2026-08-08T14:23:02+09:00",
@@ -5080,24 +5390,6 @@
   "first_seen_at": "2026-07-30T12:00:00+09:00",
   "restocked_at": "2026-12-22",
   "restocked_at_at": "2026-12-22T17:12:25+09:00"
- },
- "FXVD3J/A": {
-  "first_seen": "2026-09-25",
-  "first_seen_at": "2026-09-25T12:42:56+09:00",
-  "last_seen": "2026-12-23",
-  "title": "iPhone 16 Plus 128GB - ピンク（SIMフリー）[整備済製品]",
-  "category": "iphone",
-  "price": 128800,
-  "price_history": [
-   [
-    "2026-09-25",
-    128800
-   ]
-  ],
-  "sold_out_at": "2026-12-23",
-  "baseline": null,
-  "restocked_at": "2026-12-23",
-  "restocked_at_at": "2026-12-23T17:12:21+09:00"
  },
  "FCNH4J/A": {
   "first_seen": "2026-07-30",
@@ -5591,24 +5883,6 @@
   "restocked_at": "2026-12-22",
   "restocked_at_at": "2026-12-22T17:12:25+09:00"
  },
- "FYE43J/A": {
-  "first_seen": "2026-10-09",
-  "first_seen_at": "2026-10-09T18:42:40+09:00",
-  "last_seen": "2026-12-22",
-  "title": "iPhone 16 512GB - ピンク（SIMフリー）[整備済製品]",
-  "category": "iphone",
-  "price": 156800,
-  "price_history": [
-   [
-    "2026-10-09",
-    156800
-   ]
-  ],
-  "sold_out_at": "2026-12-22",
-  "baseline": null,
-  "restocked_at": "2026-12-22",
-  "restocked_at_at": "2026-12-22T10:12:21+09:00"
- },
  "FYJG3J/A": {
   "first_seen": "2026-08-13",
   "first_seen_at": "2026-08-13T11:44:53+09:00",
@@ -5644,24 +5918,6 @@
   "baseline": null,
   "restocked_at": "2026-12-22",
   "restocked_at_at": "2026-12-22T16:12:25+09:00"
- },
- "FXVG3J/A": {
-  "first_seen": "2026-09-25",
-  "first_seen_at": "2026-09-25T12:42:56+09:00",
-  "last_seen": "2026-12-22",
-  "title": "iPhone 16 Plus 256GB - ブラック（SIMフリー）[整備済製品]",
-  "category": "iphone",
-  "price": 140800,
-  "price_history": [
-   [
-    "2026-09-25",
-    140800
-   ]
-  ],
-  "sold_out_at": "2026-12-22",
-  "baseline": null,
-  "restocked_at": "2026-12-22",
-  "restocked_at_at": "2026-12-22T10:12:21+09:00"
  },
  "G1L01J/A": {
   "first_seen": "2026-08-04",
@@ -5755,24 +6011,6 @@
   "restocked_at": "2026-11-20",
   "restocked_at_at": "2026-11-20T13:12:19+09:00"
  },
- "FYE33J/A": {
-  "first_seen": "2026-10-09",
-  "first_seen_at": "2026-10-09T18:42:40+09:00",
-  "last_seen": "2026-12-22",
-  "title": "iPhone 16 512GB - ホワイト（SIMフリー）[整備済製品]",
-  "category": "iphone",
-  "price": 156800,
-  "price_history": [
-   [
-    "2026-10-09",
-    156800
-   ]
-  ],
-  "sold_out_at": "2026-12-22",
-  "baseline": null,
-  "restocked_at": "2026-12-22",
-  "restocked_at_at": "2026-12-22T10:12:21+09:00"
- },
  "G1N09J/A": {
   "first_seen": "2026-07-30",
   "last_seen": "2026-12-22",
@@ -5788,64 +6026,6 @@
   "sold_out_at": "2026-12-22",
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
- },
- "FYE03J/A": {
-  "first_seen": "2026-10-09",
-  "first_seen_at": "2026-10-09T18:42:40+09:00",
-  "last_seen": "2026-12-22",
-  "title": "iPhone 16 256GB - ウルトラマリン（SIMフリー）[整備済製品]",
-  "category": "iphone",
-  "price": 126800,
-  "price_history": [
-   [
-    "2026-10-09",
-    126800
-   ]
-  ],
-  "sold_out_at": "2026-12-22",
-  "baseline": null,
-  "restocked_at": "2026-12-22",
-  "restocked_at_at": "2026-12-22T10:12:21+09:00"
- },
- "FXVC3J/A": {
-  "first_seen": "2026-08-25",
-  "first_seen_at": "2026-08-25T16:06:52+09:00",
-  "last_seen": "2026-12-22",
-  "title": "iPhone 16 Plus 128GB - ホワイト（SIMフリー）[整備済製品]",
-  "category": "iphone",
-  "price": 128800,
-  "price_history": [
-   [
-    "2026-08-25",
-    119800
-   ],
-   [
-    "2026-09-25",
-    128800
-   ]
-  ],
-  "sold_out_at": "2026-12-22",
-  "baseline": null,
-  "restocked_at": "2026-12-22",
-  "restocked_at_at": "2026-12-22T10:12:21+09:00"
- },
- "FXVH3J/A": {
-  "first_seen": "2026-09-25",
-  "first_seen_at": "2026-09-25T12:42:56+09:00",
-  "last_seen": "2026-12-22",
-  "title": "iPhone 16 Plus 256GB - ホワイト（SIMフリー）[整備済製品]",
-  "category": "iphone",
-  "price": 140800,
-  "price_history": [
-   [
-    "2026-09-25",
-    140800
-   ]
-  ],
-  "sold_out_at": "2026-12-22",
-  "baseline": null,
-  "restocked_at": "2026-12-22",
-  "restocked_at_at": "2026-12-22T10:12:21+09:00"
  },
  "FYE53J/A": {
   "first_seen": "2026-10-09",
@@ -5882,28 +6062,6 @@
   "baseline": null,
   "restocked_at": "2026-12-17",
   "restocked_at_at": "2026-12-17T16:12:20+09:00"
- },
- "FYDX3J/A": {
-  "first_seen": "2026-09-03",
-  "first_seen_at": "2026-09-03T11:42:19+09:00",
-  "last_seen": "2026-12-22",
-  "title": "iPhone 16 256GB - ホワイト（SIMフリー）[整備済製品]",
-  "category": "iphone",
-  "price": 126800,
-  "price_history": [
-   [
-    "2026-09-03",
-    119800
-   ],
-   [
-    "2026-09-11",
-    126800
-   ]
-  ],
-  "sold_out_at": "2026-12-22",
-  "baseline": null,
-  "restocked_at": "2026-12-22",
-  "restocked_at_at": "2026-12-22T10:12:21+09:00"
  },
  "FYDW3J/A": {
   "first_seen": "2026-08-01",
@@ -6546,28 +6704,6 @@
   "baseline": null,
   "restocked_at": "2026-12-17",
   "restocked_at_at": "2026-12-17T16:12:20+09:00"
- },
- "FYDR3J/A": {
-  "first_seen": "2026-08-15",
-  "first_seen_at": "2026-08-15T12:20:42+09:00",
-  "last_seen": "2026-12-18",
-  "title": "iPhone 16 128GB - ホワイト（SIMフリー）[整備済製品]",
-  "category": "iphone",
-  "price": 114800,
-  "price_history": [
-   [
-    "2026-08-15",
-    105800
-   ],
-   [
-    "2026-09-17",
-    114800
-   ]
-  ],
-  "sold_out_at": "2026-12-18",
-  "baseline": null,
-  "restocked_at": "2026-12-15",
-  "restocked_at_at": "2026-12-15T13:12:28+09:00"
  },
  "FDH94J/A": {
   "first_seen": "2026-08-04",
@@ -7855,28 +7991,6 @@
   "restocked_at": "2026-12-08",
   "restocked_at_at": "2026-12-08T13:12:22+09:00"
  },
- "FTMH3J/A": {
-  "first_seen": "2026-07-31",
-  "last_seen": "2026-12-11",
-  "title": "iPhone 15 128GB - ブラック（SIMフリー）[整備済製品]",
-  "category": "iphone",
-  "price": 99800,
-  "price_history": [
-   [
-    "2026-07-31",
-    90800
-   ],
-   [
-    "2026-09-11",
-    99800
-   ]
-  ],
-  "sold_out_at": "2026-12-11",
-  "baseline": null,
-  "restocked_at": "2026-12-08",
-  "first_seen_at": "2026-07-31T12:00:00+09:00",
-  "restocked_at_at": "2026-12-08T13:12:22+09:00"
- },
  "FDHC4J/A": {
   "first_seen": "2026-08-04",
   "first_seen_at": "2026-08-04T15:39:19+09:00",
@@ -8140,28 +8254,6 @@
   ],
   "sold_out_at": "2026-12-09",
   "baseline": null
- },
- "FTMU3J/A": {
-  "first_seen": "2026-07-31",
-  "last_seen": "2026-12-09",
-  "title": "iPhone 15 512GB - ブラック（SIMフリー）[整備済製品]",
-  "category": "iphone",
-  "price": 142800,
-  "price_history": [
-   [
-    "2026-07-31",
-    137800
-   ],
-   [
-    "2026-09-11",
-    142800
-   ]
-  ],
-  "sold_out_at": "2026-12-09",
-  "baseline": null,
-  "first_seen_at": "2026-07-31T12:00:00+09:00",
-  "restocked_at": "2026-12-08",
-  "restocked_at_at": "2026-12-08T13:12:22+09:00"
  },
  "FTUH3J/A": {
   "first_seen": "2026-07-30",
@@ -9821,24 +9913,6 @@
   "restocked_at": "2026-11-24",
   "restocked_at_at": "2026-11-24T14:12:27+09:00"
  },
- "FXVJ3J/A": {
-  "first_seen": "2026-09-25",
-  "first_seen_at": "2026-09-25T12:42:56+09:00",
-  "last_seen": "2026-11-24",
-  "title": "iPhone 16 Plus 256GB - ピンク（SIMフリー）[整備済製品]",
-  "category": "iphone",
-  "price": 140800,
-  "price_history": [
-   [
-    "2026-09-25",
-    140800
-   ]
-  ],
-  "sold_out_at": "2026-11-24",
-  "baseline": null,
-  "restocked_at": "2026-11-24",
-  "restocked_at_at": "2026-11-24T14:12:27+09:00"
- },
  "FU0N3J/A": {
   "first_seen": "2026-07-31",
   "last_seen": "2026-11-24",
@@ -9858,24 +9932,6 @@
   "sold_out_at": "2026-11-24",
   "baseline": null,
   "first_seen_at": "2026-07-31T12:00:00+09:00",
-  "restocked_at": "2026-11-24",
-  "restocked_at_at": "2026-11-24T14:12:27+09:00"
- },
- "FXVE3J/A": {
-  "first_seen": "2026-09-25",
-  "first_seen_at": "2026-09-25T12:42:56+09:00",
-  "last_seen": "2026-11-24",
-  "title": "iPhone 16 Plus 128GB - ウルトラマリン（SIMフリー）[整備済製品]",
-  "category": "iphone",
-  "price": 128800,
-  "price_history": [
-   [
-    "2026-09-25",
-    128800
-   ]
-  ],
-  "sold_out_at": "2026-11-24",
-  "baseline": null,
   "restocked_at": "2026-11-24",
   "restocked_at_at": "2026-11-24T14:12:27+09:00"
  },
@@ -10308,22 +10364,6 @@
   "baseline": null,
   "restocked_at": "2026-11-16",
   "restocked_at_at": "2026-11-16T15:12:19+09:00"
- },
- "FXVP3J/A": {
-  "first_seen": "2026-11-16",
-  "first_seen_at": "2026-11-16T15:12:19+09:00",
-  "last_seen": "2026-11-16",
-  "title": "iPhone 16 Plus 512GB - ホワイト（SIMフリー）[整備済製品]",
-  "category": "iphone",
-  "price": 172800,
-  "price_history": [
-   [
-    "2026-11-16",
-    172800
-   ]
-  ],
-  "sold_out_at": "2026-11-16",
-  "baseline": null
  },
  "FXVL3J/A": {
   "first_seen": "2026-09-25",
@@ -16046,22 +16086,6 @@
    [
     "2026-08-17",
     326800
-   ]
-  ],
-  "sold_out_at": "2026-08-17",
-  "baseline": null
- },
- "FXVR3J/A": {
-  "first_seen": "2026-08-17",
-  "first_seen_at": "2026-08-17T12:12:03+09:00",
-  "last_seen": "2026-08-17",
-  "title": "iPhone 16 Plus 512GB - ウルトラマリン（SIMフリー）[整備済製品]",
-  "category": "iphone",
-  "price": 167800,
-  "price_history": [
-   [
-    "2026-08-17",
-    167800
    ]
   ],
   "sold_out_at": "2026-08-17",

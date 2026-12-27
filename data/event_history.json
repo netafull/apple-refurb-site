@@ -27775,6 +27775,174 @@
    "kind": "restock",
    "date": "2026-12-27",
    "price": 50800
+  },
+  {
+   "part_number": "FTMH3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 128GB - ブラック（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-27",
+   "price": 99800
+  },
+  {
+   "part_number": "FTMJ3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 128GB - ピンク（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-27",
+   "price": 99800
+  },
+  {
+   "part_number": "FTMM3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 128GB - グリーン（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-27",
+   "price": 99800
+  },
+  {
+   "part_number": "FTMU3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 512GB - ブラック（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-27",
+   "price": 142800
+  },
+  {
+   "part_number": "FU0A3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 Plus 128GB - イエロー（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-27",
+   "price": 114800
+  },
+  {
+   "part_number": "FXVC3J/A",
+   "category": "iphone",
+   "title": "iPhone 16 Plus 128GB - ホワイト（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-27",
+   "price": 128800
+  },
+  {
+   "part_number": "FXVD3J/A",
+   "category": "iphone",
+   "title": "iPhone 16 Plus 128GB - ピンク（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-27",
+   "price": 128800
+  },
+  {
+   "part_number": "FXVE3J/A",
+   "category": "iphone",
+   "title": "iPhone 16 Plus 128GB - ウルトラマリン（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-27",
+   "price": 128800
+  },
+  {
+   "part_number": "FXVG3J/A",
+   "category": "iphone",
+   "title": "iPhone 16 Plus 256GB - ブラック（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-27",
+   "price": 140800
+  },
+  {
+   "part_number": "FXVH3J/A",
+   "category": "iphone",
+   "title": "iPhone 16 Plus 256GB - ホワイト（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-27",
+   "price": 140800
+  },
+  {
+   "part_number": "FXVJ3J/A",
+   "category": "iphone",
+   "title": "iPhone 16 Plus 256GB - ピンク（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-27",
+   "price": 140800
+  },
+  {
+   "part_number": "FXVP3J/A",
+   "category": "iphone",
+   "title": "iPhone 16 Plus 512GB - ホワイト（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-27",
+   "price": 172800
+  },
+  {
+   "part_number": "FXVQ3J/A",
+   "category": "iphone",
+   "title": "iPhone 16 Plus 512GB - ピンク（SIMフリー）[整備済製品]",
+   "kind": "arrival",
+   "date": "2026-12-27",
+   "price": 172800
+  },
+  {
+   "part_number": "FXVR3J/A",
+   "category": "iphone",
+   "title": "iPhone 16 Plus 512GB - ウルトラマリン（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-27",
+   "price": 172800
+  },
+  {
+   "part_number": "FYDQ3J/A",
+   "category": "iphone",
+   "title": "iPhone 16 128GB - ブラック（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-27",
+   "price": 114800
+  },
+  {
+   "part_number": "FYDR3J/A",
+   "category": "iphone",
+   "title": "iPhone 16 128GB - ホワイト（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-27",
+   "price": 114800
+  },
+  {
+   "part_number": "FYDV3J/A",
+   "category": "iphone",
+   "title": "iPhone 16 128GB - ティール（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-27",
+   "price": 114800
+  },
+  {
+   "part_number": "FYDX3J/A",
+   "category": "iphone",
+   "title": "iPhone 16 256GB - ホワイト（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-27",
+   "price": 126800
+  },
+  {
+   "part_number": "FYE03J/A",
+   "category": "iphone",
+   "title": "iPhone 16 256GB - ウルトラマリン（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-27",
+   "price": 126800
+  },
+  {
+   "part_number": "FYE33J/A",
+   "category": "iphone",
+   "title": "iPhone 16 512GB - ホワイト（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-27",
+   "price": 156800
+  },
+  {
+   "part_number": "FYE43J/A",
+   "category": "iphone",
+   "title": "iPhone 16 512GB - ピンク（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-27",
+   "price": 156800
   }
  ]
 }
