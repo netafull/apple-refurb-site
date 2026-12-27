@@ -27793,6 +27793,14 @@
    "price": 99800
   },
   {
+   "part_number": "FTMJ3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 128GB - ピンク（SIMフリー）[整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-27",
+   "price": 99800
+  },
+  {
    "part_number": "FTMM3J/A",
    "category": "iphone",
    "title": "iPhone 15 128GB - グリーン（SIMフリー）[整備済製品]",
@@ -27873,6 +27881,14 @@
    "price": 172800
   },
   {
+   "part_number": "FXVP3J/A",
+   "category": "iphone",
+   "title": "iPhone 16 Plus 512GB - ホワイト（SIMフリー）[整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-27",
+   "price": 172800
+  },
+  {
    "part_number": "FXVQ3J/A",
    "category": "iphone",
    "title": "iPhone 16 Plus 512GB - ピンク（SIMフリー）[整備済製品]",
@@ -27913,6 +27929,14 @@
    "price": 114800
   },
   {
+   "part_number": "FYDV3J/A",
+   "category": "iphone",
+   "title": "iPhone 16 128GB - ティール（SIMフリー）[整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-27",
+   "price": 114800
+  },
+  {
    "part_number": "FYDX3J/A",
    "category": "iphone",
    "title": "iPhone 16 256GB - ホワイト（SIMフリー）[整備済製品]",
@@ -27937,10 +27961,26 @@
    "price": 156800
   },
   {
+   "part_number": "FYE33J/A",
+   "category": "iphone",
+   "title": "iPhone 16 512GB - ホワイト（SIMフリー）[整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-27",
+   "price": 156800
+  },
+  {
    "part_number": "FYE43J/A",
    "category": "iphone",
    "title": "iPhone 16 512GB - ピンク（SIMフリー）[整備済製品]",
    "kind": "restock",
+   "date": "2026-12-27",
+   "price": 156800
+  },
+  {
+   "part_number": "FYE43J/A",
+   "category": "iphone",
+   "title": "iPhone 16 512GB - ピンク（SIMフリー）[整備済製品]",
+   "kind": "sold_out",
    "date": "2026-12-27",
    "price": 156800
   }

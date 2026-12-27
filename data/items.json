@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-27T12:12:23+09:00",
- "count": 247,
+ "generated_at": "2026-12-27T13:12:20+09:00",
+ "count": 242,
  "items": [
   {
    "part_number": "FDEW4J/A",
@@ -1278,23 +1278,6 @@
    "since": "2026-07-30"
   },
   {
-   "part_number": "FXVP3J/A",
-   "title": "iPhone 16 Plus 512GB - ホワイト（SIMフリー）[整備済製品]",
-   "price": 172800,
-   "url": "https://www.apple.com/jp/shop/product/fxvp3j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-iphone-16-plus-white-202509?wid=800&hei=800&fmt=webp&qlt=90&.v=V1BDbkFTZDNiSWFzd0lpYlliN2cvYWVtTys2RUQrMVlZU0JJaDFIVytWRU9kRXRhQ09FZUpzY0R1bGpWbnRnR3ZjRDZ3U3RCY3ZWM1JDUm5wVzZQNXU2OHdaK2pWeVE1OW1wUng3SnZyekJpbVJwd3JsY2tPUytLMVF5RGJ3TUo&traceId=1",
-   "category": "iphone",
-   "category_name": "iPhone",
-   "shipping": "24時間以内",
-   "model": "iphone16plus",
-   "year": "",
-   "capacity": "512gb",
-   "screen": "",
-   "color": "white",
-   "memory": "",
-   "since": "2026-11-16"
-  },
-  {
    "part_number": "FXVQ3J/A",
    "title": "iPhone 16 Plus 512GB - ピンク（SIMフリー）[整備済製品]",
    "price": 172800,
@@ -1327,40 +1310,6 @@
    "color": "ultramarine",
    "memory": "",
    "since": "2026-08-17"
-  },
-  {
-   "part_number": "FYE33J/A",
-   "title": "iPhone 16 512GB - ホワイト（SIMフリー）[整備済製品]",
-   "price": 156800,
-   "url": "https://www.apple.com/jp/shop/product/fye33j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-iphone-16-white-202509?wid=800&hei=800&fmt=webp&qlt=90&.v=V1BDbkFTZDNiSWFzd0lpYlliN2cvY2l4N0lEL1BnMUZQd3AyL1VYM2RVR09wQXdCN3lGYWkxbXNwOVQ5K1pwWUR5ZVpDdUpVU08vSGU1ZXgwbmQ5Rm8xTWlNdjR5eE5VcXRuMWNocHA1bXc&traceId=1",
-   "category": "iphone",
-   "category_name": "iPhone",
-   "shipping": "24時間以内",
-   "model": "iphone16",
-   "year": "",
-   "capacity": "512gb",
-   "screen": "",
-   "color": "white",
-   "memory": "",
-   "since": "2026-10-09"
-  },
-  {
-   "part_number": "FYE43J/A",
-   "title": "iPhone 16 512GB - ピンク（SIMフリー）[整備済製品]",
-   "price": 156800,
-   "url": "https://www.apple.com/jp/shop/product/fye43j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-iphone-16-pink-202509?wid=800&hei=800&fmt=webp&qlt=90&.v=V1BDbkFTZDNiSWFzd0lpYlliN2cvZlRPSzZsMWZVays3akV0My9KcWowM09kUHJ3bHRzS3haWVpOTEtIcExwRVRVbGY1Uno3Zm5uM1BxeHV2clpndUFPRUl4ckJWNGNqczQ1WlVSNmJMRkE&traceId=1",
-   "category": "iphone",
-   "category_name": "iPhone",
-   "shipping": "24時間以内",
-   "model": "iphone16",
-   "year": "",
-   "capacity": "512gb",
-   "screen": "",
-   "color": "pink",
-   "memory": "",
-   "since": "2026-10-09"
   },
   {
    "part_number": "FU6P3J/A",
@@ -1618,23 +1567,6 @@
    "since": "2026-08-15"
   },
   {
-   "part_number": "FYDV3J/A",
-   "title": "iPhone 16 128GB - ティール（SIMフリー）[整備済製品]",
-   "price": 114800,
-   "url": "https://www.apple.com/jp/shop/product/fydv3j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-iphone-16-teal-202509?wid=800&hei=800&fmt=webp&qlt=90&.v=V1BDbkFTZDNiSWFzd0lpYlliN2cvWmF3WDJWWUM4S1RKbFZDTldJT2dsL09kUHJ3bHRzS3haWVpOTEtIcExwRVRVbGY1Uno3Zm5uM1BxeHV2clpndUphU0FmZTR0UjlNVnFmVUtXSnNIckE&traceId=1",
-   "category": "iphone",
-   "category_name": "iPhone",
-   "shipping": "24時間以内",
-   "model": "iphone16",
-   "year": "",
-   "capacity": "128gb",
-   "screen": "",
-   "color": "teal",
-   "memory": "",
-   "since": "2026-09-03"
-  },
-  {
    "part_number": "FTMH3J/A",
    "title": "iPhone 15 128GB - ブラック（SIMフリー）[整備済製品]",
    "price": 99800,
@@ -1648,23 +1580,6 @@
    "capacity": "128gb",
    "screen": "",
    "color": "black",
-   "memory": "",
-   "since": "2026-07-31"
-  },
-  {
-   "part_number": "FTMJ3J/A",
-   "title": "iPhone 15 128GB - ピンク（SIMフリー）[整備済製品]",
-   "price": 99800,
-   "url": "https://www.apple.com/jp/shop/product/ftmj3j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-iphone-15-pink-202412?wid=800&hei=800&fmt=webp&qlt=90&.v=dkRYUzNIZktUUlpiYVJibmhmNTFOYnd0SDllNVJINlEvZSsvSkZ1Vmhsek9kUHJ3bHRzS3haWVpOTEtIcExwRVRVbGY1Uno3Zm5uM1BxeHV2clpndU9qZlRDenBOMGo3OW5GTWt4YXMzbFk&traceId=1",
-   "category": "iphone",
-   "category_name": "iPhone",
-   "shipping": "24時間以内",
-   "model": "iphone15",
-   "year": "",
-   "capacity": "128gb",
-   "screen": "",
-   "color": "pink",
    "memory": "",
    "since": "2026-07-31"
   },
