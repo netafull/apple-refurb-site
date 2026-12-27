@@ -28241,6 +28241,14 @@
    "price": 128800
   },
   {
+   "part_number": "FXVD3J/A",
+   "category": "iphone",
+   "title": "iPhone 16 Plus 128GB - ピンク（SIMフリー）[整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-27",
+   "price": 128800
+  },
+  {
    "part_number": "FXVE3J/A",
    "category": "iphone",
    "title": "iPhone 16 Plus 128GB - ウルトラマリン（SIMフリー）[整備済製品]",
@@ -28797,6 +28805,14 @@
    "category": "mac",
    "title": "14インチMacBook Pro [整備済製品] 15コアCPUと16コアGPUを搭載したApple M5 Proチップ - シルバー",
    "kind": "restock",
+   "date": "2026-12-27",
+   "price": 455800
+  },
+  {
+   "part_number": "G1MHEJ/A",
+   "category": "mac",
+   "title": "14インチMacBook Pro [整備済製品] 15コアCPUと16コアGPUを搭載したApple M5 Proチップ - シルバー",
+   "kind": "sold_out",
    "date": "2026-12-27",
    "price": 455800
   },

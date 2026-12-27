@@ -1596,10 +1596,10 @@
    "appletv": 1,
    "homepod": 2,
    "ipad": 68,
-   "iphone": 13,
-   "mac": 178,
+   "iphone": 12,
+   "mac": 177,
    "watch": 22
   },
-  "total": 284
+  "total": 282
  }
 }
