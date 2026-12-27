@@ -33,6 +33,256 @@
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
  },
+ "FC6T4J/A": {
+  "first_seen": "2026-08-04",
+  "first_seen_at": "2026-08-04T15:39:19+09:00",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと8コアGPUを搭載したApple M4チップ - スカイブルー",
+  "category": "mac",
+  "price": 146800,
+  "price_history": [
+   [
+    "2026-08-04",
+    146800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
+ "FW0W3J/A": {
+  "first_seen": "2026-08-04",
+  "first_seen_at": "2026-08-04T15:39:19+09:00",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと8コアGPUを搭載したApple M4チップ - シルバー",
+  "category": "mac",
+  "price": 146800,
+  "price_history": [
+   [
+    "2026-08-04",
+    146800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
+ "FW0Y3J/A": {
+  "first_seen": "2026-08-04",
+  "first_seen_at": "2026-08-04T15:39:19+09:00",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと8コアGPUを搭載したApple M4チップ - スターライト",
+  "category": "mac",
+  "price": 146800,
+  "price_history": [
+   [
+    "2026-08-04",
+    146800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
+ "FW123J/A": {
+  "first_seen": "2026-08-04",
+  "first_seen_at": "2026-08-04T15:39:19+09:00",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと8コアGPUを搭載したApple M4チップ - ミッドナイト",
+  "category": "mac",
+  "price": 146800,
+  "price_history": [
+   [
+    "2026-08-04",
+    146800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
+ "G1H70J/A": {
+  "first_seen": "2026-12-27",
+  "first_seen_at": "2026-12-27T15:12:20+09:00",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - スカイブルー",
+  "category": "mac",
+  "price": 161800,
+  "price_history": [
+   [
+    "2026-12-27",
+    161800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null
+ },
+ "FC6U4J/A": {
+  "first_seen": "2026-08-04",
+  "first_seen_at": "2026-08-04T15:39:19+09:00",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - スカイブルー",
+  "category": "mac",
+  "price": 177800,
+  "price_history": [
+   [
+    "2026-08-04",
+    177800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
+ "FW0X3J/A": {
+  "first_seen": "2026-08-04",
+  "first_seen_at": "2026-08-04T15:39:19+09:00",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - シルバー",
+  "category": "mac",
+  "price": 177800,
+  "price_history": [
+   [
+    "2026-08-04",
+    177800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
+ "FW103J/A": {
+  "first_seen": "2026-08-04",
+  "first_seen_at": "2026-08-04T15:39:19+09:00",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - スターライト",
+  "category": "mac",
+  "price": 177800,
+  "price_history": [
+   [
+    "2026-08-04",
+    177800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
+ "FW133J/A": {
+  "first_seen": "2026-09-14",
+  "first_seen_at": "2026-09-14T13:12:20+09:00",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - ミッドナイト",
+  "category": "mac",
+  "price": 177800,
+  "price_history": [
+   [
+    "2026-09-14",
+    177800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
+ "FDH74J/A": {
+  "first_seen": "2026-08-04",
+  "first_seen_at": "2026-08-04T15:39:19+09:00",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと8コアGPUを搭載したApple M5チップ - シルバー",
+  "category": "mac",
+  "price": 189800,
+  "price_history": [
+   [
+    "2026-08-04",
+    189800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
+ "FDHA4J/A": {
+  "first_seen": "2026-08-04",
+  "first_seen_at": "2026-08-04T15:39:19+09:00",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと8コアGPUを搭載したApple M5チップ - スターライト",
+  "category": "mac",
+  "price": 189800,
+  "price_history": [
+   [
+    "2026-08-04",
+    189800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
+ "FDHE4J/A": {
+  "first_seen": "2026-08-04",
+  "first_seen_at": "2026-08-04T15:39:19+09:00",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと8コアGPUを搭載したApple M5チップ - ミッドナイト",
+  "category": "mac",
+  "price": 189800,
+  "price_history": [
+   [
+    "2026-08-04",
+    189800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
+ "FDHH4J/A": {
+  "first_seen": "2026-08-04",
+  "first_seen_at": "2026-08-04T15:39:19+09:00",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと8コアGPUを搭載したApple M5チップ - スカイブルー",
+  "category": "mac",
+  "price": 189800,
+  "price_history": [
+   [
+    "2026-08-04",
+    189800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
+ "G1H71J/A": {
+  "first_seen": "2026-09-22",
+  "first_seen_at": "2026-09-22T15:12:20+09:00",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - スカイブルー",
+  "category": "mac",
+  "price": 192800,
+  "price_history": [
+   [
+    "2026-09-22",
+    192800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
  "FWUC3J/A": {
   "first_seen": "2026-07-30",
   "last_seen": "2026-12-27",
@@ -54,6 +304,220 @@
   "first_seen_at": "2026-07-30T12:00:00+09:00",
   "restocked_at": "2026-12-11",
   "restocked_at_at": "2026-12-11T22:12:29+09:00"
+ },
+ "FC654J/A": {
+  "first_seen": "2026-08-06",
+  "first_seen_at": "2026-08-06T12:34:04+09:00",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - シルバー",
+  "category": "mac",
+  "price": 207800,
+  "price_history": [
+   [
+    "2026-08-06",
+    207800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
+ "FC6C4J/A": {
+  "first_seen": "2026-09-19",
+  "first_seen_at": "2026-09-19T14:12:20+09:00",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - ミッドナイト",
+  "category": "mac",
+  "price": 207800,
+  "price_history": [
+   [
+    "2026-09-19",
+    207800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
+ "FC6V4J/A": {
+  "first_seen": "2026-08-04",
+  "first_seen_at": "2026-08-04T15:39:19+09:00",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - スカイブルー",
+  "category": "mac",
+  "price": 207800,
+  "price_history": [
+   [
+    "2026-08-04",
+    207800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
+ "G1CU0J/A": {
+  "first_seen": "2026-08-06",
+  "first_seen_at": "2026-08-06T12:34:04+09:00",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - シルバー",
+  "category": "mac",
+  "price": 222800,
+  "price_history": [
+   [
+    "2026-08-06",
+    222800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
+ "G1CW0J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - スターライト",
+  "category": "mac",
+  "price": 222800,
+  "price_history": [
+   [
+    "2026-07-30",
+    222800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
+ "G1CY0J/A": {
+  "first_seen": "2026-09-22",
+  "first_seen_at": "2026-09-22T15:12:20+09:00",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - ミッドナイト",
+  "category": "mac",
+  "price": 222800,
+  "price_history": [
+   [
+    "2026-09-22",
+    222800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
+ "G1H72J/A": {
+  "first_seen": "2026-12-27",
+  "first_seen_at": "2026-12-27T15:12:20+09:00",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - スカイブルー",
+  "category": "mac",
+  "price": 222800,
+  "price_history": [
+   [
+    "2026-12-27",
+    222800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null
+ },
+ "G1H80J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - スカイブルー",
+  "category": "mac",
+  "price": 222800,
+  "price_history": [
+   [
+    "2026-07-30",
+    222800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
+ "FDV94J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-27",
+  "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
+  "category": "mac",
+  "price": 223800,
+  "price_history": [
+   [
+    "2026-07-30",
+    223800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
+ "FDVD4J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-27",
+  "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト",
+  "category": "mac",
+  "price": 223800,
+  "price_history": [
+   [
+    "2026-07-30",
+    223800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
+ "FDVH4J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-27",
+  "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト",
+  "category": "mac",
+  "price": 223800,
+  "price_history": [
+   [
+    "2026-07-30",
+    223800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
+ "FDVQ4J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-27",
+  "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スカイブルー",
+  "category": "mac",
+  "price": 223800,
+  "price_history": [
+   [
+    "2026-07-30",
+    223800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
  },
  "G1E21J/A": {
   "first_seen": "2026-08-19",
@@ -258,6 +722,252 @@
   "baseline": null,
   "restocked_at": "2026-12-22",
   "restocked_at_at": "2026-12-22T14:12:23+09:00"
+ },
+ "FDH84J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
+  "category": "mac",
+  "price": 236800,
+  "price_history": [
+   [
+    "2026-07-30",
+    236800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
+ "FDHC4J/A": {
+  "first_seen": "2026-08-04",
+  "first_seen_at": "2026-08-04T15:39:19+09:00",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト",
+  "category": "mac",
+  "price": 236800,
+  "price_history": [
+   [
+    "2026-08-04",
+    236800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
+ "FDHF4J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト",
+  "category": "mac",
+  "price": 236800,
+  "price_history": [
+   [
+    "2026-07-30",
+    236800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
+ "FDHJ4J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スカイブルー",
+  "category": "mac",
+  "price": 236800,
+  "price_history": [
+   [
+    "2026-07-30",
+    236800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
+ "G1L01J/A": {
+  "first_seen": "2026-08-04",
+  "first_seen_at": "2026-08-04T15:39:19+09:00",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
+  "category": "mac",
+  "price": 236800,
+  "price_history": [
+   [
+    "2026-08-04",
+    236800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
+ "G1GS2J/A": {
+  "first_seen": "2026-09-19",
+  "first_seen_at": "2026-09-19T14:12:20+09:00",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - シルバー",
+  "category": "mac",
+  "price": 237800,
+  "price_history": [
+   [
+    "2026-09-19",
+    237800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
+ "G1GU2J/A": {
+  "first_seen": "2026-12-27",
+  "first_seen_at": "2026-12-27T15:12:20+09:00",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - ミッドナイト",
+  "category": "mac",
+  "price": 237800,
+  "price_history": [
+   [
+    "2026-12-27",
+    237800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null
+ },
+ "G1H92J/A": {
+  "first_seen": "2026-09-19",
+  "first_seen_at": "2026-09-19T14:12:20+09:00",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - スカイブルー",
+  "category": "mac",
+  "price": 237800,
+  "price_history": [
+   [
+    "2026-09-19",
+    237800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
+ "G1GS0J/A": {
+  "first_seen": "2026-12-27",
+  "first_seen_at": "2026-12-27T15:12:20+09:00",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - シルバー",
+  "category": "mac",
+  "price": 253800,
+  "price_history": [
+   [
+    "2026-12-27",
+    253800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null
+ },
+ "G1GT0J/A": {
+  "first_seen": "2026-12-27",
+  "first_seen_at": "2026-12-27T15:12:20+09:00",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - スターライト",
+  "category": "mac",
+  "price": 253800,
+  "price_history": [
+   [
+    "2026-12-27",
+    253800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null
+ },
+ "G1GU0J/A": {
+  "first_seen": "2026-09-14",
+  "first_seen_at": "2026-09-14T15:42:21+09:00",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - ミッドナイト",
+  "category": "mac",
+  "price": 253800,
+  "price_history": [
+   [
+    "2026-09-14",
+    253800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
+ "G1H90J/A": {
+  "first_seen": "2026-08-04",
+  "first_seen_at": "2026-08-04T15:39:19+09:00",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - スカイブルー",
+  "category": "mac",
+  "price": 253800,
+  "price_history": [
+   [
+    "2026-08-04",
+    253800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
+ "G1LQ0J/A": {
+  "first_seen": "2026-07-31",
+  "last_seen": "2026-12-27",
+  "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
+  "category": "mac",
+  "price": 253800,
+  "price_history": [
+   [
+    "2026-07-31",
+    253800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "first_seen_at": "2026-07-31T12:00:00+09:00",
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
+ "G1LT0J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-27",
+  "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト",
+  "category": "mac",
+  "price": 253800,
+  "price_history": [
+   [
+    "2026-07-30",
+    253800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
  },
  "G1DF0J/A": {
   "first_seen": "2026-07-30",
@@ -485,6 +1195,96 @@
   "sold_out_at": null,
   "baseline": null
  },
+ "FDH94J/A": {
+  "first_seen": "2026-08-04",
+  "first_seen_at": "2026-08-04T15:39:19+09:00",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
+  "category": "mac",
+  "price": 267800,
+  "price_history": [
+   [
+    "2026-08-04",
+    267800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
+ "FDHD4J/A": {
+  "first_seen": "2026-08-04",
+  "first_seen_at": "2026-08-04T15:39:19+09:00",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト",
+  "category": "mac",
+  "price": 267800,
+  "price_history": [
+   [
+    "2026-08-04",
+    267800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
+ "FDHG4J/A": {
+  "first_seen": "2026-08-04",
+  "first_seen_at": "2026-08-04T15:39:19+09:00",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト",
+  "category": "mac",
+  "price": 267800,
+  "price_history": [
+   [
+    "2026-08-04",
+    267800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
+ "FDHK4J/A": {
+  "first_seen": "2026-08-04",
+  "first_seen_at": "2026-08-04T15:39:19+09:00",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スカイブルー",
+  "category": "mac",
+  "price": 267800,
+  "price_history": [
+   [
+    "2026-08-04",
+    267800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
+ "G1L02J/A": {
+  "first_seen": "2026-08-04",
+  "first_seen_at": "2026-08-04T15:39:19+09:00",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
+  "category": "mac",
+  "price": 267800,
+  "price_history": [
+   [
+    "2026-08-04",
+    267800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
  "FYJJ3J/A": {
   "first_seen": "2026-08-13",
   "first_seen_at": "2026-08-13T11:44:53+09:00",
@@ -536,6 +1336,24 @@
   "first_seen_at": "2026-07-30T12:00:00+09:00",
   "restocked_at": "2026-12-22",
   "restocked_at_at": "2026-12-22T17:12:25+09:00"
+ },
+ "FDVK4J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-27",
+  "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト",
+  "category": "mac",
+  "price": 270800,
+  "price_history": [
+   [
+    "2026-07-30",
+    270800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
  },
  "FDVT4J/A": {
   "first_seen": "2026-07-30",
@@ -633,6 +1451,58 @@
   "sold_out_at": null,
   "baseline": null
  },
+ "G1GS3J/A": {
+  "first_seen": "2026-08-04",
+  "first_seen_at": "2026-08-04T15:39:19+09:00",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - シルバー",
+  "category": "mac",
+  "price": 283800,
+  "price_history": [
+   [
+    "2026-08-04",
+    283800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
+ "G1GU3J/A": {
+  "first_seen": "2026-12-27",
+  "first_seen_at": "2026-12-27T15:12:20+09:00",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - ミッドナイト",
+  "category": "mac",
+  "price": 283800,
+  "price_history": [
+   [
+    "2026-12-27",
+    283800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null
+ },
+ "G1H93J/A": {
+  "first_seen": "2026-09-14",
+  "first_seen_at": "2026-09-14T15:42:21+09:00",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - スカイブルー",
+  "category": "mac",
+  "price": 283800,
+  "price_history": [
+   [
+    "2026-09-14",
+    283800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
  "FD2T4J/A": {
   "first_seen": "2026-08-19",
   "first_seen_at": "2026-08-19T12:58:37+09:00",
@@ -693,6 +1563,126 @@
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
  },
+ "G1CU1J/A": {
+  "first_seen": "2026-12-27",
+  "first_seen_at": "2026-12-27T15:12:20+09:00",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - シルバー",
+  "category": "mac",
+  "price": 299800,
+  "price_history": [
+   [
+    "2026-12-27",
+    299800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null
+ },
+ "G1CY1J/A": {
+  "first_seen": "2026-12-27",
+  "first_seen_at": "2026-12-27T15:12:20+09:00",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - ミッドナイト",
+  "category": "mac",
+  "price": 299800,
+  "price_history": [
+   [
+    "2026-12-27",
+    299800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null
+ },
+ "G1H81J/A": {
+  "first_seen": "2026-12-27",
+  "first_seen_at": "2026-12-27T15:12:20+09:00",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - スカイブルー",
+  "category": "mac",
+  "price": 299800,
+  "price_history": [
+   [
+    "2026-12-27",
+    299800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null
+ },
+ "FDVC4J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-27",
+  "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
+  "category": "mac",
+  "price": 301800,
+  "price_history": [
+   [
+    "2026-07-30",
+    301800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
+ "FDVF4J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-27",
+  "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト",
+  "category": "mac",
+  "price": 301800,
+  "price_history": [
+   [
+    "2026-07-30",
+    301800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
+ "FDVN4J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-27",
+  "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト",
+  "category": "mac",
+  "price": 301800,
+  "price_history": [
+   [
+    "2026-07-30",
+    301800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
+ "FDVU4J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-27",
+  "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スカイブルー",
+  "category": "mac",
+  "price": 301800,
+  "price_history": [
+   [
+    "2026-07-30",
+    301800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
  "G1EJ0J/A": {
   "first_seen": "2026-08-19",
   "first_seen_at": "2026-08-19T12:58:37+09:00",
@@ -737,6 +1727,24 @@
   "restocked_at": "2026-12-01",
   "restocked_at_at": "2026-12-01T15:12:22+09:00"
  },
+ "G1L70J/A": {
+  "first_seen": "2026-08-06",
+  "first_seen_at": "2026-08-06T21:16:57+09:00",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト",
+  "category": "mac",
+  "price": 312800,
+  "price_history": [
+   [
+    "2026-08-06",
+    312800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
  "G1K17J/A": {
   "first_seen": "2026-09-08",
   "first_seen_at": "2026-09-08T14:12:20+09:00",
@@ -770,6 +1778,54 @@
    [
     "2026-12-11",
     322800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null
+ },
+ "G1GT1J/A": {
+  "first_seen": "2026-12-27",
+  "first_seen_at": "2026-12-27T15:12:20+09:00",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - スターライト",
+  "category": "mac",
+  "price": 329800,
+  "price_history": [
+   [
+    "2026-12-27",
+    329800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null
+ },
+ "G1GU1J/A": {
+  "first_seen": "2026-12-27",
+  "first_seen_at": "2026-12-27T15:12:20+09:00",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - ミッドナイト",
+  "category": "mac",
+  "price": 329800,
+  "price_history": [
+   [
+    "2026-12-27",
+    329800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null
+ },
+ "G1H91J/A": {
+  "first_seen": "2026-12-27",
+  "first_seen_at": "2026-12-27T15:12:20+09:00",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - スカイブルー",
+  "category": "mac",
+  "price": 329800,
+  "price_history": [
+   [
+    "2026-12-27",
+    329800
    ]
   ],
   "sold_out_at": null,
@@ -893,10 +1949,62 @@
   "restocked_at": "2026-12-01",
   "restocked_at_at": "2026-12-01T15:12:22+09:00"
  },
- "FGDR4J/A": {
+ "G1GS4J/A": {
+  "first_seen": "2026-12-27",
+  "first_seen_at": "2026-12-27T15:12:20+09:00",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - シルバー",
+  "category": "mac",
+  "price": 360800,
+  "price_history": [
+   [
+    "2026-12-27",
+    360800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null
+ },
+ "G1GT4J/A": {
+  "first_seen": "2026-09-14",
+  "first_seen_at": "2026-09-14T15:42:21+09:00",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - スターライト",
+  "category": "mac",
+  "price": 360800,
+  "price_history": [
+   [
+    "2026-09-14",
+    360800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
+ "G1H94J/A": {
+  "first_seen": "2026-09-14",
+  "first_seen_at": "2026-09-14T13:12:20+09:00",
+  "last_seen": "2026-12-27",
+  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - スカイブルー",
+  "category": "mac",
+  "price": 360800,
+  "price_history": [
+   [
+    "2026-09-14",
+    360800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
+ "FGDN4J/A": {
   "first_seen": "2026-07-30",
   "last_seen": "2026-12-27",
-  "title": "14インチMacBook Pro [整備済製品] 15コアCPUと16コアGPUを搭載したApple M5 Proチップ - スペースブラック",
+  "title": "14インチMacBook Pro [整備済製品] 15コアCPUと16コアGPUを搭載したApple M5 Proチップ - シルバー",
   "category": "mac",
   "price": 363800,
   "price_history": [
@@ -911,10 +2019,10 @@
   "restocked_at": "2026-12-24",
   "restocked_at_at": "2026-12-24T13:12:27+09:00"
  },
- "FGDN4J/A": {
+ "FGDR4J/A": {
   "first_seen": "2026-07-30",
   "last_seen": "2026-12-27",
-  "title": "14インチMacBook Pro [整備済製品] 15コアCPUと16コアGPUを搭載したApple M5 Proチップ - シルバー",
+  "title": "14インチMacBook Pro [整備済製品] 15コアCPUと16コアGPUを搭載したApple M5 Proチップ - スペースブラック",
   "category": "mac",
   "price": 363800,
   "price_history": [
@@ -1008,6 +2116,24 @@
   "sold_out_at": null,
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
+ },
+ "G1ML4J/A": {
+  "first_seen": "2026-08-02",
+  "first_seen_at": "2026-08-02T04:31:44+09:00",
+  "last_seen": "2026-12-27",
+  "title": "14インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ - スペースブラック",
+  "category": "mac",
+  "price": 393800,
+  "price_history": [
+   [
+    "2026-08-02",
+    393800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
  },
  "G1K21J/A": {
   "first_seen": "2026-12-11",
@@ -1247,6 +2373,42 @@
   "sold_out_at": null,
   "baseline": null
  },
+ "G1MHEJ/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-27",
+  "title": "14インチMacBook Pro [整備済製品] 15コアCPUと16コアGPUを搭載したApple M5 Proチップ - シルバー",
+  "category": "mac",
+  "price": 455800,
+  "price_history": [
+   [
+    "2026-07-30",
+    455800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
+ "G1MLEJ/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-27",
+  "title": "14インチMacBook Pro [整備済製品] 15コアCPUと16コアGPUを搭載したApple M5 Proチップ - スペースブラック",
+  "category": "mac",
+  "price": 455800,
+  "price_history": [
+   [
+    "2026-07-30",
+    455800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
  "G1MZ0J/A": {
   "first_seen": "2026-07-30",
   "last_seen": "2026-12-27",
@@ -1404,6 +2566,78 @@
   ],
   "sold_out_at": null,
   "baseline": null
+ },
+ "G1MH6J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-27",
+  "title": "14インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ - シルバー",
+  "category": "mac",
+  "price": 485800,
+  "price_history": [
+   [
+    "2026-07-30",
+    485800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
+ "G1ML6J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-27",
+  "title": "14インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ - スペースブラック",
+  "category": "mac",
+  "price": 485800,
+  "price_history": [
+   [
+    "2026-07-30",
+    485800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
+ "G1MH7J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-27",
+  "title": "14インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ、Nano-textureディスプレイ - シルバー",
+  "category": "mac",
+  "price": 508800,
+  "price_history": [
+   [
+    "2026-07-30",
+    508800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
+ },
+ "G1ML7J/A": {
+  "first_seen": "2026-08-19",
+  "first_seen_at": "2026-08-19T12:58:37+09:00",
+  "last_seen": "2026-12-27",
+  "title": "14インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ、Nano-textureディスプレイ - スペースブラック",
+  "category": "mac",
+  "price": 508800,
+  "price_history": [
+   [
+    "2026-08-19",
+    508800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
  },
  "FFEP4J/A": {
   "first_seen": "2026-07-30",
@@ -1637,6 +2871,22 @@
   "restocked_at": "2026-12-01",
   "restocked_at_at": "2026-12-01T12:12:26+09:00"
  },
+ "G1MK0J/A": {
+  "first_seen": "2026-12-27",
+  "first_seen_at": "2026-12-27T15:12:20+09:00",
+  "last_seen": "2026-12-27",
+  "title": "14インチMacBook Pro [整備済製品] 18コアCPUと32コアGPUを搭載したApple M5 Maxチップ、Nano-textureディスプレイ - シルバー",
+  "category": "mac",
+  "price": 616800,
+  "price_history": [
+   [
+    "2026-12-27",
+    616800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null
+ },
  "FX2W3J/A": {
   "first_seen": "2026-07-30",
   "last_seen": "2026-12-27",
@@ -1826,6 +3076,24 @@
   "baseline": null,
   "restocked_at": "2026-12-22",
   "restocked_at_at": "2026-12-22T17:12:25+09:00"
+ },
+ "G1MK1J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-27",
+  "title": "14インチMacBook Pro [整備済製品] 18コアCPUと40コアGPUを搭載したApple M5 Maxチップ - シルバー",
+  "category": "mac",
+  "price": 746800,
+  "price_history": [
+   [
+    "2026-07-30",
+    746800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T15:12:20+09:00"
  },
  "G1FU5J/A": {
   "first_seen": "2026-12-01",
@@ -3523,72 +4791,6 @@
   "first_seen_at": "2026-07-31T12:00:00+09:00",
   "restocked_at_at": "2026-12-27T12:12:23+09:00"
  },
- "FU0A3J/A": {
-  "first_seen": "2026-07-31",
-  "last_seen": "2026-12-27",
-  "title": "iPhone 15 Plus 128GB - イエロー（SIMフリー）[整備済製品]",
-  "category": "iphone",
-  "price": 114800,
-  "price_history": [
-   [
-    "2026-07-31",
-    105800
-   ],
-   [
-    "2026-11-16",
-    114800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null,
-  "first_seen_at": "2026-07-31T12:00:00+09:00",
-  "restocked_at": "2026-12-27",
-  "restocked_at_at": "2026-12-27T12:12:23+09:00"
- },
- "FYDQ3J/A": {
-  "first_seen": "2026-08-06",
-  "first_seen_at": "2026-08-06T13:48:17+09:00",
-  "last_seen": "2026-12-27",
-  "title": "iPhone 16 128GB - ブラック（SIMフリー）[整備済製品]",
-  "category": "iphone",
-  "price": 114800,
-  "price_history": [
-   [
-    "2026-08-06",
-    105800
-   ],
-   [
-    "2026-09-11",
-    114800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null,
-  "restocked_at": "2026-12-27",
-  "restocked_at_at": "2026-12-27T12:12:23+09:00"
- },
- "FYDR3J/A": {
-  "first_seen": "2026-08-15",
-  "first_seen_at": "2026-08-15T12:20:42+09:00",
-  "last_seen": "2026-12-27",
-  "title": "iPhone 16 128GB - ホワイト（SIMフリー）[整備済製品]",
-  "category": "iphone",
-  "price": 114800,
-  "price_history": [
-   [
-    "2026-08-15",
-    105800
-   ],
-   [
-    "2026-09-17",
-    114800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null,
-  "restocked_at": "2026-12-27",
-  "restocked_at_at": "2026-12-27T12:12:23+09:00"
- },
  "FXVC3J/A": {
   "first_seen": "2026-08-25",
   "first_seen_at": "2026-08-25T16:06:52+09:00",
@@ -3640,24 +4842,6 @@
    [
     "2026-09-25",
     128800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null,
-  "restocked_at": "2026-12-27",
-  "restocked_at_at": "2026-12-27T12:12:23+09:00"
- },
- "FXVJ3J/A": {
-  "first_seen": "2026-09-25",
-  "first_seen_at": "2026-09-25T12:42:56+09:00",
-  "last_seen": "2026-12-27",
-  "title": "iPhone 16 Plus 256GB - ピンク（SIMフリー）[整備済製品]",
-  "category": "iphone",
-  "price": 140800,
-  "price_history": [
-   [
-    "2026-09-25",
-    140800
    ]
   ],
   "sold_out_at": null,
@@ -4419,6 +5603,90 @@
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
  },
+ "FU0A3J/A": {
+  "first_seen": "2026-07-31",
+  "last_seen": "2026-12-27",
+  "title": "iPhone 15 Plus 128GB - イエロー（SIMフリー）[整備済製品]",
+  "category": "iphone",
+  "price": 114800,
+  "price_history": [
+   [
+    "2026-07-31",
+    105800
+   ],
+   [
+    "2026-11-16",
+    114800
+   ]
+  ],
+  "sold_out_at": "2026-12-27",
+  "baseline": null,
+  "first_seen_at": "2026-07-31T12:00:00+09:00",
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T12:12:23+09:00"
+ },
+ "FYDQ3J/A": {
+  "first_seen": "2026-08-06",
+  "first_seen_at": "2026-08-06T13:48:17+09:00",
+  "last_seen": "2026-12-27",
+  "title": "iPhone 16 128GB - ブラック（SIMフリー）[整備済製品]",
+  "category": "iphone",
+  "price": 114800,
+  "price_history": [
+   [
+    "2026-08-06",
+    105800
+   ],
+   [
+    "2026-09-11",
+    114800
+   ]
+  ],
+  "sold_out_at": "2026-12-27",
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T12:12:23+09:00"
+ },
+ "FYDR3J/A": {
+  "first_seen": "2026-08-15",
+  "first_seen_at": "2026-08-15T12:20:42+09:00",
+  "last_seen": "2026-12-27",
+  "title": "iPhone 16 128GB - ホワイト（SIMフリー）[整備済製品]",
+  "category": "iphone",
+  "price": 114800,
+  "price_history": [
+   [
+    "2026-08-15",
+    105800
+   ],
+   [
+    "2026-09-17",
+    114800
+   ]
+  ],
+  "sold_out_at": "2026-12-27",
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T12:12:23+09:00"
+ },
+ "FXVJ3J/A": {
+  "first_seen": "2026-09-25",
+  "first_seen_at": "2026-09-25T12:42:56+09:00",
+  "last_seen": "2026-12-27",
+  "title": "iPhone 16 Plus 256GB - ピンク（SIMフリー）[整備済製品]",
+  "category": "iphone",
+  "price": 140800,
+  "price_history": [
+   [
+    "2026-09-25",
+    140800
+   ]
+  ],
+  "sold_out_at": "2026-12-27",
+  "baseline": null,
+  "restocked_at": "2026-12-27",
+  "restocked_at_at": "2026-12-27T12:12:23+09:00"
+ },
  "FTMM3J/A": {
   "first_seen": "2026-07-31",
   "last_seen": "2026-12-27",
@@ -5123,42 +6391,6 @@
   "restocked_at": "2026-12-11",
   "restocked_at_at": "2026-12-11T12:12:22+09:00"
  },
- "G1ML7J/A": {
-  "first_seen": "2026-08-19",
-  "first_seen_at": "2026-08-19T12:58:37+09:00",
-  "last_seen": "2026-12-24",
-  "title": "14インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ、Nano-textureディスプレイ - スペースブラック",
-  "category": "mac",
-  "price": 508800,
-  "price_history": [
-   [
-    "2026-08-19",
-    508800
-   ]
-  ],
-  "sold_out_at": "2026-12-24",
-  "baseline": null,
-  "restocked_at": "2026-12-24",
-  "restocked_at_at": "2026-12-24T13:12:27+09:00"
- },
- "FDHE4J/A": {
-  "first_seen": "2026-08-04",
-  "first_seen_at": "2026-08-04T15:39:19+09:00",
-  "last_seen": "2026-12-24",
-  "title": "13インチMacBook Air [整備済製品] 10コアCPUと8コアGPUを搭載したApple M5チップ - ミッドナイト",
-  "category": "mac",
-  "price": 189800,
-  "price_history": [
-   [
-    "2026-08-04",
-    189800
-   ]
-  ],
-  "sold_out_at": "2026-12-24",
-  "baseline": null,
-  "restocked_at": "2026-12-24",
-  "restocked_at_at": "2026-12-24T15:12:21+09:00"
- },
  "G1MH9J/A": {
   "first_seen": "2026-07-30",
   "last_seen": "2026-12-24",
@@ -5187,24 +6419,6 @@
    [
     "2026-07-30",
     116800
-   ]
-  ],
-  "sold_out_at": "2026-12-24",
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-12-24",
-  "restocked_at_at": "2026-12-24T13:12:27+09:00"
- },
- "G1MHEJ/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-24",
-  "title": "14インチMacBook Pro [整備済製品] 15コアCPUと16コアGPUを搭載したApple M5 Proチップ - シルバー",
-  "category": "mac",
-  "price": 455800,
-  "price_history": [
-   [
-    "2026-07-30",
-    455800
    ]
   ],
   "sold_out_at": "2026-12-24",
@@ -5252,42 +6466,6 @@
   "baseline": null,
   "restocked_at": "2026-12-22",
   "restocked_at_at": "2026-12-22T17:12:25+09:00"
- },
- "G1MLEJ/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-24",
-  "title": "14インチMacBook Pro [整備済製品] 15コアCPUと16コアGPUを搭載したApple M5 Proチップ - スペースブラック",
-  "category": "mac",
-  "price": 455800,
-  "price_history": [
-   [
-    "2026-07-30",
-    455800
-   ]
-  ],
-  "sold_out_at": "2026-12-24",
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-12-24",
-  "restocked_at_at": "2026-12-24T13:12:27+09:00"
- },
- "G1ML6J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-24",
-  "title": "14インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ - スペースブラック",
-  "category": "mac",
-  "price": 485800,
-  "price_history": [
-   [
-    "2026-07-30",
-    485800
-   ]
-  ],
-  "sold_out_at": "2026-12-24",
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-12-24",
-  "restocked_at_at": "2026-12-24T13:12:27+09:00"
  },
  "G1MM3J/A": {
   "first_seen": "2026-07-30",
@@ -5346,24 +6524,6 @@
   "baseline": null,
   "restocked_at": "2026-12-24",
   "restocked_at_at": "2026-12-24T05:12:23+09:00"
- },
- "FDV94J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-24",
-  "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
-  "category": "mac",
-  "price": 223800,
-  "price_history": [
-   [
-    "2026-07-30",
-    223800
-   ]
-  ],
-  "sold_out_at": "2026-12-24",
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-12-22",
-  "restocked_at_at": "2026-12-22T17:12:25+09:00"
  },
  "FNXE3J/A": {
   "first_seen": "2026-10-26",
@@ -5517,42 +6677,6 @@
   "restocked_at": "2026-12-22",
   "restocked_at_at": "2026-12-22T17:12:25+09:00"
  },
- "FDVC4J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-23",
-  "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
-  "category": "mac",
-  "price": 301800,
-  "price_history": [
-   [
-    "2026-07-30",
-    301800
-   ]
-  ],
-  "sold_out_at": "2026-12-23",
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-12-22",
-  "restocked_at_at": "2026-12-22T17:12:25+09:00"
- },
- "FDVU4J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-23",
-  "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スカイブルー",
-  "category": "mac",
-  "price": 301800,
-  "price_history": [
-   [
-    "2026-07-30",
-    301800
-   ]
-  ],
-  "sold_out_at": "2026-12-23",
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-12-22",
-  "restocked_at_at": "2026-12-22T17:12:25+09:00"
- },
  "FFF04J/A": {
   "first_seen": "2026-08-13",
   "first_seen_at": "2026-08-13T11:44:53+09:00",
@@ -5599,24 +6723,6 @@
    [
     "2026-07-30",
     693800
-   ]
-  ],
-  "sold_out_at": "2026-12-23",
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-12-22",
-  "restocked_at_at": "2026-12-22T17:12:25+09:00"
- },
- "FDVQ4J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-23",
-  "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スカイブルー",
-  "category": "mac",
-  "price": 223800,
-  "price_history": [
-   [
-    "2026-07-30",
-    223800
    ]
   ],
   "sold_out_at": "2026-12-23",
@@ -5697,42 +6803,6 @@
   "restocked_at": "2026-12-22",
   "restocked_at_at": "2026-12-22T10:12:21+09:00"
  },
- "FDVK4J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-22",
-  "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト",
-  "category": "mac",
-  "price": 270800,
-  "price_history": [
-   [
-    "2026-07-30",
-    270800
-   ]
-  ],
-  "sold_out_at": "2026-12-23",
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-12-22",
-  "restocked_at_at": "2026-12-22T17:12:25+09:00"
- },
- "FDVH4J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-22",
-  "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト",
-  "category": "mac",
-  "price": 223800,
-  "price_history": [
-   [
-    "2026-07-30",
-    223800
-   ]
-  ],
-  "sold_out_at": "2026-12-22",
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-12-22",
-  "restocked_at_at": "2026-12-22T17:12:25+09:00"
- },
  "G1LZ0J/A": {
   "first_seen": "2026-07-30",
   "last_seen": "2026-12-22",
@@ -5785,46 +6855,10 @@
   "restocked_at": "2026-12-22",
   "restocked_at_at": "2026-12-22T17:12:25+09:00"
  },
- "FDVD4J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-22",
-  "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト",
-  "category": "mac",
-  "price": 223800,
-  "price_history": [
-   [
-    "2026-07-30",
-    223800
-   ]
-  ],
-  "sold_out_at": "2026-12-22",
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-12-22",
-  "restocked_at_at": "2026-12-22T17:12:25+09:00"
- },
  "G1LW0J/A": {
   "first_seen": "2026-07-30",
   "last_seen": "2026-12-22",
   "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト",
-  "category": "mac",
-  "price": 253800,
-  "price_history": [
-   [
-    "2026-07-30",
-    253800
-   ]
-  ],
-  "sold_out_at": "2026-12-22",
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-12-22",
-  "restocked_at_at": "2026-12-22T17:12:25+09:00"
- },
- "G1LT0J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-22",
-  "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト",
   "category": "mac",
   "price": 253800,
   "price_history": [
@@ -5972,42 +7006,6 @@
   "baseline": null,
   "restocked_at": "2026-12-22",
   "restocked_at_at": "2026-12-22T16:12:25+09:00"
- },
- "G1L01J/A": {
-  "first_seen": "2026-08-04",
-  "first_seen_at": "2026-08-04T15:39:19+09:00",
-  "last_seen": "2026-12-22",
-  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
-  "category": "mac",
-  "price": 236800,
-  "price_history": [
-   [
-    "2026-08-04",
-    236800
-   ]
-  ],
-  "sold_out_at": "2026-12-22",
-  "baseline": null,
-  "restocked_at": "2026-12-22",
-  "restocked_at_at": "2026-12-22T15:12:22+09:00"
- },
- "G1LQ0J/A": {
-  "first_seen": "2026-07-31",
-  "last_seen": "2026-12-22",
-  "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
-  "category": "mac",
-  "price": 253800,
-  "price_history": [
-   [
-    "2026-07-31",
-    253800
-   ]
-  ],
-  "sold_out_at": "2026-12-22",
-  "baseline": null,
-  "first_seen_at": "2026-07-31T12:00:00+09:00",
-  "restocked_at": "2026-12-22",
-  "restocked_at_at": "2026-12-22T15:12:22+09:00"
  },
  "G1LZ1J/A": {
   "first_seen": "2026-09-07",
@@ -6759,24 +7757,6 @@
   "restocked_at": "2026-12-17",
   "restocked_at_at": "2026-12-17T16:12:20+09:00"
  },
- "FDH94J/A": {
-  "first_seen": "2026-08-04",
-  "first_seen_at": "2026-08-04T15:39:19+09:00",
-  "last_seen": "2026-12-18",
-  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
-  "category": "mac",
-  "price": 267800,
-  "price_history": [
-   [
-    "2026-08-04",
-    267800
-   ]
-  ],
-  "sold_out_at": "2026-12-18",
-  "baseline": null,
-  "restocked_at": "2026-12-18",
-  "restocked_at_at": "2026-12-18T05:12:31+09:00"
- },
  "G1JV7J/A": {
   "first_seen": "2026-09-28",
   "first_seen_at": "2026-09-28T14:42:21+09:00",
@@ -7145,24 +8125,6 @@
   "restocked_at": "2026-12-17",
   "restocked_at_at": "2026-12-17T12:12:21+09:00"
  },
- "FDH84J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-17",
-  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
-  "category": "mac",
-  "price": 236800,
-  "price_history": [
-   [
-    "2026-07-30",
-    236800
-   ]
-  ],
-  "sold_out_at": "2026-12-17",
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-12-16",
-  "restocked_at_at": "2026-12-16T15:12:30+09:00"
- },
  "FCNR4J/A": {
   "first_seen": "2026-10-28",
   "first_seen_at": "2026-10-28T14:12:21+09:00",
@@ -7217,24 +8179,6 @@
   "restocked_at": "2026-12-16",
   "restocked_at_at": "2026-12-16T15:12:30+09:00"
  },
- "FDHD4J/A": {
-  "first_seen": "2026-08-04",
-  "first_seen_at": "2026-08-04T15:39:19+09:00",
-  "last_seen": "2026-12-17",
-  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト",
-  "category": "mac",
-  "price": 267800,
-  "price_history": [
-   [
-    "2026-08-04",
-    267800
-   ]
-  ],
-  "sold_out_at": "2026-12-17",
-  "baseline": null,
-  "restocked_at": "2026-12-16",
-  "restocked_at_at": "2026-12-16T15:12:30+09:00"
- },
  "G1L31J/A": {
   "first_seen": "2026-08-04",
   "first_seen_at": "2026-08-04T15:39:19+09:00",
@@ -7250,78 +8194,6 @@
   ],
   "sold_out_at": "2026-12-17",
   "baseline": null,
-  "restocked_at": "2026-12-16",
-  "restocked_at_at": "2026-12-16T15:12:30+09:00"
- },
- "FDH74J/A": {
-  "first_seen": "2026-08-04",
-  "first_seen_at": "2026-08-04T15:39:19+09:00",
-  "last_seen": "2026-12-16",
-  "title": "13インチMacBook Air [整備済製品] 10コアCPUと8コアGPUを搭載したApple M5チップ - シルバー",
-  "category": "mac",
-  "price": 189800,
-  "price_history": [
-   [
-    "2026-08-04",
-    189800
-   ]
-  ],
-  "sold_out_at": "2026-12-16",
-  "baseline": null,
-  "restocked_at": "2026-12-16",
-  "restocked_at_at": "2026-12-16T15:12:30+09:00"
- },
- "FDHA4J/A": {
-  "first_seen": "2026-08-04",
-  "first_seen_at": "2026-08-04T15:39:19+09:00",
-  "last_seen": "2026-12-16",
-  "title": "13インチMacBook Air [整備済製品] 10コアCPUと8コアGPUを搭載したApple M5チップ - スターライト",
-  "category": "mac",
-  "price": 189800,
-  "price_history": [
-   [
-    "2026-08-04",
-    189800
-   ]
-  ],
-  "sold_out_at": "2026-12-16",
-  "baseline": null,
-  "restocked_at": "2026-12-16",
-  "restocked_at_at": "2026-12-16T15:12:30+09:00"
- },
- "FDHH4J/A": {
-  "first_seen": "2026-08-04",
-  "first_seen_at": "2026-08-04T15:39:19+09:00",
-  "last_seen": "2026-12-16",
-  "title": "13インチMacBook Air [整備済製品] 10コアCPUと8コアGPUを搭載したApple M5チップ - スカイブルー",
-  "category": "mac",
-  "price": 189800,
-  "price_history": [
-   [
-    "2026-08-04",
-    189800
-   ]
-  ],
-  "sold_out_at": "2026-12-16",
-  "baseline": null,
-  "restocked_at": "2026-12-16",
-  "restocked_at_at": "2026-12-16T15:12:30+09:00"
- },
- "FDHF4J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-16",
-  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト",
-  "category": "mac",
-  "price": 236800,
-  "price_history": [
-   [
-    "2026-07-30",
-    236800
-   ]
-  ],
-  "sold_out_at": "2026-12-16",
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
   "restocked_at": "2026-12-16",
   "restocked_at_at": "2026-12-16T15:12:30+09:00"
  },
@@ -7363,42 +8235,6 @@
   "restocked_at": "2026-12-01",
   "restocked_at_at": "2026-12-01T15:12:22+09:00"
  },
- "FDHJ4J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-16",
-  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スカイブルー",
-  "category": "mac",
-  "price": 236800,
-  "price_history": [
-   [
-    "2026-07-30",
-    236800
-   ]
-  ],
-  "sold_out_at": "2026-12-16",
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-12-16",
-  "restocked_at_at": "2026-12-16T15:12:30+09:00"
- },
- "FDHG4J/A": {
-  "first_seen": "2026-08-04",
-  "first_seen_at": "2026-08-04T15:39:19+09:00",
-  "last_seen": "2026-12-16",
-  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト",
-  "category": "mac",
-  "price": 267800,
-  "price_history": [
-   [
-    "2026-08-04",
-    267800
-   ]
-  ],
-  "sold_out_at": "2026-12-16",
-  "baseline": null,
-  "restocked_at": "2026-12-16",
-  "restocked_at_at": "2026-12-16T15:12:30+09:00"
- },
  "G1LQ1J/A": {
   "first_seen": "2026-08-16",
   "first_seen_at": "2026-08-16T10:56:23+09:00",
@@ -7414,24 +8250,6 @@
   ],
   "sold_out_at": "2026-12-16",
   "baseline": null,
-  "restocked_at": "2026-12-16",
-  "restocked_at_at": "2026-12-16T15:12:30+09:00"
- },
- "FDVN4J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-16",
-  "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト",
-  "category": "mac",
-  "price": 301800,
-  "price_history": [
-   [
-    "2026-07-30",
-    301800
-   ]
-  ],
-  "sold_out_at": "2026-12-16",
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
   "restocked_at": "2026-12-16",
   "restocked_at_at": "2026-12-16T15:12:30+09:00"
  },
@@ -7493,24 +8311,6 @@
   "restocked_at": "2026-12-16",
   "restocked_at_at": "2026-12-16T15:12:30+09:00"
  },
- "G1L02J/A": {
-  "first_seen": "2026-08-04",
-  "first_seen_at": "2026-08-04T15:39:19+09:00",
-  "last_seen": "2026-12-16",
-  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
-  "category": "mac",
-  "price": 267800,
-  "price_history": [
-   [
-    "2026-08-04",
-    267800
-   ]
-  ],
-  "sold_out_at": "2026-12-16",
-  "baseline": null,
-  "restocked_at": "2026-12-16",
-  "restocked_at_at": "2026-12-16T15:12:30+09:00"
- },
  "G1L82J/A": {
   "first_seen": "2026-08-04",
   "first_seen_at": "2026-08-04T15:39:19+09:00",
@@ -7562,24 +8362,6 @@
   ],
   "sold_out_at": "2026-12-16",
   "baseline": null,
-  "restocked_at": "2026-12-16",
-  "restocked_at_at": "2026-12-16T03:12:29+09:00"
- },
- "FDVF4J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-16",
-  "title": "15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト",
-  "category": "mac",
-  "price": 301800,
-  "price_history": [
-   [
-    "2026-07-30",
-    301800
-   ]
-  ],
-  "sold_out_at": "2026-12-16",
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
   "restocked_at": "2026-12-16",
   "restocked_at_at": "2026-12-16T03:12:29+09:00"
  },
@@ -7650,24 +8432,6 @@
   ],
   "sold_out_at": "2026-12-15",
   "baseline": null
- },
- "FDHK4J/A": {
-  "first_seen": "2026-08-04",
-  "first_seen_at": "2026-08-04T15:39:19+09:00",
-  "last_seen": "2026-12-15",
-  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スカイブルー",
-  "category": "mac",
-  "price": 267800,
-  "price_history": [
-   [
-    "2026-08-04",
-    267800
-   ]
-  ],
-  "sold_out_at": "2026-12-15",
-  "baseline": null,
-  "restocked_at": "2026-12-15",
-  "restocked_at_at": "2026-12-15T13:12:28+09:00"
  },
  "FD1X4J/A": {
   "first_seen": "2026-08-21",
@@ -7819,42 +8583,6 @@
   "restocked_at": "2026-12-08",
   "restocked_at_at": "2026-12-08T13:12:22+09:00"
  },
- "G1CW0J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-13",
-  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - スターライト",
-  "category": "mac",
-  "price": 222800,
-  "price_history": [
-   [
-    "2026-07-30",
-    222800
-   ]
-  ],
-  "sold_out_at": "2026-12-13",
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-12-12",
-  "restocked_at_at": "2026-12-12T15:12:21+09:00"
- },
- "G1CY0J/A": {
-  "first_seen": "2026-09-22",
-  "first_seen_at": "2026-09-22T15:12:20+09:00",
-  "last_seen": "2026-12-13",
-  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - ミッドナイト",
-  "category": "mac",
-  "price": 222800,
-  "price_history": [
-   [
-    "2026-09-22",
-    222800
-   ]
-  ],
-  "sold_out_at": "2026-12-13",
-  "baseline": null,
-  "restocked_at": "2026-12-12",
-  "restocked_at_at": "2026-12-12T15:12:21+09:00"
- },
  "G15T2J/A": {
   "first_seen": "2026-12-08",
   "first_seen_at": "2026-12-08T13:12:22+09:00",
@@ -7918,24 +8646,6 @@
   ],
   "sold_out_at": "2026-12-12",
   "baseline": null
- },
- "FW0X3J/A": {
-  "first_seen": "2026-08-04",
-  "first_seen_at": "2026-08-04T15:39:19+09:00",
-  "last_seen": "2026-12-12",
-  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - シルバー",
-  "category": "mac",
-  "price": 177800,
-  "price_history": [
-   [
-    "2026-08-04",
-    177800
-   ]
-  ],
-  "sold_out_at": "2026-12-12",
-  "baseline": null,
-  "restocked_at": "2026-12-12",
-  "restocked_at_at": "2026-12-12T15:12:21+09:00"
  },
  "FNXF3J/A": {
   "first_seen": "2026-07-30",
@@ -8027,24 +8737,6 @@
   "restocked_at": "2026-12-08",
   "restocked_at_at": "2026-12-08T13:12:22+09:00"
  },
- "FDHC4J/A": {
-  "first_seen": "2026-08-04",
-  "first_seen_at": "2026-08-04T15:39:19+09:00",
-  "last_seen": "2026-12-11",
-  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト",
-  "category": "mac",
-  "price": 236800,
-  "price_history": [
-   [
-    "2026-08-04",
-    236800
-   ]
-  ],
-  "sold_out_at": "2026-12-11",
-  "baseline": null,
-  "restocked_at": "2026-12-10",
-  "restocked_at_at": "2026-12-10T19:12:21+09:00"
- },
  "FFC44J/A": {
   "first_seen": "2026-10-16",
   "first_seen_at": "2026-10-16T12:12:20+09:00",
@@ -8125,24 +8817,6 @@
    [
     "2026-07-30",
     386800
-   ]
-  ],
-  "sold_out_at": "2026-12-10",
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-12-10",
-  "restocked_at_at": "2026-12-10T19:12:21+09:00"
- },
- "G1MH7J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-10",
-  "title": "14インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ、Nano-textureディスプレイ - シルバー",
-  "category": "mac",
-  "price": 508800,
-  "price_history": [
-   [
-    "2026-07-30",
-    508800
    ]
   ],
   "sold_out_at": "2026-12-10",
@@ -8969,24 +9643,6 @@
   "restocked_at": "2026-12-01",
   "restocked_at_at": "2026-12-01T11:12:20+09:00"
  },
- "G1ML4J/A": {
-  "first_seen": "2026-08-02",
-  "first_seen_at": "2026-08-02T04:31:44+09:00",
-  "last_seen": "2026-12-01",
-  "title": "14インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ - スペースブラック",
-  "category": "mac",
-  "price": 393800,
-  "price_history": [
-   [
-    "2026-08-02",
-    393800
-   ]
-  ],
-  "sold_out_at": "2026-12-01",
-  "baseline": null,
-  "restocked_at": "2026-12-01",
-  "restocked_at_at": "2026-12-01T11:12:20+09:00"
- },
  "G1MJ6J/A": {
   "first_seen": "2026-07-30",
   "last_seen": "2026-12-01",
@@ -9022,24 +9678,6 @@
   "baseline": null,
   "restocked_at": "2026-12-01",
   "restocked_at_at": "2026-12-01T11:12:20+09:00"
- },
- "G1MH6J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-01",
-  "title": "14インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ - シルバー",
-  "category": "mac",
-  "price": 485800,
-  "price_history": [
-   [
-    "2026-07-30",
-    485800
-   ]
-  ],
-  "sold_out_at": "2026-12-01",
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-12-01",
-  "restocked_at_at": "2026-12-01T12:12:26+09:00"
  },
  "G1MLGJ/A": {
   "first_seen": "2026-07-30",
@@ -9575,24 +10213,6 @@
   "restocked_at": "2026-11-20",
   "restocked_at_at": "2026-11-20T13:12:19+09:00"
  },
- "G1H80J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-11-26",
-  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - スカイブルー",
-  "category": "mac",
-  "price": 222800,
-  "price_history": [
-   [
-    "2026-07-30",
-    222800
-   ]
-  ],
-  "sold_out_at": "2026-11-26",
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-11-25",
-  "restocked_at_at": "2026-11-25T15:12:20+09:00"
- },
  "G1MH5J/A": {
   "first_seen": "2026-08-22",
   "first_seen_at": "2026-08-22T12:06:07+09:00",
@@ -9687,24 +10307,6 @@
   "restocked_at": "2026-11-24",
   "restocked_at_at": "2026-11-24T17:12:27+09:00"
  },
- "FC6U4J/A": {
-  "first_seen": "2026-08-04",
-  "first_seen_at": "2026-08-04T15:39:19+09:00",
-  "last_seen": "2026-11-25",
-  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - スカイブルー",
-  "category": "mac",
-  "price": 177800,
-  "price_history": [
-   [
-    "2026-08-04",
-    177800
-   ]
-  ],
-  "sold_out_at": "2026-11-25",
-  "baseline": null,
-  "restocked_at": "2026-11-25",
-  "restocked_at_at": "2026-11-25T15:12:20+09:00"
- },
  "G1KN2J/A": {
   "first_seen": "2026-08-04",
   "first_seen_at": "2026-08-04T15:39:19+09:00",
@@ -9738,24 +10340,6 @@
    [
     "2026-08-27",
     558800
-   ]
-  ],
-  "sold_out_at": "2026-11-25",
-  "baseline": null,
-  "restocked_at": "2026-11-25",
-  "restocked_at_at": "2026-11-25T15:12:20+09:00"
- },
- "FW133J/A": {
-  "first_seen": "2026-09-14",
-  "first_seen_at": "2026-09-14T13:12:20+09:00",
-  "last_seen": "2026-11-25",
-  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - ミッドナイト",
-  "category": "mac",
-  "price": 177800,
-  "price_history": [
-   [
-    "2026-09-14",
-    177800
    ]
   ],
   "sold_out_at": "2026-11-25",
@@ -11045,24 +11629,6 @@
   "restocked_at": "2026-11-07",
   "restocked_at_at": "2026-11-07T19:12:21+09:00"
  },
- "FC6C4J/A": {
-  "first_seen": "2026-09-19",
-  "first_seen_at": "2026-09-19T14:12:20+09:00",
-  "last_seen": "2026-11-07",
-  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - ミッドナイト",
-  "category": "mac",
-  "price": 207800,
-  "price_history": [
-   [
-    "2026-09-19",
-    207800
-   ]
-  ],
-  "sold_out_at": "2026-11-07",
-  "baseline": null,
-  "restocked_at": "2026-11-07",
-  "restocked_at_at": "2026-11-07T19:12:21+09:00"
- },
  "FV703J/A": {
   "first_seen": "2026-10-28",
   "first_seen_at": "2026-10-28T14:12:21+09:00",
@@ -11078,114 +11644,6 @@
   ],
   "sold_out_at": "2026-11-07",
   "baseline": null
- },
- "FW103J/A": {
-  "first_seen": "2026-08-04",
-  "first_seen_at": "2026-08-04T15:39:19+09:00",
-  "last_seen": "2026-11-07",
-  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - スターライト",
-  "category": "mac",
-  "price": 177800,
-  "price_history": [
-   [
-    "2026-08-04",
-    177800
-   ]
-  ],
-  "sold_out_at": "2026-11-07",
-  "baseline": null,
-  "restocked_at": "2026-11-07",
-  "restocked_at_at": "2026-11-07T19:12:21+09:00"
- },
- "G1H93J/A": {
-  "first_seen": "2026-09-14",
-  "first_seen_at": "2026-09-14T15:42:21+09:00",
-  "last_seen": "2026-11-07",
-  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - スカイブルー",
-  "category": "mac",
-  "price": 283800,
-  "price_history": [
-   [
-    "2026-09-14",
-    283800
-   ]
-  ],
-  "sold_out_at": "2026-11-07",
-  "baseline": null,
-  "restocked_at": "2026-11-07",
-  "restocked_at_at": "2026-11-07T20:12:20+09:00"
- },
- "FC6T4J/A": {
-  "first_seen": "2026-08-04",
-  "first_seen_at": "2026-08-04T15:39:19+09:00",
-  "last_seen": "2026-11-07",
-  "title": "13インチMacBook Air [整備済製品] 10コアCPUと8コアGPUを搭載したApple M4チップ - スカイブルー",
-  "category": "mac",
-  "price": 146800,
-  "price_history": [
-   [
-    "2026-08-04",
-    146800
-   ]
-  ],
-  "sold_out_at": "2026-11-07",
-  "baseline": null,
-  "restocked_at": "2026-11-07",
-  "restocked_at_at": "2026-11-07T19:12:21+09:00"
- },
- "FW0W3J/A": {
-  "first_seen": "2026-08-04",
-  "first_seen_at": "2026-08-04T15:39:19+09:00",
-  "last_seen": "2026-11-07",
-  "title": "13インチMacBook Air [整備済製品] 10コアCPUと8コアGPUを搭載したApple M4チップ - シルバー",
-  "category": "mac",
-  "price": 146800,
-  "price_history": [
-   [
-    "2026-08-04",
-    146800
-   ]
-  ],
-  "sold_out_at": "2026-11-07",
-  "baseline": null,
-  "restocked_at": "2026-11-07",
-  "restocked_at_at": "2026-11-07T19:12:21+09:00"
- },
- "FW0Y3J/A": {
-  "first_seen": "2026-08-04",
-  "first_seen_at": "2026-08-04T15:39:19+09:00",
-  "last_seen": "2026-11-07",
-  "title": "13インチMacBook Air [整備済製品] 10コアCPUと8コアGPUを搭載したApple M4チップ - スターライト",
-  "category": "mac",
-  "price": 146800,
-  "price_history": [
-   [
-    "2026-08-04",
-    146800
-   ]
-  ],
-  "sold_out_at": "2026-11-07",
-  "baseline": null,
-  "restocked_at": "2026-11-07",
-  "restocked_at_at": "2026-11-07T19:12:21+09:00"
- },
- "FW123J/A": {
-  "first_seen": "2026-08-04",
-  "first_seen_at": "2026-08-04T15:39:19+09:00",
-  "last_seen": "2026-11-07",
-  "title": "13インチMacBook Air [整備済製品] 10コアCPUと8コアGPUを搭載したApple M4チップ - ミッドナイト",
-  "category": "mac",
-  "price": 146800,
-  "price_history": [
-   [
-    "2026-08-04",
-    146800
-   ]
-  ],
-  "sold_out_at": "2026-11-07",
-  "baseline": null,
-  "restocked_at": "2026-11-07",
-  "restocked_at_at": "2026-11-07T19:12:21+09:00"
  },
  "G1KZMJ/A": {
   "first_seen": "2026-10-12",
@@ -14163,58 +14621,6 @@
   "sold_out_at": "2026-09-23",
   "baseline": null
  },
- "G1H71J/A": {
-  "first_seen": "2026-09-22",
-  "first_seen_at": "2026-09-22T15:12:20+09:00",
-  "last_seen": "2026-09-22",
-  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - スカイブルー",
-  "category": "mac",
-  "price": 192800,
-  "price_history": [
-   [
-    "2026-09-22",
-    192800
-   ]
-  ],
-  "sold_out_at": "2026-09-22",
-  "baseline": null
- },
- "G1GS3J/A": {
-  "first_seen": "2026-08-04",
-  "first_seen_at": "2026-08-04T15:39:19+09:00",
-  "last_seen": "2026-09-22",
-  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - シルバー",
-  "category": "mac",
-  "price": 283800,
-  "price_history": [
-   [
-    "2026-08-04",
-    283800
-   ]
-  ],
-  "sold_out_at": "2026-09-22",
-  "baseline": null,
-  "restocked_at": "2026-09-22",
-  "restocked_at_at": "2026-09-22T15:12:20+09:00"
- },
- "FC654J/A": {
-  "first_seen": "2026-08-06",
-  "first_seen_at": "2026-08-06T12:34:04+09:00",
-  "last_seen": "2026-09-22",
-  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - シルバー",
-  "category": "mac",
-  "price": 207800,
-  "price_history": [
-   [
-    "2026-08-06",
-    207800
-   ]
-  ],
-  "sold_out_at": "2026-09-22",
-  "baseline": null,
-  "restocked_at": "2026-09-22",
-  "restocked_at_at": "2026-09-22T15:12:20+09:00"
- },
  "FLXY3J/A": {
   "first_seen": "2026-09-22",
   "first_seen_at": "2026-09-22T15:12:20+09:00",
@@ -14335,38 +14741,6 @@
   "sold_out_at": "2026-09-19",
   "baseline": null
  },
- "G1GS2J/A": {
-  "first_seen": "2026-09-19",
-  "first_seen_at": "2026-09-19T14:12:20+09:00",
-  "last_seen": "2026-09-19",
-  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - シルバー",
-  "category": "mac",
-  "price": 237800,
-  "price_history": [
-   [
-    "2026-09-19",
-    237800
-   ]
-  ],
-  "sold_out_at": "2026-09-19",
-  "baseline": null
- },
- "G1H92J/A": {
-  "first_seen": "2026-09-19",
-  "first_seen_at": "2026-09-19T14:12:20+09:00",
-  "last_seen": "2026-09-19",
-  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - スカイブルー",
-  "category": "mac",
-  "price": 237800,
-  "price_history": [
-   [
-    "2026-09-19",
-    237800
-   ]
-  ],
-  "sold_out_at": "2026-09-19",
-  "baseline": null
- },
  "FFEQ4J/A": {
   "first_seen": "2026-07-30",
   "last_seen": "2026-09-19",
@@ -14384,24 +14758,6 @@
   "first_seen_at": "2026-07-30T12:00:00+09:00",
   "restocked_at": "2026-09-15",
   "restocked_at_at": "2026-09-15T10:12:19+09:00"
- },
- "FC6V4J/A": {
-  "first_seen": "2026-08-04",
-  "first_seen_at": "2026-08-04T15:39:19+09:00",
-  "last_seen": "2026-09-19",
-  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - スカイブルー",
-  "category": "mac",
-  "price": 207800,
-  "price_history": [
-   [
-    "2026-08-04",
-    207800
-   ]
-  ],
-  "sold_out_at": "2026-09-19",
-  "baseline": null,
-  "restocked_at": "2026-09-19",
-  "restocked_at_at": "2026-09-19T14:12:20+09:00"
  },
  "FP223J/A": {
   "first_seen": "2026-07-30",
@@ -14435,22 +14791,6 @@
   "sold_out_at": "2026-09-18",
   "baseline": null
  },
- "G1H94J/A": {
-  "first_seen": "2026-09-14",
-  "first_seen_at": "2026-09-14T13:12:20+09:00",
-  "last_seen": "2026-09-17",
-  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - スカイブルー",
-  "category": "mac",
-  "price": 360800,
-  "price_history": [
-   [
-    "2026-09-14",
-    360800
-   ]
-  ],
-  "sold_out_at": "2026-09-17",
-  "baseline": null
- },
  "FX2G3J/A": {
   "first_seen": "2026-08-26",
   "first_seen_at": "2026-08-26T10:56:52+09:00",
@@ -14478,22 +14818,6 @@
    [
     "2026-09-15",
     459800
-   ]
-  ],
-  "sold_out_at": "2026-09-17",
-  "baseline": null
- },
- "G1GT4J/A": {
-  "first_seen": "2026-09-14",
-  "first_seen_at": "2026-09-14T15:42:21+09:00",
-  "last_seen": "2026-09-17",
-  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - スターライト",
-  "category": "mac",
-  "price": 360800,
-  "price_history": [
-   [
-    "2026-09-14",
-    360800
    ]
   ],
   "sold_out_at": "2026-09-17",
@@ -14605,24 +14929,6 @@
   "sold_out_at": "2026-09-15",
   "baseline": null
  },
- "G1MK1J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-09-14",
-  "title": "14インチMacBook Pro [整備済製品] 18コアCPUと40コアGPUを搭載したApple M5 Maxチップ - シルバー",
-  "category": "mac",
-  "price": 746800,
-  "price_history": [
-   [
-    "2026-07-30",
-    746800
-   ]
-  ],
-  "sold_out_at": "2026-09-14",
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-09-14",
-  "restocked_at_at": "2026-09-14T15:42:21+09:00"
- },
  "G1CT1J/A": {
   "first_seen": "2026-09-14",
   "first_seen_at": "2026-09-14T15:42:21+09:00",
@@ -14634,22 +14940,6 @@
    [
     "2026-09-14",
     192800
-   ]
-  ],
-  "sold_out_at": "2026-09-14",
-  "baseline": null
- },
- "G1GU0J/A": {
-  "first_seen": "2026-09-14",
-  "first_seen_at": "2026-09-14T15:42:21+09:00",
-  "last_seen": "2026-09-14",
-  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - ミッドナイト",
-  "category": "mac",
-  "price": 253800,
-  "price_history": [
-   [
-    "2026-09-14",
-    253800
    ]
   ],
   "sold_out_at": "2026-09-14",
@@ -16417,22 +16707,6 @@
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
  },
- "G1L70J/A": {
-  "first_seen": "2026-08-06",
-  "first_seen_at": "2026-08-06T21:16:57+09:00",
-  "last_seen": "2026-08-08",
-  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト",
-  "category": "mac",
-  "price": 312800,
-  "price_history": [
-   [
-    "2026-08-06",
-    312800
-   ]
-  ],
-  "sold_out_at": "2026-08-08",
-  "baseline": null
- },
  "FXEJ3J/A": {
   "first_seen": "2026-08-07",
   "first_seen_at": "2026-08-07T14:20:27+09:00",
@@ -16545,22 +16819,6 @@
   "sold_out_at": "2026-08-07",
   "baseline": null
  },
- "G1CU0J/A": {
-  "first_seen": "2026-08-06",
-  "first_seen_at": "2026-08-06T12:34:04+09:00",
-  "last_seen": "2026-08-06",
-  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - シルバー",
-  "category": "mac",
-  "price": 222800,
-  "price_history": [
-   [
-    "2026-08-06",
-    222800
-   ]
-  ],
-  "sold_out_at": "2026-08-06",
-  "baseline": null
- },
  "G1KH2J/A": {
   "first_seen": "2026-08-04",
   "first_seen_at": "2026-08-04T15:39:19+09:00",
@@ -16624,22 +16882,6 @@
   "sold_out_at": "2026-08-05",
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
- },
- "G1H90J/A": {
-  "first_seen": "2026-08-04",
-  "first_seen_at": "2026-08-04T15:39:19+09:00",
-  "last_seen": "2026-08-04",
-  "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - スカイブルー",
-  "category": "mac",
-  "price": 253800,
-  "price_history": [
-   [
-    "2026-08-04",
-    253800
-   ]
-  ],
-  "sold_out_at": "2026-08-04",
-  "baseline": null
  },
  "G1JVLJ/A": {
   "first_seen": "2026-08-04",
