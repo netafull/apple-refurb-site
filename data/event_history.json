@@ -28969,12 +28969,44 @@
    "price": 301800
   },
   {
+   "part_number": "FEHN4J/A",
+   "category": "watch",
+   "title": "Apple Watch SE 3（GPSモデル）- 44mmミッドナイトアルミニウムケースとS/Mミッドナイトスポーツバンド [整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-28",
+   "price": 39800
+  },
+  {
+   "part_number": "FN893J/A",
+   "category": "appletv",
+   "title": "Apple TV 4K 128GB（第3世代）Wi-Fi + Ethernetモデル [整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-28",
+   "price": 37800
+  },
+  {
    "part_number": "FN893J/A",
    "category": "appletv",
    "title": "Apple TV 4K 128GB（第3世代）Wi-Fi + Ethernetモデル [整備済製品]",
    "kind": "sold_out",
    "date": "2026-12-28",
    "price": 37800
+  },
+  {
+   "part_number": "FTMM3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 128GB - グリーン（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-28",
+   "price": 99800
+  },
+  {
+   "part_number": "FU0A3J/A",
+   "category": "iphone",
+   "title": "iPhone 15 Plus 128GB - イエロー（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-28",
+   "price": 114800
   },
   {
    "part_number": "FW0X3J/A",
@@ -28991,6 +29023,14 @@
    "kind": "sold_out",
    "date": "2026-12-28",
    "price": 177800
+  },
+  {
+   "part_number": "FXVD3J/A",
+   "category": "iphone",
+   "title": "iPhone 16 Plus 128GB - ピンク（SIMフリー）[整備済製品]",
+   "kind": "restock",
+   "date": "2026-12-28",
+   "price": 128800
   },
   {
    "part_number": "FYJJ3J/A",

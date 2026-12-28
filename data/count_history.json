@@ -1604,12 +1604,13 @@
  },
  "2026-12-28": {
   "categories": {
+   "appletv": 1,
    "homepod": 1,
    "ipad": 68,
-   "iphone": 11,
+   "iphone": 14,
    "mac": 162,
-   "watch": 22
+   "watch": 23
   },
-  "total": 264
+  "total": 269
  }
 }
