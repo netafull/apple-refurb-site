@@ -29143,6 +29143,22 @@
    "kind": "sold_out",
    "date": "2026-12-28",
    "price": 1180800
+  },
+  {
+   "part_number": "FEHN4J/A",
+   "category": "watch",
+   "title": "Apple Watch SE 3（GPSモデル）- 44mmミッドナイトアルミニウムケースとS/Mミッドナイトスポーツバンド [整備済製品]",
+   "kind": "sold_out",
+   "date": "2026-12-29",
+   "price": 39800
+  },
+  {
+   "part_number": "G1CW0J/A",
+   "category": "mac",
+   "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - スターライト",
+   "kind": "sold_out",
+   "date": "2026-12-29",
+   "price": 222800
   }
  ]
 }
