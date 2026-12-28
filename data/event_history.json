@@ -28953,6 +28953,14 @@
    "price": 207800
   },
   {
+   "part_number": "FC6C4J/A",
+   "category": "mac",
+   "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - ミッドナイト",
+   "kind": "sold_out",
+   "date": "2026-12-28",
+   "price": 207800
+  },
+  {
    "part_number": "FDHD4J/A",
    "category": "mac",
    "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト",
@@ -28981,6 +28989,14 @@
    "category": "watch",
    "title": "Apple Watch SE 3（GPSモデル）- 44mmミッドナイトアルミニウムケースとS/Mミッドナイトスポーツバンド [整備済製品]",
    "kind": "restock",
+   "date": "2026-12-28",
+   "price": 39800
+  },
+  {
+   "part_number": "FEHN4J/A",
+   "category": "watch",
+   "title": "Apple Watch SE 3（GPSモデル）- 44mmミッドナイトアルミニウムケースとS/Mミッドナイトスポーツバンド [整備済製品]",
+   "kind": "sold_out",
    "date": "2026-12-28",
    "price": 39800
   },
