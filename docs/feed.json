@@ -3,41 +3,8 @@
   "site": "apple",
   "site_name": "林檎ポチ",
   "site_url": "https://apple.netaful.jp/",
-  "generated": "2026-12-28T18:12:20+09:00",
+  "generated": "2026-12-28T19:12:20+09:00",
   "items": [
-    {
-      "id": "apple:FXVD3J/A",
-      "title": "iPhone 16 Plus 128GB - ピンク（SIMフリー）",
-      "url": "https://apple.netaful.jp/iphone/",
-      "date": "2026-12-28",
-      "note": "¥128,800",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-iphone-16-plus-pink-202509?wid=800&hei=800&fmt=webp&qlt=90&.v=V1BDbkFTZDNiSWFzd0lpYlliN2cvVzRndE94dVcyZzFwYkNoWW9lSE1tTEkwRGFoSWtuamJCNVVtaEhsa1l5em5ZdDMremx3N21EQS9OQlBTRXgxeVBBV3ZHem9yMWtoVXdJQ0t3L0Y0M1lyVHF2MHBJUFRRbkJVSW5yQUI3VXc&traceId=1",
-      "source": "apple",
-      "source_name": "林檎ポチ",
-      "icon": null
-    },
-    {
-      "id": "apple:FU0A3J/A",
-      "title": "iPhone 15 Plus 128GB - イエロー（SIMフリー）",
-      "url": "https://apple.netaful.jp/iphone/",
-      "date": "2026-12-28",
-      "note": "¥114,800",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-iphone-15-plus-yellow-202412?wid=800&hei=800&fmt=webp&qlt=90&.v=dkRYUzNIZktUUlpiYVJibmhmNTFOZWgwdXA4TmJkWDhsY2puZGdrSzZ0Mk9IdEVHVDFtY0lDaHYrVEs5YkgrK2J6b29ZblM4c256TmFyaWl3OVJFYUF1dmJjT0pUMysvZGJLc1JuWm5kZmlTK3Y1UkFRclBkdDN6VVdRei9KVE8&traceId=1",
-      "source": "apple",
-      "source_name": "林檎ポチ",
-      "icon": null
-    },
-    {
-      "id": "apple:FTMM3J/A",
-      "title": "iPhone 15 128GB - グリーン（SIMフリー）",
-      "url": "https://apple.netaful.jp/iphone/",
-      "date": "2026-12-28",
-      "note": "¥99,800",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-iphone-15-green-202412?wid=800&hei=800&fmt=webp&qlt=90&.v=dkRYUzNIZktUUlpiYVJibmhmNTFOWlRabys0NUVWOWVMSm5jaWhHc0V2aU9wQXdCN3lGYWkxbXNwOVQ5K1pwWUR5ZVpDdUpVU08vSGU1ZXgwbmQ5RmpNWnlpUnEraEt5UXRiQ2FvTmw0RlE&traceId=1",
-      "source": "apple",
-      "source_name": "林檎ポチ",
-      "icon": null
-    },
     {
       "id": "apple:FEHN4J/A",
       "title": "Apple Watch SE 3（GPSモデル）- 44mmミッドナイトアルミニウムケースとS/Mミッドナイトスポーツバンド",
@@ -221,6 +188,39 @@
       "date": "2026-12-27",
       "note": "¥283,800",
       "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba13-m4-midnight-202503?wid=800&hei=800&fmt=webp&qlt=90&.v=WlpoUU93OHdhdkJvNmxqdWVVY1FId0pQK2FzS25mbnVTcVVpU2Z2MzcyWE5PUGtsSXhYYzQzWGhCbHQ5VVJhS0ZXZzlzM2cwVmJseGdsS3RYT09za2syTk85N0cyTk5UWk4xaTRiaytQdHArYWpGdS9XeFgvbS9ITnNYOEhYaG4&traceId=1",
+      "source": "apple",
+      "source_name": "林檎ポチ",
+      "icon": null
+    },
+    {
+      "id": "apple:G1H93J/A",
+      "title": "13インチMacBook Air 10コアCPUと10コアGPUを搭載したApple M4チップ - スカイブルー",
+      "url": "https://apple.netaful.jp/mac/",
+      "date": "2026-12-27",
+      "note": "¥283,800",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba13-m4-skyblue-202503?wid=800&hei=800&fmt=webp&qlt=90&.v=WlpoUU93OHdhdkJvNmxqdWVVY1FINVUvTlk5V2lDV2FaRTlna2QycTZYRnNOODhnSjhaWkRCNnpWVzlJdWpGdjl4VGJTa0Z6K25XajlIZ3dxUWxxaFdMZ1c4OEEvclZ2SVN6Zk5mOStDU2c&traceId=1",
+      "source": "apple",
+      "source_name": "林檎ポチ",
+      "icon": null
+    },
+    {
+      "id": "apple:FDVK4J/A",
+      "title": "15インチMacBook Air 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト",
+      "url": "https://apple.netaful.jp/mac/",
+      "date": "2026-12-27",
+      "note": "¥270,800",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba15-m5-midnight-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=RzRDeEhDSzJOVmhSUDI1ZktlVUQ3VzRmWUN2dytQNlNRK0RPVlA1N2Y3N05PUGtsSXhYYzQzWGhCbHQ5VVJhS0ZXZzlzM2cwVmJseGdsS3RYT09za3N2bUhydGh0ZkR5VStUeFJQakFuU1IrYWpGdS9XeFgvbS9ITnNYOEhYaG4&traceId=1",
+      "source": "apple",
+      "source_name": "林檎ポチ",
+      "icon": null
+    },
+    {
+      "id": "apple:FDH94J/A",
+      "title": "13インチMacBook Air 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
+      "url": "https://apple.netaful.jp/mac/",
+      "date": "2026-12-27",
+      "note": "¥267,800",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba13-m5-silver-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=NkFvZHZ6L2RKYi9tTHovZkJ0VkVXRWttVlFCOEUrN0xiSDJ5REt1Z3lzK09wQXdCN3lGYWkxbXNwOVQ5K1pwWUR5ZVpDdUpVU08vSGU1ZXgwbmQ5Rm5vRmR5N1k0RWNXeWI2UUNjbHVoRHc&traceId=1",
       "source": "apple",
       "source_name": "林檎ポチ",
       "icon": null
