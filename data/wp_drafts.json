@@ -19,6 +19,11 @@
   }
  },
  "2026-12-29": {
+  "ipad": {
+   "attempts": 1,
+   "failed": true,
+   "failure_notified": true
+  },
   "watch": {
    "post_id": 220831
   }
