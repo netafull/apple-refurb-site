@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T21:12:21+09:00",
+ "generated_at": "2026-12-29T22:12:27+09:00",
  "count": 252,
  "items": [
   {
@@ -1138,6 +1138,23 @@
    "capacity": "256gb",
    "screen": "8_3inch",
    "color": "space_gray",
+   "memory": "",
+   "since": "2026-08-28"
+  },
+  {
+   "part_number": "FXN73J/A",
+   "title": "iPad mini（A17 Pro）Wi‑Fi 128GB - ブルー [整備済製品]",
+   "price": 84800,
+   "url": "https://www.apple.com/jp/shop/product/fxn73j/a",
+   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-ipad-mini-7th-gen-wifi-blue-202603?wid=800&hei=800&fmt=webp&qlt=90&.v=dElmSGF2ODJXckVVcy9wNmZBVXE0WWJNcU5FeWdCbGd6UXlTLzFRVGMxREZGNFhqdXhLbjVQcEo4T1JKWU1VRG5nLzhpUi9PcFZvN2RpQjBpWldFT3BraGtMT2ZlUkJRUXROamxjM2VjVlN0bXM1ZmVaN0xZU1ZSS3hoc2dYNDQ&traceId=1",
+   "category": "ipad",
+   "category_name": "iPad",
+   "shipping": "24時間以内",
+   "model": "ipadmini6",
+   "year": "2024",
+   "capacity": "128gb",
+   "screen": "8_3inch",
+   "color": "blue",
    "memory": "",
    "since": "2026-08-28"
   },
@@ -2787,23 +2804,6 @@
    "capacity": "2tb",
    "screen": "13inch",
    "color": "starlight",
-   "memory": "24gb",
-   "since": "2026-12-27"
-  },
-  {
-   "part_number": "G1GU1J/A",
-   "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - ミッドナイト",
-   "price": 329800,
-   "url": "https://www.apple.com/jp/shop/product/g1gu1j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba13-m4-midnight-202503?wid=800&hei=800&fmt=webp&qlt=90&.v=WlpoUU93OHdhdkJvNmxqdWVVY1FId0pQK2FzS25mbnVTcVVpU2Z2MzcyWE5PUGtsSXhYYzQzWGhCbHQ5VVJhS0ZXZzlzM2cwVmJseGdsS3RYT09za2syTk85N0cyTk5UWk4xaTRiaytQdHArYWpGdS9XeFgvbS9ITnNYOEhYaG4&traceId=1",
-   "category": "mac",
-   "category_name": "Mac",
-   "shipping": "24時間以内",
-   "model": "macbookair",
-   "year": "2025",
-   "capacity": "2tb",
-   "screen": "13inch",
-   "color": "midnight",
    "memory": "24gb",
    "since": "2026-12-27"
   },
