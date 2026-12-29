@@ -20,6 +20,11 @@
  },
  "2026-12-29": {
   "ipad": {
+   "attempts": 2,
+   "failed": true,
+   "failure_notified": true
+  },
+  "mac": {
    "attempts": 1,
    "failed": true,
    "failure_notified": true
