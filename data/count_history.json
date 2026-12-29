@@ -1622,5 +1622,15 @@
    "watch": 22
   },
   "total": 252
+ },
+ "2026-12-30": {
+  "categories": {
+   "homepod": 1,
+   "ipad": 66,
+   "iphone": 11,
+   "mac": 152,
+   "watch": 22
+  },
+  "total": 252
  }
 }
