@@ -3,8 +3,19 @@
   "site": "apple",
   "site_name": "林檎ポチ",
   "site_url": "https://apple.netaful.jp/",
-  "generated": "2026-12-30T09:12:26+09:00",
+  "generated": "2026-12-30T10:12:19+09:00",
   "items": [
+    {
+      "id": "apple:FXN73J/A",
+      "title": "iPad mini（A17 Pro）Wi‑Fi 128GB - ブルー",
+      "url": "https://apple.netaful.jp/ipad/",
+      "date": "2026-12-30",
+      "note": "¥84,800",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-ipad-mini-7th-gen-wifi-blue-202603?wid=800&hei=800&fmt=webp&qlt=90&.v=dElmSGF2ODJXckVVcy9wNmZBVXE0WWJNcU5FeWdCbGd6UXlTLzFRVGMxREZGNFhqdXhLbjVQcEo4T1JKWU1VRG5nLzhpUi9PcFZvN2RpQjBpWldFT3BraGtMT2ZlUkJRUXROamxjM2VjVlN0bXM1ZmVaN0xZU1ZSS3hoc2dYNDQ&traceId=1",
+      "source": "apple",
+      "source_name": "林檎ポチ",
+      "icon": null
+    },
     {
       "id": "apple:FDE14J/A",
       "title": "14インチMacBook Pro 10コアCPUと10コアGPUを搭載したApple M5チップ - スペースブラック",
