@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-31T01:12:20+09:00",
- "count": 287,
+ "generated_at": "2026-12-31T02:12:20+09:00",
+ "count": 286,
  "items": [
   {
    "part_number": "FDEY4J/A",
@@ -2296,23 +2296,6 @@
    "color": "spaceblack",
    "memory": "36gb",
    "since": "2026-11-15"
-  },
-  {
-   "part_number": "G1MHFJ/A",
-   "title": "14インチMacBook Pro [整備済製品] 15コアCPUと16コアGPUを搭載したApple M5 Proチップ、Nano-textureディスプレイ - シルバー",
-   "price": 478800,
-   "url": "https://www.apple.com/jp/shop/product/g1mhfj/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp14-m5-silver-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=dXdxeU1SM0NxV0Nlb3NIeVRObG01RWttVlFCOEUrN0xiSDJ5REt1Z3lzK09wQXdCN3lGYWkxbXNwOVQ5K1pwWUR5ZVpDdUpVU08vSGU1ZXgwbmQ5RnFBR09yRmZMTEQzc3VqNWR5VDdZNmc&traceId=1",
-   "category": "mac",
-   "category_name": "Mac",
-   "shipping": "24時間以内",
-   "model": "macbookpro",
-   "year": "2026",
-   "capacity": "1tb",
-   "screen": "14inch",
-   "color": "silver",
-   "memory": "48gb",
-   "since": "2026-07-30"
   },
   {
    "part_number": "G1K52J/A",
