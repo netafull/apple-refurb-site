@@ -1626,11 +1626,11 @@
  "2026-12-30": {
   "categories": {
    "homepod": 1,
-   "ipad": 67,
+   "ipad": 66,
    "iphone": 11,
    "mac": 150,
-   "watch": 22
+   "watch": 21
   },
-  "total": 251
+  "total": 249
  }
 }
