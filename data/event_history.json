@@ -30041,6 +30041,14 @@
    "price": 708800
   },
   {
+   "part_number": "FDE34J/A",
+   "category": "mac",
+   "title": "14インチMacBook Pro [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スペースブラック",
+   "kind": "sold_out",
+   "date": "2026-12-31",
+   "price": 303800
+  },
+  {
    "part_number": "FDE64J/A",
    "category": "mac",
    "title": "14インチMacBook Pro [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー",
@@ -30105,6 +30113,14 @@
    "price": 116800
   },
   {
+   "part_number": "FHFJ4J/A",
+   "category": "mac",
+   "title": "MacBook Neo [整備済製品] Apple A18 Pro チップ、Touch ID - ブラッシュ",
+   "kind": "sold_out",
+   "date": "2026-12-31",
+   "price": 116800
+  },
+  {
    "part_number": "FXNA3J/A",
    "category": "ipad",
    "title": "iPad mini（A17 Pro）Wi‑Fi 256GB - スペースグレイ [整備済製品]",
@@ -30113,12 +30129,28 @@
    "price": 98800
   },
   {
+   "part_number": "G1GS0J/A",
+   "category": "mac",
+   "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - シルバー",
+   "kind": "sold_out",
+   "date": "2026-12-31",
+   "price": 253800
+  },
+  {
    "part_number": "G1GT4J/A",
    "category": "mac",
    "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - スターライト",
    "kind": "sold_out",
    "date": "2026-12-31",
    "price": 360800
+  },
+  {
+   "part_number": "G1H90J/A",
+   "category": "mac",
+   "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - スカイブルー",
+   "kind": "sold_out",
+   "date": "2026-12-31",
+   "price": 253800
   },
   {
    "part_number": "G1L31J/A",
@@ -30175,6 +30207,14 @@
    "kind": "sold_out",
    "date": "2026-12-31",
    "price": 455800
+  },
+  {
+   "part_number": "G1MN5J/A",
+   "category": "mac",
+   "title": "14インチMacBook Pro [整備済製品] 18コアCPUと40コアGPUを搭載したApple M5 Maxチップ、Nano-textureディスプレイ - スペースブラック",
+   "kind": "sold_out",
+   "date": "2026-12-31",
+   "price": 1014800
   },
   {
    "part_number": "G1MNFJ/A",
