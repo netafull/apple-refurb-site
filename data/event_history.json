@@ -30247,6 +30247,30 @@
    "kind": "sold_out",
    "date": "2026-12-31",
    "price": 708800
+  },
+  {
+   "part_number": "FCNY4J/A",
+   "category": "ipad",
+   "title": "13インチiPad Air（M3）Wi-Fi 512GB - パープル [整備済製品]",
+   "kind": "sold_out",
+   "date": "2027-01-01",
+   "price": 179800
+  },
+  {
+   "part_number": "FHFD4J/A",
+   "category": "mac",
+   "title": "MacBook Neo [整備済製品] Apple A18 Pro チップ - シトラス",
+   "kind": "sold_out",
+   "date": "2027-01-01",
+   "price": 102800
+  },
+  {
+   "part_number": "G1GU0J/A",
+   "category": "mac",
+   "title": "13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ - ミッドナイト",
+   "kind": "sold_out",
+   "date": "2027-01-01",
+   "price": 253800
   }
  ]
 }
