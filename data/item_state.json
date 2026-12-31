@@ -69,6 +69,24 @@
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
  },
+ "FHFJ4J/A": {
+  "first_seen": "2026-07-30",
+  "last_seen": "2026-12-31",
+  "title": "MacBook Neo [整備済製品] Apple A18 Pro チップ、Touch ID - ブラッシュ",
+  "category": "mac",
+  "price": 116800,
+  "price_history": [
+   [
+    "2026-07-30",
+    116800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": true,
+  "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "restocked_at": "2026-12-31",
+  "restocked_at_at": "2026-12-31T18:12:23+09:00"
+ },
  "FDHA4J/A": {
   "first_seen": "2026-08-04",
   "first_seen_at": "2026-08-04T15:39:19+09:00",
@@ -1834,6 +1852,24 @@
   "sold_out_at": null,
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
+ },
+ "G1ML0J/A": {
+  "first_seen": "2026-08-19",
+  "first_seen_at": "2026-08-19T12:27:11+09:00",
+  "last_seen": "2026-12-31",
+  "title": "14インチMacBook Pro [整備済製品] 15コアCPUと16コアGPUを搭載したApple M5 Proチップ、Nano-textureディスプレイ - スペースブラック",
+  "category": "mac",
+  "price": 386800,
+  "price_history": [
+   [
+    "2026-08-19",
+    386800
+   ]
+  ],
+  "sold_out_at": null,
+  "baseline": null,
+  "restocked_at": "2026-12-31",
+  "restocked_at_at": "2026-12-31T18:12:23+09:00"
  },
  "G1ML4J/A": {
   "first_seen": "2026-08-02",
@@ -4987,24 +5023,6 @@
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
  },
- "G1ML0J/A": {
-  "first_seen": "2026-08-19",
-  "first_seen_at": "2026-08-19T12:27:11+09:00",
-  "last_seen": "2026-12-31",
-  "title": "14インチMacBook Pro [整備済製品] 15コアCPUと16コアGPUを搭載したApple M5 Proチップ、Nano-textureディスプレイ - スペースブラック",
-  "category": "mac",
-  "price": 386800,
-  "price_history": [
-   [
-    "2026-08-19",
-    386800
-   ]
-  ],
-  "sold_out_at": "2026-12-31",
-  "baseline": null,
-  "restocked_at": "2026-12-30",
-  "restocked_at_at": "2026-12-30T17:12:25+09:00"
- },
  "FEPE4J/A": {
   "first_seen": "2026-08-21",
   "first_seen_at": "2026-08-21T15:02:06+09:00",
@@ -5542,24 +5560,6 @@
   "baseline": null,
   "restocked_at": "2026-12-30",
   "restocked_at_at": "2026-12-30T17:12:25+09:00"
- },
- "FHFJ4J/A": {
-  "first_seen": "2026-07-30",
-  "last_seen": "2026-12-30",
-  "title": "MacBook Neo [整備済製品] Apple A18 Pro チップ、Touch ID - ブラッシュ",
-  "category": "mac",
-  "price": 116800,
-  "price_history": [
-   [
-    "2026-07-30",
-    116800
-   ]
-  ],
-  "sold_out_at": "2026-12-30",
-  "baseline": true,
-  "first_seen_at": "2026-07-30T12:00:00+09:00",
-  "restocked_at": "2026-12-30",
-  "restocked_at_at": "2026-12-30T16:12:20+09:00"
  },
  "FLY33J/A": {
   "first_seen": "2026-09-22",
