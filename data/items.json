@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T12:12:20+09:00",
- "count": 262,
+ "generated_at": "2027-01-01T13:12:20+09:00",
+ "count": 261,
  "items": [
   {
    "part_number": "FDEY4J/A",
@@ -851,23 +851,6 @@
    "color": "silver",
    "memory": "",
    "since": "2026-11-24"
-  },
-  {
-   "part_number": "FCNT4J/A",
-   "title": "13インチiPad Air（M3）Wi-Fi 512GB - スペースグレイ [整備済製品]",
-   "price": 179800,
-   "url": "https://www.apple.com/jp/shop/product/fcnt4j/a",
-   "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-ipad-air-2nd-gen-wifi-spacegray-202509?wid=800&hei=800&fmt=webp&qlt=90&.v=ejFkbU9MZ3c3VG10WjJvMnd0Uit3b0pJYjdHWnp3SEVyejBPNjljS0p1VVBvRDJ0NGwzQzB3b2hxRnZhMjdVbGpxUU1BZThoV290WnJLZlUvZm1hV0E4bm1RcmlWRWp2eDN1WHNkSjNmUlpLS3V6TDJaRUsxVG1OcG9wZ0Jjd1A&traceId=1",
-   "category": "ipad",
-   "category_name": "iPad",
-   "shipping": "24時間以内",
-   "model": "ipadair_13",
-   "year": "2025",
-   "capacity": "512gb",
-   "screen": "13inch",
-   "color": "space_gray",
-   "memory": "",
-   "since": "2026-08-31"
   },
   {
    "part_number": "FCNW4J/A",

@@ -1646,11 +1646,11 @@
  "2027-01-01": {
   "categories": {
    "homepod": 1,
-   "ipad": 64,
+   "ipad": 63,
    "iphone": 11,
    "mac": 166,
    "watch": 20
   },
-  "total": 262
+  "total": 261
  }
 }
