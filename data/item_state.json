@@ -2619,24 +2619,6 @@
   "sold_out_at": null,
   "baseline": null
  },
- "G1MM9J/A": {
-  "first_seen": "2026-08-19",
-  "first_seen_at": "2026-08-19T12:27:11+09:00",
-  "last_seen": "2027-01-01",
-  "title": "14インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ、Nano-textureディスプレイ - スペースブラック",
-  "category": "mac",
-  "price": 795800,
-  "price_history": [
-   [
-    "2026-08-19",
-    795800
-   ]
-  ],
-  "sold_out_at": null,
-  "baseline": null,
-  "restocked_at": "2026-12-30",
-  "restocked_at_at": "2026-12-30T17:12:25+09:00"
- },
  "G1N22J/A": {
   "first_seen": "2026-07-30",
   "last_seen": "2027-01-01",
@@ -4752,6 +4734,24 @@
   "sold_out_at": null,
   "baseline": true,
   "first_seen_at": "2026-07-30T12:00:00+09:00"
+ },
+ "G1MM9J/A": {
+  "first_seen": "2026-08-19",
+  "first_seen_at": "2026-08-19T12:27:11+09:00",
+  "last_seen": "2027-01-01",
+  "title": "14インチMacBook Pro [整備済製品] 18コアCPUと20コアGPUを搭載したApple M5 Proチップ、Nano-textureディスプレイ - スペースブラック",
+  "category": "mac",
+  "price": 795800,
+  "price_history": [
+   [
+    "2026-08-19",
+    795800
+   ]
+  ],
+  "sold_out_at": "2027-01-01",
+  "baseline": null,
+  "restocked_at": "2026-12-30",
+  "restocked_at_at": "2026-12-30T17:12:25+09:00"
  },
  "FCNT4J/A": {
   "first_seen": "2026-08-31",
